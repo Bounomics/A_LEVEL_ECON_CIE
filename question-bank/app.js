@@ -49,8 +49,6 @@ function filter(){
  show(0);
 }
 function list(){
- const done=bank.filter(q=>historyData[q.id]?.pick);
- $('score').textContent=done.filter(q=>historyData[q.id].pick===q.answer).length+' / '+done.length+' correct';
  $('count').textContent=rows.length.toLocaleString('en-US')+(rows.length===1?' question':' questions');
  const start=index-index%size;
  $('list').replaceChildren();
