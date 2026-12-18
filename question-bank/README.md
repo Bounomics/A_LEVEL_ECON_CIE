@@ -9,7 +9,7 @@ Upload this folder, including images, to a static HTTPS host that permits framin
 ```html
 <iframe
   title="Bounomics Economics question bank"
-  src="https://example.org/question-bank/index.html"
+  src="https://bounomics.github.io/A_LEVEL_ECON_CIE/question-bank/practice.html"
   width="100%" height="980"
   style="border:0;display:block"
   allowfullscreen>
@@ -27,7 +27,7 @@ For a lesson, append `?level=AS&topic=1.1` or `?level=A2&topic=7.1`. Use `?mode=
 
 ## Revised PDFs
 
-Use the [iframe snippet](embed.html) when the bank is hosted under /question-bank/ on the same site. For a different host, use its absolute HTTPS address. To start with supply elasticity use `?level=AS&topic=2.3`. The bank displays PDF pages and sequence numbers and includes Mixed revision and Supplement filters. Unscored questions only appear in Archive.
+Use the [iframe snippet](embed.html) for GitHub Pages. Run `python build_embed.py` after updating the bank to refresh practice.html and its asset versions. For a different host, use its absolute HTTPS address. To start with supply elasticity use `?level=AS&topic=2.3`. The bank displays PDF pages and sequence numbers and includes Mixed revision and Supplement filters. Unscored questions only appear in Archive.
 
 Run `python sync_topics.py` after changing the two PDF indexes. This rebuilds the topic and page assignments without changing answer keys or worked solutions.
 

@@ -1,0 +1,31 @@
+<!-- Generated from index.html by build_embed.py -->
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bounomics · Economics question bank</title>
+<link rel="stylesheet" href="style.css?v=be94fec02ea1"></head>
+<body>
+<main class="wrap">
+<div class="row title"><h1>Question bank</h1><div id="levels" class="row"><button>All</button><button>AS</button><button>A2</button></div></div>
+<div class="tools">
+<label>Search<input id="query" type="search" placeholder="Keyword or exam reference"></label>
+<label>Topic<select id="topic"></select></label>
+<label>Year<select id="year"><option value="">All years</option></select></label>
+<label>Session<select id="session"><option value="">Both sessions</option><option value="s">May / June</option><option value="w">Oct / Nov</option></select></label>
+<label>Show<select id="mode"><option value="all">All practice</option><option value="worked">Worked explanations</option><option value="saved">Saved</option><option value="new">Unanswered</option><option value="missed">Try again</option><option value="archive">Archive · unscored</option></select></label>
+</div>
+<div class="row bar"><b id="count"></b><button id="clear">Reset filters</button><label class="sort">Sort <select id="sort"><option value="unit">Syllabus order</option><option value="latest">Newest first</option><option value="old">Oldest first</option><option value="number">Question number</option></select></label></div>
+<div class="layout">
+<aside><div class="row listhead">Questions <span id="page"></span></div><div id="list"></div><div class="row foot"><button id="back" aria-label="Previous page">←</button><button id="forward" aria-label="Next page">→</button></div></aside>
+<article id="card">
+<div class="row"><span id="tag"></span><span id="ref"></span><button id="save"></button></div>
+<p id="location"></p><h2 id="heading"></h2>
+<button id="zoom" title="Enlarge question"><img id="paper" alt=""><span>⤢ Enlarge</span></button>
+<div class="row picks" id="choices"><button>A</button><button>B</button><button>C</button><button>D</button></div>
+<div class="row actions"><button class="primary" id="reveal">Reveal answer</button><button id="explain">Show explanation</button></div>
+<section aria-live="polite"><div id="result" hidden></div><div id="solution" hidden><p id="reason"></p><div id="graph"></div></div></section>
+<div class="row nav"><button id="prev">← Previous</button><span id="position"></span><button id="next">Next →</button></div>
+</article>
+<div id="empty" hidden>No matching questions. Try a different topic or reset the filters.</div>
+</div></main>
+<dialog><button id="closeZoom">Close ×</button><div><img id="large" alt=""></div></dialog>
+<script src="data.js?v=3e6232842f40"></script><script src="explanations.js?v=e548cce7ec9c"></script><script src="app.js?v=0d1024b24d6e"></script></body></html>
