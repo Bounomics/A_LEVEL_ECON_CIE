@@ -8,7 +8,7 @@ The numbered papers follow the Cambridge 2026–2028 syllabus in numerical order
 
 The **Supplement** separates questions with extension material such as fixed exchange rates, externalities and functions of money. Six questions removed or discounted in the original mark schemes are labelled **Unscored** wherever they appear.
 
-The [question index](Question%20index.csv) lists each current PDF, page, sequence number and previous unit. The interactive question bank uses its original topic labels.
+The [question index](Question%20index.csv) lists each current PDF, page, sequence number and previous unit. The interactive question bank follows these revised topic labels.
 
 | PDF | Topic | Questions | Pages |
 |---|---|---:|---:|

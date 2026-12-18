@@ -45,7 +45,7 @@ function filter(){
   return terms.every(t=>content.includes(t));
  });
  const sort=$('sort').value;
- rows.sort((a,b)=>sort==='unit'?unitSort(a.unit,b.unit)||dateSort(a,b):sort==='number'?a.n-b.n||dateSort(a,b):sort==='latest'?-dateSort(a,b):dateSort(a,b));
+ rows.sort((a,b)=>sort==='unit'?unitSort(a.unit,b.unit)||a.level.localeCompare(b.level)||a.sequence-b.sequence:sort==='number'?a.n-b.n||dateSort(a,b):sort==='latest'?-dateSort(a,b):dateSort(a,b));
  show(0);
 }
 function list(){
@@ -73,6 +73,7 @@ function show(i){
  chosen='';revealed=false;
  $('tag').textContent=q.level+' '+q.unit;
  $('ref').textContent=session(q)+' · 9708/'+q.variant+' · Q'+q.n;
+ $('location').textContent='MCQ '+q.unit+' · PDF page '+q.page+' · Item '+q.sequence;
  $('heading').textContent=q.topic;
  $('paper').src='images/'+q.id+'.png';$('paper').alt=q.text;
  $('prev').disabled=i===0;$('next').disabled=i===rows.length-1;
@@ -142,17 +143,33 @@ function diagram(k){
   const slide=g.querySelector('input');
   slide.oninput=()=>{
    const n=+slide.value,x=40+40*n,mu=10-2*n,tu=n*(10-n),y=120-3*tu;
-   g.querySelector('svg').innerHTML=`<path d="M40 36V120H375M40 160V239M40 210H375" stroke="#7f9891" fill="none"/>
+   g.querySelector('svg').innerHTML=`<path d="M40 36V120H375M40 160V239M40 210H375" stroke="#91a6ce" fill="none"/>
    <text x="40" y="20">Total utility</text><text x="40" y="150">Marginal utility</text>
-   <path d="M40 120 Q200 -120 360 72 M40 210 L360 210" fill="none" stroke="#126859" stroke-width="2"/>
+   <path d="M40 120 Q200 -120 360 72 M40 210 L360 210" fill="none" stroke="#244ecc" stroke-width="2"/>
    <path d="M40 170 L360 234" stroke="#a14b12" stroke-width="3"/>
-   <path d="M${x} 32V238" stroke="#617872" stroke-dasharray="4 4"/>
-   <path d="M${x-30} ${y+2.25*mu}l60 ${-4.5*mu}" stroke="#183849" stroke-width="2"/>
-   <circle cx="${x}" cy="${y}" r="5" fill="#126859"/><circle cx="${x}" cy="${210-4*mu}" r="5" fill="#a14b12"/>
+   <path d="M${x} 32V238" stroke="#53617b" stroke-dasharray="4 4"/>
+   <path d="M${x-30} ${y+2.25*mu}l60 ${-4.5*mu}" stroke="#17223b" stroke-width="2"/>
+   <circle cx="${x}" cy="${y}" r="5" fill="#244ecc"/><circle cx="${x}" cy="${210-4*mu}" r="5" fill="#a14b12"/>
    <text x="21" y="215">0</text><text x="240" y="253" text-anchor="middle">5</text>`;
    g.querySelector('output').textContent='At '+n+' units, total utility is '+Number(tu.toFixed(2))+' and marginal utility is '+mu+'. '+(mu>0?'Total utility is rising.':mu<0?'Total utility is falling.':'Total utility is at its maximum.');
   };
   slide.oninput();return;
+ }
+ if(['w211109','s231312','s231211','w211205','w211212','w211309','s221408','w221209','w241209','w231109','w241308'].includes(k)){
+  const a=['w211109','s231312'].includes(k)?-10:['s231211','w231109','w241308'].includes(k)?10:0;
+  g.innerHTML='<b>Explore elasticity along a straight supply curve</b><p>Illustration using Q = 10P '+(a===0?'':a>0?'+ 10':'− 10')+'. Move the price slider to see how elasticity changes.</p><svg class="plot" viewBox="0 0 380 240" role="img" aria-label="Supply curve with price and quantity guides"></svg><label>Price<input type="range" min="'+(a<0?1.5:0.5)+'" max="5" step="0.5" value="2"></label><output></output>';
+  const slider=g.querySelector('input');
+  slider.oninput=()=>{
+   const p=Number(slider.value),q=a+10*p,x=40+5*q,y=200-34*p;
+   g.querySelector('svg').innerHTML=`<path d="M40 25V200H360" fill="none" stroke="#53617b"/>
+    <text x="8" y="16">Price</text><text x="280" y="237">Quantity</text>
+    <path d="M${40+5*Math.max(a,0)} ${200+3.4*Math.min(a,0)}L${290+5*a} 30" stroke="#244ecc" stroke-width="3"/>
+    <path d="M40 ${y}H${x}V200" fill="none" stroke-dasharray="4" stroke="#53617b"/>
+    <circle cx="${x}" cy="${y}" r="5" fill="#244ecc"/><text x="33" y="${y+4}" text-anchor="end">${p}</text>
+    <text x="${x}" y="218" text-anchor="middle">${q}</text>`;
+   g.querySelector('output').textContent='PES = 10 × '+p+' ÷ '+q+' = '+Number((10*p/q).toFixed(2));
+  };
+  slider.oninput();return;
  }
  if(!examples[k])return;
  const [name,a,b,step=1]=examples[k],max=a.length-1,peak=Math.max(...a,...(b||[]));
@@ -162,11 +179,11 @@ function diagram(k){
  const slide=g.querySelector('input');
  slide.oninput=()=>{
   const i=+slide.value;
-  let html='<path d="M40 20V172H380" fill="none" stroke="#64837a"/>';
+  let html='<path d="M40 20V172H380" fill="none" stroke="#91a6ce"/>';
   const lines=[];
   for(const [j,v] of [a,b].entries()){
    if(!v)continue;
-   const color=j?'#a14b12':'#106a59';
+   const color=j?'#a14b12':'#244ecc';
    html+='<polyline stroke="'+color+'" stroke-width="3" fill="none" points="'+v.map((p,l)=>x(l)+','+y(p)).join(' ')+'"/>';
    for(const l of [i-1,i])html+='<circle r="5" fill="'+color+'" cx="'+x(l)+'" cy="'+y(v[l])+'"/>';
    lines.push((b?(j?'Z':'Y')+' · ':'')+v[i]+' − '+v[i-1]+' = '+(v[i]-v[i-1]));

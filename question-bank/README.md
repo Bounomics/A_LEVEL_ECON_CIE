@@ -22,8 +22,14 @@ For a lesson, append `?level=AS&topic=1.1` or `?level=A2&topic=7.1`. Use `?mode=
 
 - 1,890 exam references from 2021–2025. Topic assignments follow the two repository indexes. Variants retain their original question numbers.
 - 1,884 scorable answers from the matching Cambridge mark schemes. The archive contains removed questions 22 and 30 from 9708/11 June 2023 and discounted questions 4, 6 and 8 from 9708/12 June 2024 and 2 from 9708/14 June 2025.
-- Written batch 1 covers all 41 scored questions in 1.1 and 7.1. Other questions show “Explanation pending”. Some worked answers include slider diagrams. These explanations are independent teaching notes.
+- 76 scored questions have worked solutions. These include every scored question in 1.1, 2.3 and 7.1 and earlier solutions retained when questions moved to revision papers. Other questions show “Explanation pending”. Some worked answers include slider diagrams. These explanations are independent teaching notes.
 - Choose A–D, then check. Revealing without choosing does not affect the score. The score uses the latest checked attempt per question across topics. Saves and attempts stay in browser storage when available. Clearing site data clears progress. Some embedded browsers restrict storage. This is a revision tool with client-side answers, unsuitable for secure assessment.
+
+## Revised PDFs
+
+Use the [iframe snippet](embed.html) when the bank is hosted under /question-bank/ on the same site. For a different host, use its absolute HTTPS address. To start with supply elasticity use `?level=AS&topic=2.3`. The bank displays PDF pages and sequence numbers and includes Mixed revision and Supplement filters. Unscored questions only appear in Archive.
+
+Run `python sync_topics.py` after changing the two PDF indexes. This rebuilds the topic and page assignments without changing answer keys or worked solutions.
 
 ## Add explanations
 
