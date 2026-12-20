@@ -30,3 +30,10 @@ table{font-variant-numeric:tabular-nums}
 .modes{grid-template-columns:repeat(6,minmax(0,1fr))}
 .modes button{grid-column:span 2}
 .modes button:nth-child(n+4){grid-column:span 3}
+#missed:not([hidden]){display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:14px 0}
+#missed button{padding:7px 11px}
+#missed button[aria-current=true]{background:#244ecc;color:white}
+#breakdown p{padding:12px 15px;border-left:3px solid #ced7eb;background:#f8faff;margin:8px 0}
+#breakdown strong{display:block;margin-bottom:4px}
+#breakdown .rightOption{border-color:#244ecc;background:#eef4ff}
+#breakdown .yourOption{border-color:#b45309;background:#fff7ed}

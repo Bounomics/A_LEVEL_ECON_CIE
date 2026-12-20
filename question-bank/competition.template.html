@@ -35,13 +35,14 @@
 <div id="summary" hidden aria-live="polite"></div>
 <div class="row spread clockRow"><b id="progress"></b><span id="answered"></span><span id="timer" role="timer">00:00</span></div>
 <progress id="bar"></progress>
+<nav id="missed" aria-label="Review mistakes" hidden></nav>
 <article>
 <div class="row spread"><span id="tag"></span><span id="ref"></span></div>
 <h2 id="heading"></h2>
 <button id="zoom"><img id="paper" alt=""><span>⤢ Enlarge</span></button>
 <div class="row picks" id="choices"><button>A</button><button>B</button><button>C</button><button>D</button></div>
 <div id="feedback" hidden>
-<p id="result"></p>
+<p id="result"></p><div id="breakdown"></div>
 <details id="details"><summary>Worked explanation</summary><p id="reason"></p><div id="graph"></div></details>
 </div>
 <div class="row nav"><button id="prev">← Previous</button><button id="next">Next →</button><button class="primary" id="submit">Submit test</button></div>
@@ -51,5 +52,5 @@
 <p id="notice" role="alert"></p>
 </main>
 <dialog><button id="closeZoom">Close ×</button><div><img id="large" alt=""></div></dialog>
-<script src="data.js"></script><script src="explanations.js"></script><script src="diagrams.js"></script>
+<script src="data.js"></script><script src="explanations.js"></script><script src="option-notes.js"></script><script src="diagrams.js"></script>
 <script src="competition.js"></script></body></html>

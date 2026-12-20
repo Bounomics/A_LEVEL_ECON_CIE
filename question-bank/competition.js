@@ -168,6 +168,7 @@ async function startTest(practice){
   picks=Array(test.length).fill('');finished=false;
   el('lobby').hidden=true;el('round').hidden=false;el('summary').hidden=true;
   el('leave').textContent='Exit test';el('testTitle').textContent=modeLabel(mode)+(unranked?' · Unranked':' challenge');
+  el('missed').hidden=true;el('missed').replaceChildren();el('breakdown').replaceChildren();
   busy(false);show(0);scrollTopOfTest();
   startTime=Date.now();runClock();
  }catch(err){
@@ -202,6 +203,39 @@ function paint(){
   b.onclick=()=>{show(i);scrollTopOfTest()};el('jump').append(b);
  });
 }
+function reviewMistakes(){
+ const nav=el('missed');
+ nav.replaceChildren();
+ const missed=test.map((q,i)=>q.answer===picks[i]?-1:i).filter(i=>i>=0);
+ nav.hidden=!missed.length;
+ if(!missed.length)return 0;
+ nav.append('Review mistakes ('+missed.length+') ');
+ for(const i of missed){
+  const button=document.createElement('button');
+  button.textContent='Q'+(i+1);
+  button.dataset.index=i;
+  button.onclick=()=>{show(i);scrollTopOfTest()};
+  nav.append(button);
+ }
+ return missed[0];
+}
+function explainOptions(key,answer,chosen){
+ const box=el('breakdown');
+ box.replaceChildren();
+ if(answer===chosen)return;
+ const notes=optionNotes[key];
+ if(!notes){
+  box.textContent='Individual option explanations are not available yet.';
+  return;
+ }
+ for(const letter of [answer,chosen,...[...'ABCD'].filter(x=>x!==answer&&x!==chosen)]){
+  const row=document.createElement('p'),title=document.createElement('strong');
+  row.className=letter===answer?'rightOption':letter===chosen?'yourOption':'';
+  title.textContent=letter+' · '+(letter===answer?'Correct':letter===chosen?'Your answer · Incorrect':'Incorrect');
+  row.append(title,notes['ABCD'.indexOf(letter)]);
+  box.append(row);
+ }
+}
 function show(i){
  pos=i;const q=test[i];
  el('tag').textContent=q.level+' '+q.unit;
@@ -211,7 +245,9 @@ function show(i){
  if(finished){
   el('result').textContent=(picks[i]===q.answer?'Correct':'You chose '+picks[i])+' · Answer '+q.answer;
   const k=q.session+q.variant+String(q.n).padStart(2,'0');
-  el('details').open=false;el('details').hidden=!worked[k];
+  for(const b of el('missed').children)b.setAttribute('aria-current',Number(b.dataset.index)===i);
+  explainOptions(k,q.answer,picks[i]);
+  el('details').open=picks[i]!==q.answer&&!!worked[k];el('details').hidden=!worked[k];
   el('reason').textContent=worked[k]||'';diagram(k);
  }
  paint();
@@ -237,7 +273,7 @@ el('submit').onclick=async()=>{
   finished=true;
   el('summary').textContent=(unranked?'Unranked':nickname)+' · '+score+' / '+test.length+' correct · '+Math.round(100*score/test.length)+'% · '+formatTime(seconds);
   el('summary').hidden=false;el('leave').textContent='View leaderboard';
-  busy(false);show(0);scrollTopOfTest();
+  busy(false);show(reviewMistakes());scrollTopOfTest();
  }catch(err){
   runClock();busy(false);paint();note(err.message.includes('expired')?err.message:'Score not confirmed. Retry submission when connected.');
  }finally{el('submit').textContent='Submit test'}
