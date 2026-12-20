@@ -28,15 +28,16 @@ function ranking(mode,tab) {
   }
   return Array.from(best.values()).sort((a,b)=>a.seconds-b.seconds || b.score-a.score || a.name.localeCompare(b.name)).slice(0,20);
 }
-const lengths = {AS:29,A2:24,Complete:53};
+const lengths = {AS:29,A2:24,Complete:53,AS_10:10,A2_10:10};
 function handle(p) {
   const mode=p.mode;
   if (!Object.keys(lengths).includes(mode)) return {error:'Invalid test.'};
   if (p.action==='board') return {leaders:ranking(mode,sheet())};
   if (p.action==='start') {
     if (typeof p.name!=='string'|| !/^[A-Za-z][A-Za-z0-9_-]{1,19}$/.test(p.name)) return {error:'Choose a nickname starting with a letter.'};
-    const ids=Object.keys(pools).filter(u=>mode==='Complete'||(Number(u)<7?'AS':'A2')===mode)
-      .sort((a,b)=>Number(a)-Number(b)).map(u=>{
+    const units=Object.keys(pools).filter(u=>mode==='Complete'||(Number(u)<7?'AS':'A2')===mode.slice(0,2));
+    while (units.length>lengths[mode]) units.splice(Math.floor(Math.random()*units.length),1);
+    const ids=units.sort((a,b)=>Number(a)-Number(b)).map(u=>{
         const pool=pools[u];
         return pool[Math.floor(Math.random()*pool.length)];
       });

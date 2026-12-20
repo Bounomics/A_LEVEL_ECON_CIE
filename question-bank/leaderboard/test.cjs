@@ -23,14 +23,15 @@ const handle=vm.runInNewContext(fs.readFileSync(__dirname+'/Code.gs','utf8')+'\n
 });
 const bank=JSON.parse(fs.readFileSync(__dirname+'/../data.js','utf8').slice(11).trim().slice(0,-1));
 const index=new Map(bank.map(q=>[q.id,q]));
-for(const [mode,n] of Object.entries({AS:29,A2:24,Complete:53})){
+for(const [mode,n] of Object.entries({AS:29,A2:24,Complete:53,AS_10:10,A2_10:10})){
  const send=(action,args={})=>handle({action,mode,...args});
+ assert.equal(send('board').leaders.length,0);
  assert(send('start',{name:'=formula'}).error);
  for(const name of ['Fox','Blue','Fox']){
   const {ids,token}=send('start',{name});
   const qs=ids.map(id=>index.get(id));
   assert.equal(new Set(qs.map(q=>q.unit)).size,n);
-  assert(qs.every(q=>q.answer && /^\d+\.\d+$/.test(q.unit) && (mode==='Complete'||q.level===mode)));
+  assert(qs.every(q=>q.answer && /^\d+\.\d+$/.test(q.unit) && (mode==='Complete'||q.level===mode.slice(0,2))));
   assert(send('finish',{token,answers:'A'}).error);
   const answers=qs.map(q=>q.answer).join('');
   now+=60500;
@@ -42,8 +43,8 @@ for(const [mode,n] of Object.entries({AS:29,A2:24,Complete:53})){
  const board=send('board').leaders;
  assert.equal(board.length,2);assert(board.every(s=>s.score===n));
 }
-assert.equal(rows.length,10);
-console.log('Three pools, scoring, validation, ties, repeat aliases and duplicate submission checks passed.');
+assert.equal(rows.length,16);
+console.log('Five modes, scoring, validation, ties, repeat aliases and duplicate submission checks passed.');
 
 const fast=handle({action:'start',mode:'AS',name:'Quick'});
 now+=29000;

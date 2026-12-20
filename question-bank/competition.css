@@ -26,3 +26,7 @@ progress{width:100%;height:9px;accent-color:#244ecc;margin:8px 0 18px}
 #timer{font-variant-numeric:tabular-nums;font-size:18px;color:#1d40a5;background:#edf3ff;border-radius:8px;padding:4px 10px;font-weight:700}
 table{font-variant-numeric:tabular-nums}
 @media(max-width:500px){.clockRow,table{font-size:13px}.clockRow{gap:4px}#timer{font-size:15px;padding:4px 6px}}
+
+.modes{grid-template-columns:repeat(6,minmax(0,1fr))}
+.modes button{grid-column:span 2}
+.modes button:nth-child(n+4){grid-column:span 3}

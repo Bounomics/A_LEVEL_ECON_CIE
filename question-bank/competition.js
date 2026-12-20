@@ -2,7 +2,8 @@
 // Public /exec address only. Keep Google credentials out of the repository.
 const endpoint = 'https://script.google.com/macros/s/AKfycbzbW_VVYOuAoQXKbAgJtxFc-QIMm2qxdR-_SyuQuo5Gbl5kgyN_TqoHa9S1X_xa0PIM/exec';
 const el=id=>document.getElementById(id);
-const types={AS:['1.1 – 6.5',29],A2:['7.1 – 11.6',24],Complete:['1.1 – 11.6',53]};
+const types={AS:['1.1 – 6.5',29],A2:['7.1 – 11.6',24],Complete:['1.1 – 11.6',53],AS_10:['1.1 – 6.5',10],A2_10:['7.1 – 11.6',10]};
+const modeLabel=type=>type.endsWith('10')?type.slice(0,2)+' quick':type;
 const eligible=bank.filter(q=>q.answer && /^\d+\.\d+$/.test(q.unit));
 const byId=new Map(eligible.map(q=>[q.id,q]));
 const pools=new Map();
@@ -50,7 +51,7 @@ async function api(action,fields={}){
 async function refresh(){
  const id=++request;
  el('leaders').replaceChildren();
- el('scope').textContent=mode+' · '+(endpoint?'Class':'This browser only')+' · Fastest attempt per nickname';
+ el('scope').textContent=modeLabel(mode)+' · '+(endpoint?'Class':'This browser only')+' · Fastest attempt per nickname';
  el('boardState').textContent='Loading…';
  try{
   const leaders=endpoint?(await api('board')).leaders:localScores();
@@ -67,13 +68,13 @@ async function refresh(){
 function select(type){
  mode=type;
  for(const b of el('modes').children)b.setAttribute('aria-pressed',b.dataset.type===mode);
- el('startTitle').textContent=mode+' · '+types[mode][1]+' questions';
+ el('startTitle').textContent=modeLabel(mode)+' · '+types[mode][1]+' questions';
  el('privacy').textContent=endpoint?'Choose a unique alias. Your nickname and fastest time and score will be visible to other players. Avoid real names.':'Scores stay in this browser. Use a different nickname for each player.';
  refresh();
 }
 for(const [type,[range,count]] of Object.entries(types)){
  const b=document.createElement('button');b.dataset.type=type;
- b.innerHTML=type+'<b>'+count+'</b><small>Units '+range+'</small>';
+ b.innerHTML=modeLabel(type)+'<b>'+count+'</b><small>Units '+range+'</small>';
  b.onclick=()=>select(type);
  el('modes').append(b);
 }
@@ -89,17 +90,20 @@ el('startForm').onsubmit=async e=>{
  if(!/^[A-Za-z][A-Za-z0-9_-]{1,19}$/.test(nickname)){
   note('Use 2–20 characters starting with a letter. Letters, digits, _ and - are allowed.');return;
  }
- const groups=[...pools.values()].filter(g=>mode==='Complete'||g[0].level===mode);
+ const groups=[...pools.values()].filter(g=>mode==='Complete'||g[0].level===mode.slice(0,2));
  busy(true);note();el('start').textContent='Preparing…';
  try{
   if(endpoint){
    const attempt=await api('start',{name:nickname});
    token=attempt.token;test=attempt.ids.map(id=>byId.get(id));
-  }else test=groups.map(group=>group[Math.floor(Math.random()*group.length)]);
-  if(test.length!==types[mode][1]||test.some((q,i)=>!q||q.unit!==groups[i][0].unit))throw Error();
+  }else{
+   while(groups.length>types[mode][1])groups.splice(Math.floor(Math.random()*groups.length),1);
+   test=groups.map(group=>group[Math.floor(Math.random()*group.length)]);
+  }
+  if(test.length!==types[mode][1]||test.some(q=>!q||!groups.includes(pools.get(q.unit)))||new Set(test.map(q=>q.unit)).size!==test.length)throw Error();
   picks=Array(test.length).fill('');finished=false;
   el('lobby').hidden=true;el('round').hidden=false;el('summary').hidden=true;
-  el('leave').textContent='Exit test';el('testTitle').textContent=mode+' challenge';
+  el('leave').textContent='Exit test';el('testTitle').textContent=modeLabel(mode)+' challenge';
   busy(false);show(0);scrollTopOfTest();
   startTime=Date.now();runClock();
  }catch{busy(false);note('Could not prepare the test. Check the class connection and try again.')}
