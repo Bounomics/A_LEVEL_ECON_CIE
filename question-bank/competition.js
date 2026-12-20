@@ -41,11 +41,22 @@ function saveLocal(score,seconds){
  catch{note('Storage blocked. Rankings last only until this page closes.')}
 }
 async function api(action,fields={}){
- const res=await fetch(endpoint,{method:'POST',body:JSON.stringify({action,mode,...fields}),
-  headers:{'Content-Type':'text/plain;charset=utf-8'},signal:AbortSignal.timeout(30000)});
- if(!res.ok)throw Error();
- const value=await res.json();
- if(value.error)throw new Error(value.error);
+ const controller=new AbortController();
+ const timeout=setTimeout(()=>controller.abort(),30000);
+ let value;
+ try{
+  const res=await fetch(endpoint,{method:'POST',body:JSON.stringify({action,mode,...fields}),
+   credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal});
+  if(!res.ok)throw Error('Google returned HTTP '+res.status+'. Check the web app access settings.');
+  try{value=await res.json()}
+  catch{throw Error('Google returned an unexpected page. Check that web app access is set to Anyone.')}
+ }catch(err){
+  if(controller.signal.aborted)throw Error('Google took longer than 30 seconds. Please retry.');
+  if(err instanceof TypeError)throw Error('The browser could not reach the class script. Try opening the test in a new tab.');
+  throw err;
+ }finally{clearTimeout(timeout)}
+ if(value.error==='Invalid test.')throw Error('The deployed Google script does not recognise '+mode+'. Update the existing deployment to the latest Code.gs.');
+ if(value.error)throw Error(value.error);
  return value;
 }
 async function refresh(){
@@ -67,6 +78,7 @@ async function refresh(){
 }
 function select(type){
  mode=type;
+ el('recovery').hidden=true;
  for(const b of el('modes').children)b.setAttribute('aria-pressed',b.dataset.type===mode);
  el('startTitle').textContent=modeLabel(mode)+' · '+types[mode][1]+' questions';
  el('privacy').textContent=endpoint?'Choose a unique alias. Your nickname and fastest time and score will be visible to other players. Avoid real names.':'Scores stay in this browser. Use a different nickname for each player.';
@@ -84,29 +96,45 @@ function busy(value){
  for(const b of document.querySelectorAll('#modes button,#start,#alias,#round button'))b.disabled=value;
 }
 function scrollTopOfTest(){el('round').scrollIntoView({block:'start'})}
-el('startForm').onsubmit=async e=>{
+let unranked=false;
+el('practiceTest').onclick=()=>startTest(true);
+el('startForm').onsubmit=e=>{
  e.preventDefault();
  nickname=el('alias').value.trim();
  if(!/^[A-Za-z][A-Za-z0-9_-]{1,19}$/.test(nickname)){
   note('Use 2–20 characters starting with a letter. Letters, digits, _ and - are allowed.');return;
  }
+ startTest(false);
+};
+async function startTest(practice){
+ if(pending)return;
+ unranked=practice;
+ el('recovery').hidden=true;
  const groups=[...pools.values()].filter(g=>mode==='Complete'||g[0].level===mode.slice(0,2));
  busy(true);note();el('start').textContent='Preparing…';
  try{
-  if(endpoint){
+  if(endpoint&&!unranked){
    const attempt=await api('start',{name:nickname});
+   if(!attempt.token||!Array.isArray(attempt.ids))throw Error('The class script did not return a test. Check the deployed Code.gs version.');
    token=attempt.token;test=attempt.ids.map(id=>byId.get(id));
   }else{
    while(groups.length>types[mode][1])groups.splice(Math.floor(Math.random()*groups.length),1);
    test=groups.map(group=>group[Math.floor(Math.random()*group.length)]);
   }
-  if(test.length!==types[mode][1]||test.some(q=>!q||!groups.includes(pools.get(q.unit)))||new Set(test.map(q=>q.unit)).size!==test.length)throw Error();
+  if(test.length!==types[mode][1]||test.some(q=>!q||!groups.includes(pools.get(q.unit)))||new Set(test.map(q=>q.unit)).size!==test.length)throw Error('The class questions do not match this bank. Reload the page and check the deployed Code.gs version.');
   picks=Array(test.length).fill('');finished=false;
   el('lobby').hidden=true;el('round').hidden=false;el('summary').hidden=true;
-  el('leave').textContent='Exit test';el('testTitle').textContent=modeLabel(mode)+' challenge';
+  el('leave').textContent='Exit test';el('testTitle').textContent=modeLabel(mode)+(unranked?' · Unranked':' challenge');
   busy(false);show(0);scrollTopOfTest();
   startTime=Date.now();runClock();
- }catch{busy(false);note('Could not prepare the test. Check the class connection and try again.')}
+ }catch(err){
+  busy(false);
+  el('startError').textContent=err.message;
+  const url=new URL(location.href);
+  url.searchParams.set('test',mode);
+  el('direct').href=url.href;
+  el('recovery').hidden=false;
+ }
  finally{el('start').textContent='Start test →'}
 };
 function paint(){
@@ -157,14 +185,14 @@ el('submit').onclick=async()=>{
  clearInterval(interval);tick();
  busy(true);note();el('submit').textContent='Marking…';
  try{
-  const {score,seconds}=endpoint?await api('finish',{token,answers:picks.join('')}):
+  const {score,seconds}=endpoint&&!unranked?await api('finish',{token,answers:picks.join('')}):
    {score:test.filter((q,i)=>q.answer===picks[i]).length,seconds:elapsed()};
   if(!Number.isInteger(seconds)||seconds<0)throw Error();
   el('timer').textContent=formatTime(seconds);
   if(!Number.isInteger(score)||score<0||score>test.length)throw Error();
-  if(!endpoint)saveLocal(score,seconds);
+  if(!endpoint&&!unranked)saveLocal(score,seconds);
   finished=true;
-  el('summary').textContent=nickname+' · '+score+' / '+test.length+' correct · '+Math.round(100*score/test.length)+'% · '+formatTime(seconds);
+  el('summary').textContent=(unranked?'Unranked':nickname)+' · '+score+' / '+test.length+' correct · '+Math.round(100*score/test.length)+'% · '+formatTime(seconds);
   el('summary').hidden=false;el('leave').textContent='View leaderboard';
   busy(false);show(0);scrollTopOfTest();
  }catch(err){
