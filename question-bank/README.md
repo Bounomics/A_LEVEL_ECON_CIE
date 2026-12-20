@@ -34,3 +34,21 @@ Run `python sync_topics.py` after changing the two PDF indexes. This rebuilds th
 ## Add explanations
 
 Add a property to `worked` in **explanations.js** for each new solution. For example, the key for `9708_s22_qp_11_Q03` is `s221103` (session, variant, two-digit question). Use plain text and escape embedded quotes. The worked filter updates automatically. Diagrams live in `diagram()` in **app.js**.
+
+## Competition
+
+Open [competition.html](competition.html) or select **Enter competition** from the practice bank. You can preselect a test with `?test=AS`, `?test=A2` or `?test=Complete`. The draw selects one scored question per numbered subsection (29 AS, 24 A2, 53 complete). All answers must be selected. After submitting, review each answer and open worked explanations where available. The top 20 nicknames appear in each ranking. Ties share a place.
+
+```html
+<iframe title="Economics challenge" src="https://bounomics.github.io/A_LEVEL_ECON_CIE/question-bank/competition.html" width="100%" height="1050" style="display:block;border:0;background:white"></iframe>
+```
+
+### Connect a Google Sheet
+
+1. Create a private spreadsheet at https://sheets.new. Select **Extensions → Apps Script**.
+2. Replace the example contents of Code.gs with the entire [generated Code.gs](leaderboard/Code.gs). Save. Select **setup**, click **Run** and authorise it in your Google account. Check for the **MCQ Scores** tab.
+3. Choose **Deploy → New deployment → Web app**. Execute as yourself and choose **Anyone** for access if your school permits public web apps. Deploy and copy the web app URL ending in `/exec`. Keep the spreadsheet private.
+4. Set `endpoint` at the top of competition.js to that public URL in quotes. Run `python build_embed.py` and publish the updated files. Open the competition in two browsers. Both should show **Class** and display the same scores after refreshing. Leave the endpoint empty for browser-only rankings.
+5. If the question pools change, regenerate the files, replace the script with the updated Code.gs, and deploy a new version under **Manage deployments**. Use `node leaderboard/test.cjs` for local checks with simulated Google services.
+
+Use unique aliases only. Scores and nicknames can be viewed by anyone with the web app address. The private spreadsheet stores the date, test, alias, marks, total and attempt ID. Clear the data rows below the heading to restart all rankings. Public access allows repeat attempts and impersonation. This is for informal revision, since the practice bank also contains the answer key. Google quotas apply. Finish in one sitting. Reloading loses progress and Google can evict cached attempts before six hours.

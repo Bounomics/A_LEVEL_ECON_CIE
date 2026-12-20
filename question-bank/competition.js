@@ -1,0 +1,158 @@
+'use strict';
+// Public /exec address only. Keep Google credentials out of the repository.
+const endpoint = '';
+const el=id=>document.getElementById(id);
+const types={AS:['1.1 – 6.5',29],A2:['7.1 – 11.6',24],Complete:['1.1 – 11.6',53]};
+const eligible=bank.filter(q=>q.answer && /^\d+\.\d+$/.test(q.unit));
+const byId=new Map(eligible.map(q=>[q.id,q]));
+const pools=new Map();
+for(const q of eligible){
+ if(!pools.has(q.unit))pools.set(q.unit,[]);
+ pools.get(q.unit).push(q);
+}
+const memory={};
+let mode='AS',test=[],picks=[],pos=0,finished=false,token='',nickname='',pending=false,request=0;
+function note(message=''){el('notice').textContent=message}
+function localScores(){
+ try{return JSON.parse(localStorage.getItem('9708-scores-'+mode))||memory[mode]||[]}
+ catch{return memory[mode]||[]}
+}
+function saveLocal(score){
+ const board=localScores();
+ const previous=board.find(s=>s.name.toLowerCase()===nickname.toLowerCase());
+ if(previous)previous.score=Math.max(previous.score,score);
+ else board.push({name:nickname,score});
+ board.sort((a,b)=>b.score-a.score||a.name.localeCompare(b.name));
+ memory[mode]=board;
+ try{localStorage.setItem('9708-scores-'+mode,JSON.stringify(board))}
+ catch{note('Storage blocked. Rankings last only until this page closes.')}
+}
+async function api(action,fields={}){
+ const res=await fetch(endpoint,{method:'POST',body:JSON.stringify({action,mode,...fields}),
+  headers:{'Content-Type':'text/plain;charset=utf-8'},signal:AbortSignal.timeout(30000)});
+ if(!res.ok)throw Error();
+ const value=await res.json();
+ if(value.error)throw new Error(value.error);
+ return value;
+}
+async function refresh(){
+ const id=++request;
+ el('leaders').replaceChildren();
+ el('scope').textContent=mode+' · '+(endpoint?'Class':'This browser only')+' · Best score per nickname';
+ el('boardState').textContent='Loading…';
+ try{
+  const leaders=endpoint?(await api('board')).leaders:localScores();
+  if(id!==request)return;
+  let rank=1;
+  leaders.slice(0,20).forEach(({name,score},i)=>{
+   if(i && leaders[i-1].score!==score)rank=i+1;
+   const row=el('leaders').insertRow();
+   for(const value of [rank,name,score+' / '+types[mode][1]])row.insertCell().textContent=value;
+  });
+  el('boardState').textContent=leaders.length?'Top 20 · Equal scores share a rank.':'No scores yet. Be the first to finish.';
+ }catch{if(id===request)el('boardState').textContent='Unable to load the class leaderboard. Try Refresh.'}
+}
+function select(type){
+ mode=type;
+ for(const b of el('modes').children)b.setAttribute('aria-pressed',b.dataset.type===mode);
+ el('startTitle').textContent=mode+' · '+types[mode][1]+' questions';
+ el('privacy').textContent=endpoint?'Choose a unique alias. Your nickname and best score will be visible to other players. Avoid real names.':'Scores stay in this browser. Use a different nickname for each player.';
+ refresh();
+}
+for(const [type,[range,count]] of Object.entries(types)){
+ const b=document.createElement('button');b.dataset.type=type;
+ b.innerHTML=type+'<b>'+count+'</b><small>Units '+range+'</small>';
+ b.onclick=()=>select(type);
+ el('modes').append(b);
+}
+el('refresh').onclick=refresh;
+function busy(value){
+ pending=value;
+ for(const b of document.querySelectorAll('#modes button,#start,#alias,#round button'))b.disabled=value;
+}
+function scrollTopOfTest(){el('round').scrollIntoView({block:'start'})}
+el('startForm').onsubmit=async e=>{
+ e.preventDefault();
+ nickname=el('alias').value.trim();
+ if(!/^[A-Za-z][A-Za-z0-9_-]{1,19}$/.test(nickname)){
+  note('Use 2–20 characters starting with a letter. Letters, digits, _ and - are allowed.');return;
+ }
+ const groups=[...pools.values()].filter(g=>mode==='Complete'||g[0].level===mode);
+ busy(true);note();el('start').textContent='Preparing…';
+ try{
+  if(endpoint){
+   const attempt=await api('start',{name:nickname});
+   token=attempt.token;test=attempt.ids.map(id=>byId.get(id));
+  }else test=groups.map(group=>group[Math.floor(Math.random()*group.length)]);
+  if(test.length!==types[mode][1]||test.some((q,i)=>!q||q.unit!==groups[i][0].unit))throw Error();
+  picks=Array(test.length).fill('');finished=false;
+  el('lobby').hidden=true;el('round').hidden=false;el('summary').hidden=true;
+  el('leave').textContent='Exit test';el('testTitle').textContent=mode+' challenge';
+  busy(false);show(0);scrollTopOfTest();
+ }catch{busy(false);note('Could not prepare the test. Check the class connection and try again.')}
+ finally{el('start').textContent='Start test →'}
+};
+function paint(){
+ const count=picks.filter(Boolean).length;
+ el('progress').textContent='Question '+(pos+1)+' of '+test.length;
+ el('answered').textContent=finished?'Review':count+' answered';
+ el('bar').max=test.length;el('bar').value=count;
+ for(const b of el('choices').children){
+  const active=b.textContent===picks[pos];
+  b.className=finished && b.textContent===test[pos].answer?'correct':active?(finished?'wrong':'selected'):'';
+  b.disabled=finished;b.setAttribute('aria-pressed',active);
+ }
+ el('submit').hidden=finished;
+ el('submit').disabled=count!==test.length;
+ el('prev').disabled=!pos;el('next').disabled=pos===test.length-1;
+ el('jump').replaceChildren();
+ test.forEach((q,i)=>{
+  const b=document.createElement('button');b.textContent=i+1;
+  b.className=finished&&picks[i]!==q.answer?'miss':picks[i]?'filled':'';
+  b.setAttribute('aria-current',pos===i);
+  b.setAttribute('aria-label','Question '+(i+1)+(finished?(q.answer===picks[i]?' correct':' incorrect'):picks[i]?' answered':' unanswered'));
+  b.onclick=()=>{show(i);scrollTopOfTest()};el('jump').append(b);
+ });
+}
+function show(i){
+ pos=i;const q=test[i];
+ el('tag').textContent=q.level+' '+q.unit;
+ el('heading').textContent=q.topic;el('ref').textContent=q.id;
+ el('paper').alt=q.text;el('paper').src='images/'+q.id+'.png';
+ el('feedback').hidden=!finished;
+ if(finished){
+  el('result').textContent=(picks[i]===q.answer?'Correct':'You chose '+picks[i])+' · Answer '+q.answer;
+  const k=q.session+q.variant+String(q.n).padStart(2,'0');
+  el('details').open=false;el('details').hidden=!worked[k];
+  el('reason').textContent=worked[k]||'';diagram(k);
+ }
+ paint();
+}
+for(const b of el('choices').children)b.onclick=()=>{
+ if(!finished&&!pending){picks[pos]=b.textContent;paint()}
+};
+el('prev').onclick=()=>show(pos-1);
+el('next').onclick=()=>show(pos+1);
+el('zoom').onclick=()=>{el('large').src=el('paper').src;el('large').alt=el('paper').alt;document.querySelector('dialog').showModal()};
+el('closeZoom').onclick=()=>document.querySelector('dialog').close();
+el('submit').onclick=async()=>{
+ if(pending||finished||picks.includes(''))return;
+ busy(true);note();el('submit').textContent='Marking…';
+ try{
+  const score=endpoint?(await api('finish',{token,answers:picks.join('')})).score:test.filter((q,i)=>q.answer===picks[i]).length;
+  if(!Number.isInteger(score)||score<0||score>test.length)throw Error();
+  if(!endpoint)saveLocal(score);
+  finished=true;
+  el('summary').textContent=nickname+' · '+score+' / '+test.length+' correct · '+Math.round(100*score/test.length)+'%';
+  el('summary').hidden=false;el('leave').textContent='View leaderboard';
+  busy(false);show(0);scrollTopOfTest();
+ }catch(err){
+  busy(false);paint();note(err.message.includes('expired')?err.message:'Score not confirmed. Retry submission when connected.');
+ }finally{el('submit').textContent='Submit test'}
+};
+el('leave').onclick=()=>{
+ if(!finished&&!confirm('Exit without submitting? Your answers will be lost.'))return;
+ el('round').hidden=true;el('lobby').hidden=false;note();select(mode);el('lobby').scrollIntoView();
+};
+const initial=new URLSearchParams(location.search).get('test');
+select(Object.keys(types).includes(initial)?initial:'AS');

@@ -1,0 +1,50 @@
+<!-- Generated from competition.template.html by build_embed.py -->
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Economics 9708 · Competition</title>
+<link rel="stylesheet" href="style.css?v=be94fec02ea1"><link rel="stylesheet" href="competition.css?v=c8f4dd328352">
+</head><body><main class="wrap">
+<div id="lobby">
+<div class="row title"><h1>Economics challenge</h1><a href="practice.html">Practice bank ↗</a></div>
+<p>One random question per subsection. One point per correct answer. Review answers after submitting.</p>
+<div class="modes" id="modes"></div>
+<div class="grid">
+<article>
+<h2 id="startTitle"></h2>
+<form id="startForm">
+<label>Competition nickname<input id="alias" autocomplete="off" required maxlength="20" minlength="2" placeholder="e.g. BlueFox17"></label>
+<p id="privacy"></p>
+<button class="primary" id="start">Start test →</button>
+</form>
+</article>
+<article>
+<div class="row spread"><h2>Leaderboard</h2><button id="refresh">Refresh</button></div>
+<p id="scope"></p>
+<table><thead><tr><th>Rank</th><th>Nickname</th><th>Score</th></tr></thead><tbody id="leaders"></tbody></table>
+<p id="boardState" role="status"></p>
+</article></div>
+</div>
+<div id="round" hidden>
+<div class="row spread title"><h1 id="testTitle"></h1><button id="leave">Exit test</button></div>
+<div id="summary" hidden aria-live="polite"></div>
+<div class="row spread"><b id="progress"></b><span id="answered"></span></div>
+<progress id="bar"></progress>
+<article>
+<div class="row spread"><span id="tag"></span><span id="ref"></span></div>
+<h2 id="heading"></h2>
+<button id="zoom"><img id="paper" alt=""><span>⤢ Enlarge</span></button>
+<div class="row picks" id="choices"><button>A</button><button>B</button><button>C</button><button>D</button></div>
+<div id="feedback" hidden>
+<p id="result"></p>
+<details id="details"><summary>Worked explanation</summary><p id="reason"></p><div id="graph"></div></details>
+</div>
+<div class="row nav"><button id="prev">← Previous</button><button id="next">Next →</button><button class="primary" id="submit">Submit test</button></div>
+</article>
+<nav id="jump" aria-label="Question navigator"></nav>
+</div>
+<p id="notice" role="alert"></p>
+</main>
+<dialog><button id="closeZoom">Close ×</button><div><img id="large" alt=""></div></dialog>
+<script src="data.js?v=3e6232842f40"></script><script src="explanations.js?v=e548cce7ec9c"></script><script src="diagrams.js?v=e065031f9057"></script>
+<script src="competition.js?v=3b1ab856aa6a"></script></body></html>
