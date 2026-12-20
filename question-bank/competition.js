@@ -24,7 +24,7 @@ function runClock(){
  tick();
  interval=setInterval(tick,250);
 }
-function compare(a,b){return a.seconds-b.seconds||b.score-a.score}
+function compare(a,b){return b.score-a.score||a.seconds-b.seconds}
 function note(message=''){el('notice').textContent=message}
 function localScores(){
  try{return JSON.parse(localStorage.getItem('9708-timed-'+mode))||memory[mode]||[]}
@@ -105,13 +105,13 @@ async function directRequest(payload){
 async function refresh(){
  const id=++request;
  el('leaders').replaceChildren();
- el('scope').textContent=modeLabel(mode)+' · '+(endpoint?'Class':'This browser only')+' · Fastest attempt per nickname';
+ el('scope').textContent=modeLabel(mode)+' · '+(endpoint?'Class':'This browser only')+' · Best score per nickname';
  el('boardState').textContent='Loading…';
  try{
   const leaders=endpoint?(await api('board')).leaders:localScores();
   if(id!==request)return;
   let rank=1;
-  leaders.slice(0,20).forEach(({name,score,seconds},i)=>{
+  leaders.sort(compare).slice(0,20).forEach(({name,score,seconds},i)=>{
    if(i && compare(leaders[i-1],leaders[i]))rank=i+1;
    const row=el('leaders').insertRow();
    for(const value of [rank,name,score+' / '+types[mode][1],formatTime(seconds)])row.insertCell().textContent=value;
@@ -124,7 +124,7 @@ function select(type){
  el('recovery').hidden=true;
  for(const b of el('modes').children)b.setAttribute('aria-pressed',b.dataset.type===mode);
  el('startTitle').textContent=modeLabel(mode)+' · '+types[mode][1]+' questions';
- el('privacy').textContent=endpoint?'Choose a unique alias. Your nickname and fastest time and score will be visible to other players. Avoid real names.':'Scores stay in this browser. Use a different nickname for each player.';
+ el('privacy').textContent=endpoint?'Choose a unique alias. Your nickname and best score and time will be visible to other players. Avoid real names.':'Scores stay in this browser. Use a different nickname for each player.';
  refresh();
 }
 for(const [type,[range,count]] of Object.entries(types)){

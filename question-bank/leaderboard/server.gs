@@ -23,10 +23,10 @@ function ranking(mode,tab) {
     if (!Number.isInteger(seconds) || seconds<0 || test !== mode || total !== lengths[mode] || !Number.isInteger(score)) continue;
     const id = String(name).toLowerCase();
     const prev=best.get(id);
-    if (!prev || seconds<prev.seconds || (seconds===prev.seconds && score>prev.score))
+    if (!prev || score>prev.score || (score===prev.score && seconds<prev.seconds))
       best.set(id,{name:String(name),score,seconds});
   }
-  return Array.from(best.values()).sort((a,b)=>a.seconds-b.seconds || b.score-a.score || a.name.localeCompare(b.name)).slice(0,20);
+  return Array.from(best.values()).sort((a,b)=>b.score-a.score || a.seconds-b.seconds || a.name.localeCompare(b.name)).slice(0,20);
 }
 const lengths = {AS:29,A2:24,Complete:53,AS_10:10,A2_10:10};
 function handle(p) {

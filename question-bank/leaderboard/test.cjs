@@ -52,10 +52,10 @@ now+=29000;
 const wrong=fast.ids.map(id=>index.get(id).answer==='A'?'B':'A').join('');
 handle({action:'finish',mode:'AS',token:fast.token,answers:wrong,seconds:1});
 const leaders=handle({action:'board',mode:'AS'}).leaders;
-assert.equal(leaders[0].name,'Quick');
-assert.equal(leaders[0].seconds,29);
-assert.equal(leaders[0].score,0);
-console.log('Verified server timing, duplicate timing and fastest-first rankings.');
+assert.equal(leaders.at(-1).name,'Quick');
+assert.equal(leaders.at(-1).seconds,29);
+assert.equal(leaders.at(-1).score,0);
+console.log('Verified server timing, duplicate timing and score-first rankings.');
 const tie=handle({action:'start',mode:'AS',name:'Zed'});
 now+=29000;
 handle({action:'finish',mode:'AS',token:tie.token,answers:tie.ids.map(id=>index.get(id).answer).join('')});
@@ -70,3 +70,13 @@ vm.runInNewContext(html.slice(8,-9),{window:{parent}});
 assert.equal(reply.origin,'https://bounomics.github.io');
 assert.equal(reply.data.bridge,bridge);
 assert.equal(reply.data.value.leaders[0].name,'Zed');
+
+for(const mode of ['AS_10','A2_10']){
+ for(const [name,score,seconds] of [['Ace',10,180],['Rapid',9,30],['Ace',9,15],['Star',10,120]]){
+  rows.push([new Date(),mode,name,score,10,'attempt',seconds]);
+ }
+ const results=handle({action:'board',mode}).leaders;
+ assert(results.findIndex(r=>r.name==='Star')<results.findIndex(r=>r.name==='Ace'));
+ assert.equal(results.find(r=>r.name==='Ace').seconds,180);
+ assert.equal(results.at(-1).name,'Rapid');
+}
