@@ -12,19 +12,31 @@ for(const q of eligible){
 }
 const memory={};
 let mode='AS',test=[],picks=[],pos=0,finished=false,token='',nickname='',pending=false,request=0;
+let startTime,interval;
+function formatTime(seconds){
+ return [Math.floor(seconds/60),seconds%60].map(n=>String(n).padStart(2,'0')).join(':');
+}
+function elapsed(){return Math.floor((Date.now()-startTime)/1000)}
+function tick(){el('timer').textContent=formatTime(elapsed())}
+function runClock(){
+ clearInterval(interval);
+ tick();
+ interval=setInterval(tick,250);
+}
+function compare(a,b){return a.seconds-b.seconds||b.score-a.score}
 function note(message=''){el('notice').textContent=message}
 function localScores(){
- try{return JSON.parse(localStorage.getItem('9708-scores-'+mode))||memory[mode]||[]}
+ try{return JSON.parse(localStorage.getItem('9708-timed-'+mode))||memory[mode]||[]}
  catch{return memory[mode]||[]}
 }
-function saveLocal(score){
+function saveLocal(score,seconds){
  const board=localScores();
  const previous=board.find(s=>s.name.toLowerCase()===nickname.toLowerCase());
- if(previous)previous.score=Math.max(previous.score,score);
- else board.push({name:nickname,score});
- board.sort((a,b)=>b.score-a.score||a.name.localeCompare(b.name));
+ if(previous){if(compare({score,seconds},previous)<0)Object.assign(previous,{score,seconds})}
+ else board.push({name:nickname,score,seconds});
+ board.sort((a,b)=>compare(a,b)||a.name.localeCompare(b.name));
  memory[mode]=board;
- try{localStorage.setItem('9708-scores-'+mode,JSON.stringify(board))}
+ try{localStorage.setItem('9708-timed-'+mode,JSON.stringify(board))}
  catch{note('Storage blocked. Rankings last only until this page closes.')}
 }
 async function api(action,fields={}){
@@ -38,25 +50,25 @@ async function api(action,fields={}){
 async function refresh(){
  const id=++request;
  el('leaders').replaceChildren();
- el('scope').textContent=mode+' · '+(endpoint?'Class':'This browser only')+' · Best score per nickname';
+ el('scope').textContent=mode+' · '+(endpoint?'Class':'This browser only')+' · Fastest attempt per nickname';
  el('boardState').textContent='Loading…';
  try{
   const leaders=endpoint?(await api('board')).leaders:localScores();
   if(id!==request)return;
   let rank=1;
-  leaders.slice(0,20).forEach(({name,score},i)=>{
-   if(i && leaders[i-1].score!==score)rank=i+1;
+  leaders.slice(0,20).forEach(({name,score,seconds},i)=>{
+   if(i && compare(leaders[i-1],leaders[i]))rank=i+1;
    const row=el('leaders').insertRow();
-   for(const value of [rank,name,score+' / '+types[mode][1]])row.insertCell().textContent=value;
+   for(const value of [rank,name,score+' / '+types[mode][1],formatTime(seconds)])row.insertCell().textContent=value;
   });
-  el('boardState').textContent=leaders.length?'Top 20 · Equal scores share a rank.':'No scores yet. Be the first to finish.';
+  el('boardState').textContent=leaders.length?'Top 20 · Time in minutes and seconds.':'No scores yet. Be the first to finish.';
  }catch{if(id===request)el('boardState').textContent='Unable to load the class leaderboard. Try Refresh.'}
 }
 function select(type){
  mode=type;
  for(const b of el('modes').children)b.setAttribute('aria-pressed',b.dataset.type===mode);
  el('startTitle').textContent=mode+' · '+types[mode][1]+' questions';
- el('privacy').textContent=endpoint?'Choose a unique alias. Your nickname and best score will be visible to other players. Avoid real names.':'Scores stay in this browser. Use a different nickname for each player.';
+ el('privacy').textContent=endpoint?'Choose a unique alias. Your nickname and fastest time and score will be visible to other players. Avoid real names.':'Scores stay in this browser. Use a different nickname for each player.';
  refresh();
 }
 for(const [type,[range,count]] of Object.entries(types)){
@@ -89,6 +101,7 @@ el('startForm').onsubmit=async e=>{
   el('lobby').hidden=true;el('round').hidden=false;el('summary').hidden=true;
   el('leave').textContent='Exit test';el('testTitle').textContent=mode+' challenge';
   busy(false);show(0);scrollTopOfTest();
+  startTime=Date.now();runClock();
  }catch{busy(false);note('Could not prepare the test. Check the class connection and try again.')}
  finally{el('start').textContent='Start test →'}
 };
@@ -137,21 +150,26 @@ el('zoom').onclick=()=>{el('large').src=el('paper').src;el('large').alt=el('pape
 el('closeZoom').onclick=()=>document.querySelector('dialog').close();
 el('submit').onclick=async()=>{
  if(pending||finished||picks.includes(''))return;
+ clearInterval(interval);tick();
  busy(true);note();el('submit').textContent='Marking…';
  try{
-  const score=endpoint?(await api('finish',{token,answers:picks.join('')})).score:test.filter((q,i)=>q.answer===picks[i]).length;
+  const {score,seconds}=endpoint?await api('finish',{token,answers:picks.join('')}):
+   {score:test.filter((q,i)=>q.answer===picks[i]).length,seconds:elapsed()};
+  if(!Number.isInteger(seconds)||seconds<0)throw Error();
+  el('timer').textContent=formatTime(seconds);
   if(!Number.isInteger(score)||score<0||score>test.length)throw Error();
-  if(!endpoint)saveLocal(score);
+  if(!endpoint)saveLocal(score,seconds);
   finished=true;
-  el('summary').textContent=nickname+' · '+score+' / '+test.length+' correct · '+Math.round(100*score/test.length)+'%';
+  el('summary').textContent=nickname+' · '+score+' / '+test.length+' correct · '+Math.round(100*score/test.length)+'% · '+formatTime(seconds);
   el('summary').hidden=false;el('leave').textContent='View leaderboard';
   busy(false);show(0);scrollTopOfTest();
  }catch(err){
-  busy(false);paint();note(err.message.includes('expired')?err.message:'Score not confirmed. Retry submission when connected.');
+  runClock();busy(false);paint();note(err.message.includes('expired')?err.message:'Score not confirmed. Retry submission when connected.');
  }finally{el('submit').textContent='Submit test'}
 };
 el('leave').onclick=()=>{
  if(!finished&&!confirm('Exit without submitting? Your answers will be lost.'))return;
+ clearInterval(interval);
  el('round').hidden=true;el('lobby').hidden=false;note();select(mode);el('lobby').scrollIntoView();
 };
 const initial=new URLSearchParams(location.search).get('test');

@@ -12,7 +12,9 @@ const tab={
     }})})
   })
 };
+let now=100000;
 const handle=vm.runInNewContext(fs.readFileSync(__dirname+'/Code.gs','utf8')+'\nhandle',{
+ Date:class extends Date {static now(){return now}},
  Utilities:{getUuid:require('node:crypto').randomUUID},
  CacheService:{getScriptCache:()=>({get:k=>cache.get(k),put:(k,v)=>cache.set(k,v),remove:k=>cache.delete(k)})},
  PropertiesService:{getScriptProperties:()=>({getProperty:()=>''})},
@@ -31,8 +33,10 @@ for(const [mode,n] of Object.entries({AS:29,A2:24,Complete:53})){
   assert(qs.every(q=>q.answer && /^\d+\.\d+$/.test(q.unit) && (mode==='Complete'||q.level===mode)));
   assert(send('finish',{token,answers:'A'}).error);
   const answers=qs.map(q=>q.answer).join('');
+  now+=60500;
   const result=send('finish',{token,answers,score:0});
-  assert.equal(result.score,n);
+  assert.equal(result.score,n);assert.equal(result.seconds,60);now+=5000;
+  assert.equal(send("finish",{token,answers}).seconds,60);
   assert.equal(send('finish',{token,answers}).score,n);
  }
  const board=send('board').leaders;
@@ -40,3 +44,17 @@ for(const [mode,n] of Object.entries({AS:29,A2:24,Complete:53})){
 }
 assert.equal(rows.length,10);
 console.log('Three pools, scoring, validation, ties, repeat aliases and duplicate submission checks passed.');
+
+const fast=handle({action:'start',mode:'AS',name:'Quick'});
+now+=29000;
+const wrong=fast.ids.map(id=>index.get(id).answer==='A'?'B':'A').join('');
+handle({action:'finish',mode:'AS',token:fast.token,answers:wrong,seconds:1});
+const leaders=handle({action:'board',mode:'AS'}).leaders;
+assert.equal(leaders[0].name,'Quick');
+assert.equal(leaders[0].seconds,29);
+assert.equal(leaders[0].score,0);
+console.log('Verified server timing, duplicate timing and fastest-first rankings.');
+const tie=handle({action:'start',mode:'AS',name:'Zed'});
+now+=29000;
+handle({action:'finish',mode:'AS',token:tie.token,answers:tie.ids.map(id=>index.get(id).answer).join('')});
+assert.equal(handle({action:'board',mode:'AS'}).leaders[0].name,'Zed');

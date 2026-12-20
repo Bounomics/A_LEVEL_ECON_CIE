@@ -6,6 +6,9 @@ function setup() {
   if (!tab.getLastRow()) tab.appendRow(['Date','Mode','Nickname','Score','Total','Attempt']);
   if (tab.getRange(1,1,1,6).getValues()[0].join() !== 'Date,Mode,Nickname,Score,Total,Attempt')
     throw Error('Choose a spreadsheet without a conflicting MCQ Scores tab.');
+  const column=tab.getRange(1,7);
+  if(column.isBlank())column.setValue('Seconds');
+  if(column.getValue()!=='Seconds')throw Error('Column G is already in use.');
   PropertiesService.getScriptProperties().setProperty('book',book.getId());
 }
 function sheet() {
@@ -16,12 +19,14 @@ function reply(data) {
 }
 function ranking(mode,tab) {
   const best = new Map();
-  for (const [,test,name,score,total] of tab.getDataRange().getValues().slice(1)) {
-    if (test !== mode || total !== lengths[mode] || !Number.isInteger(score)) continue;
+  for (const [,test,name,score,total,,seconds] of tab.getDataRange().getValues().slice(1)) {
+    if (!Number.isInteger(seconds) || seconds<0 || test !== mode || total !== lengths[mode] || !Number.isInteger(score)) continue;
     const id = String(name).toLowerCase();
-    if (!best.has(id) || best.get(id).score < score) best.set(id,{name:String(name),score});
+    const prev=best.get(id);
+    if (!prev || seconds<prev.seconds || (seconds===prev.seconds && score>prev.score))
+      best.set(id,{name:String(name),score,seconds});
   }
-  return Array.from(best.values()).sort((a,b)=>b.score-a.score || a.name.localeCompare(b.name)).slice(0,20);
+  return Array.from(best.values()).sort((a,b)=>a.seconds-b.seconds || b.score-a.score || a.name.localeCompare(b.name)).slice(0,20);
 }
 const lengths = {AS:29,A2:24,Complete:53};
 function handle(p) {
@@ -37,26 +42,29 @@ function handle(p) {
       });
     if (ids.length!==lengths[mode]) throw Error('Bad pool');
     const token=Utilities.getUuid();
-    CacheService.getScriptCache().put(token,JSON.stringify({mode,name:p.name,ids}),21600);
+    CacheService.getScriptCache().put(token,JSON.stringify({mode,name:p.name,ids,started:Date.now()}),21600);
     return {token,ids:ids.map(x=>x.slice(0,-1))};
   }
   if (p.action!=='finish'||typeof p.token!=='string'||!/^[0-9a-f-]{36}$/i.test(p.token)||
       typeof p.answers!=='string'||p.answers.length!==lengths[mode]||/[^ABCD]/.test(p.answers))
     return {error:'Answer every question before submitting.'};
+  const received=Date.now();
   const lock=LockService.getScriptLock();
   lock.waitLock(10000);
   try {
     const tab=sheet();
     const prior=tab.getLastRow()>1 && tab.getRange(2,6,tab.getLastRow()-1,1).createTextFinder(p.token).matchEntireCell(true).findNext();
-    if (prior) return {score:tab.getRange(prior.getRow(),4).getValue()};
+    if (prior) return {score:tab.getRange(prior.getRow(),4).getValue(),seconds:tab.getRange(prior.getRow(),7).getValue()};
     const cache=CacheService.getScriptCache();
     const test=JSON.parse(cache.get(p.token)||'null');
     if (!test||test.mode!==mode) return {error:'This attempt has expired. Start a fresh test.'};
+    if (!Number.isFinite(test.started)) return {error:'This attempt has expired. Start a fresh test.'};
+    const seconds=Math.max(0,Math.floor((received-test.started)/1000));
     const score=test.ids.filter((id,i)=>id.endsWith(p.answers[i])).length;
-    tab.appendRow([new Date(),mode,test.name,score,lengths[mode],p.token]);
+    tab.appendRow([new Date(),mode,test.name,score,lengths[mode],p.token,seconds]);
     SpreadsheetApp.flush();
     cache.remove(p.token);
-    return {score};
+    return {score,seconds};
   } finally {lock.releaseLock()}
 }
 function doPost(e) {

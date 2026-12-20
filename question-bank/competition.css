@@ -21,3 +21,8 @@ progress{width:100%;height:9px;accent-color:#244ecc;margin:8px 0 18px}
 .picks button:disabled{opacity:1}
 #notice{color:#943710}#paper{max-height:450px}
 @media(max-width:680px){.grid{grid-template-columns:1fr}.modes{gap:6px;margin:12px 0}.modes button{padding:10px 5px;font-size:13px;text-align:center}.modes b{font-size:25px}.modes small{font-size:11px}.title a{font-size:13px}.title h1{font-size:21px}.nav{flex-wrap:wrap}}
+
+.clockRow{position:sticky;top:0;background:white;padding:8px 0;z-index:2}
+#timer{font-variant-numeric:tabular-nums;font-size:18px;color:#1d40a5;background:#edf3ff;border-radius:8px;padding:4px 10px;font-weight:700}
+table{font-variant-numeric:tabular-nums}
+@media(max-width:500px){.clockRow,table{font-size:13px}.clockRow{gap:4px}#timer{font-size:15px;padding:4px 6px}}

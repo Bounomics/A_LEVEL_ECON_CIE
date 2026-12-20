@@ -6,7 +6,7 @@
 </head><body><main class="wrap">
 <div id="lobby">
 <div class="row title"><h1>Economics challenge</h1><a href="practice.html">Practice bank ↗</a></div>
-<p>One random question per subsection. One point per correct answer. Review answers after submitting.</p>
+<p>One random question per subsection. Fastest time wins. Higher marks break ties within the same second. Review answers after submitting.</p>
 <div class="modes" id="modes"></div>
 <div class="grid">
 <article>
@@ -20,14 +20,14 @@
 <article>
 <div class="row spread"><h2>Leaderboard</h2><button id="refresh">Refresh</button></div>
 <p id="scope"></p>
-<table><thead><tr><th>Rank</th><th>Nickname</th><th>Score</th></tr></thead><tbody id="leaders"></tbody></table>
+<table><thead><tr><th>Rank</th><th>Nickname</th><th>Score</th><th>Time</th></tr></thead><tbody id="leaders"></tbody></table>
 <p id="boardState" role="status"></p>
 </article></div>
 </div>
 <div id="round" hidden>
 <div class="row spread title"><h1 id="testTitle"></h1><button id="leave">Exit test</button></div>
 <div id="summary" hidden aria-live="polite"></div>
-<div class="row spread"><b id="progress"></b><span id="answered"></span></div>
+<div class="row spread clockRow"><b id="progress"></b><span id="answered"></span><span id="timer" role="timer">00:00</span></div>
 <progress id="bar"></progress>
 <article>
 <div class="row spread"><span id="tag"></span><span id="ref"></span></div>
