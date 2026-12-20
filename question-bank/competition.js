@@ -1,6 +1,6 @@
 'use strict';
 // Public /exec address only. Keep Google credentials out of the repository.
-const endpoint = '';
+const endpoint = 'https://script.google.com/macros/s/AKfycbzbW_VVYOuAoQXKbAgJtxFc-QIMm2qxdR-_SyuQuo5Gbl5kgyN_TqoHa9S1X_xa0PIM/exec';
 const el=id=>document.getElementById(id);
 const types={AS:['1.1 – 6.5',29],A2:['7.1 – 11.6',24],Complete:['1.1 – 11.6',53]};
 const eligible=bank.filter(q=>q.answer && /^\d+\.\d+$/.test(q.unit));
