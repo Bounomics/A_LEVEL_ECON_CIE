@@ -13,8 +13,9 @@ const tab={
   })
 };
 let now=100000;
-const handle=vm.runInNewContext(fs.readFileSync(__dirname+'/Code.gs','utf8')+'\nhandle',{
+const {handle,doPost}=vm.runInNewContext(fs.readFileSync(__dirname+'/Code.gs','utf8')+'\n({handle,doPost})',{
  Date:class extends Date {static now(){return now}},
+ HtmlService:{createHtmlOutput:html=>({setXFrameOptionsMode:()=>html}),XFrameOptionsMode:{}},
  Utilities:{getUuid:require('node:crypto').randomUUID},
  CacheService:{getScriptCache:()=>({get:k=>cache.get(k),put:(k,v)=>cache.set(k,v),remove:k=>cache.delete(k)})},
  PropertiesService:{getScriptProperties:()=>({getProperty:()=>''})},
@@ -59,3 +60,13 @@ const tie=handle({action:'start',mode:'AS',name:'Zed'});
 now+=29000;
 handle({action:'finish',mode:'AS',token:tie.token,answers:tie.ids.map(id=>index.get(id).answer).join('')});
 assert.equal(handle({action:'board',mode:'AS'}).leaders[0].name,'Zed');
+
+const bridge=require('node:crypto').randomUUID();
+const html=doPost({parameter:{bridge,payload:JSON.stringify({action:'board',mode:'AS'})}});
+let reply;
+const parent={postMessage:(data,origin)=>{reply={data,origin}}};
+parent.parent=parent;
+vm.runInNewContext(html.slice(8,-9),{window:{parent}});
+assert.equal(reply.origin,'https://bounomics.github.io');
+assert.equal(reply.data.bridge,bridge);
+assert.equal(reply.data.value.leaders[0].name,'Zed');

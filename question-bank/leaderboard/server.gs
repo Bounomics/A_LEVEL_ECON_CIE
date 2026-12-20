@@ -69,6 +69,16 @@ function handle(p) {
   } finally {lock.releaseLock()}
 }
 function doPost(e) {
+  const bridge=e.parameter && e.parameter.bridge;
+  if (typeof bridge==='string' && /^[a-f0-9-]{36}$/.test(bridge)) {
+    let value;
+    try {value=handle(JSON.parse(e.parameter.payload))}
+    catch(err){value={error:'Leaderboard unavailable. Check deployment or retry.'}}
+    // Apps Script wraps HTML in a sandbox. Only the competition origin can receive the reply.
+    const data=JSON.stringify({bridge,value}).replace(/</g,'\\u003c');
+    const html='<script>let w=window;while(w!==w.parent){w=w.parent;w.postMessage('+data+',"https://bounomics.github.io");}</script>';
+    return HtmlService.createHtmlOutput(html).setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
+  }
   try {return reply(handle(JSON.parse(e.postData.contents)))}
   catch(err){return reply({error:'Leaderboard unavailable. Check deployment or retry.'})}
 }

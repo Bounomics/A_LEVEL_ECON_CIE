@@ -40,23 +40,66 @@ function saveLocal(score,seconds){
  try{localStorage.setItem('9708-timed-'+mode,JSON.stringify(board))}
  catch{note('Storage blocked. Rankings last only until this page closes.')}
 }
+// A normal form submission can receive a framed Apps Script response when
+// the browser cannot read Google's cross-origin fetch redirect.
+let preferForm=false;
+function formRequest(payload){
+ return new Promise((resolve,reject)=>{
+  const key=crypto.randomUUID();
+  const frame=document.createElement('iframe');
+  frame.hidden=true;
+  frame.name='reply-'+key;
+  const form=document.createElement('form');
+  form.hidden=true;
+  form.method='POST';
+  form.action=endpoint;
+  form.target=frame.name;
+  for(const [name,value] of Object.entries({bridge:key,payload:JSON.stringify(payload)})){
+   const input=document.createElement('input');
+   input.type='hidden';input.name=name;input.value=value;
+   form.append(input);
+  }
+  function cleanup(){
+   clearTimeout(timer);
+   window.removeEventListener('message',receive);
+   frame.remove();form.remove();
+  }
+  function receive(event){
+   if(event.data?.bridge!==key||!/^https:\/\/(script\.google\.com|[a-z0-9-]+\.googleusercontent\.com)$/.test(event.origin))return;
+   cleanup();
+   preferForm=true;
+   resolve(event.data.value);
+  }
+  const timer=setTimeout(()=>{
+   cleanup();
+   reject(Error('Google did not respond. Check that the latest Code.gs is deployed with access set to Anyone, then try in a new tab.'));
+  },25000);
+  window.addEventListener('message',receive);
+  document.body.append(frame,form);
+  form.submit();
+ });
+}
 async function api(action,fields={}){
+ const payload={action,mode,...fields};
+ const value=preferForm?await formRequest(payload):await directRequest(payload);
+ if(value.error==='Invalid test.')throw Error('The deployed Google script does not recognise '+payload.mode+'. Update the existing deployment to the latest Code.gs.');
+ if(value.error)throw Error(value.error);
+ return value;
+}
+async function directRequest(payload){
  const controller=new AbortController();
  const timeout=setTimeout(()=>controller.abort(),30000);
  let value;
  try{
-  const res=await fetch(endpoint,{method:'POST',body:JSON.stringify({action,mode,...fields}),
+  const res=await fetch(endpoint,{method:'POST',body:JSON.stringify(payload),
    credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal});
   if(!res.ok)throw Error('Google returned HTTP '+res.status+'. Check the web app access settings.');
   try{value=await res.json()}
   catch{throw Error('Google returned an unexpected page. Check that web app access is set to Anyone.')}
  }catch(err){
-  if(controller.signal.aborted)throw Error('Google took longer than 30 seconds. Please retry.');
-  if(err instanceof TypeError)throw Error('The browser could not reach the class script. Try opening the test in a new tab.');
+  if(err instanceof TypeError||controller.signal.aborted)return formRequest(payload);
   throw err;
  }finally{clearTimeout(timeout)}
- if(value.error==='Invalid test.')throw Error('The deployed Google script does not recognise '+mode+'. Update the existing deployment to the latest Code.gs.');
- if(value.error)throw Error(value.error);
  return value;
 }
 async function refresh(){
