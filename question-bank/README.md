@@ -22,7 +22,8 @@ For a lesson, append `?level=AS&topic=1.1` or `?level=A2&topic=7.1`. Use `?mode=
 
 - 1,890 exam references from 2021–2025. Topic assignments follow the two repository indexes. Variants retain their original question numbers.
 - 1,884 scorable answers from the matching Cambridge mark schemes. The archive contains removed questions 22 and 30 from 9708/11 June 2023 and discounted questions 4, 6 and 8 from 9708/12 June 2024 and 2 from 9708/14 June 2025.
-- 177 scored questions have worked solutions. These include every scored question in AS Unit 1, 2.3, 7.1, 7.3, 10.1 and 11.1 and earlier solutions retained when questions moved to revision papers. Other questions show “Explanation pending”. Some worked answers include slider diagrams. These explanations are independent teaching notes.
+- All 1,884 scored questions have offline worked solutions. The six unscored archive items have no official answer. Competition review opens the solution automatically for missed questions. Students can expand it for correct answers too. The 37 scored questions in 1.1 and 7.1 also have separate explanations for each option. These are independent teaching notes.
+- Two published keys appear inconsistent with the printed figures. November 2023 Paper 13 Q24 gives A although the printed exchange ratio is ½ Y per X. November 2025 Paper 13 Q17 gives B although the figures imply $316bn (C). The explanations flag both and scores retain the published keys.
 - Choose A–D, then check. Revealing without choosing does not affect the score. The retry filter uses the latest checked attempt per question. Saves and attempts stay in browser storage when available. Clearing site data clears progress. Some embedded browsers restrict storage. This is a revision tool with client-side answers, unsuitable for secure assessment.
 
 ## Revised PDFs

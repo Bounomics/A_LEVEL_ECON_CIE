@@ -9,9 +9,11 @@ for(const q of bank){
  assert(!seen.has(k),k);
  seen.add(k);
  if(q.answer)scored++;
- if(worked[k])assert(q.answer&&worked[k].trim().length>30,k);
+ if(q.answer){
+  assert(typeof worked[k]==='string'&&worked[k].trim().length>30,'Missing explanation for '+q.id);
+  assert(!/explanation pending|placeholder|TODO/i.test(worked[k]),q.id);
+ }else assert(!worked[k],q.id);
  if(optionNotes[k])assert(worked[k]&&optionNotes[k].length===4&&optionNotes[k].every(x=>x.trim()),k);
- if(q.answer&&(/^(1\.|2\.3$|7\.[13]$|1[01]\.1$)/.test(q.unit)))assert(worked[k],q.id);
  rows.push([q.id,q.level,q.unit,q.answer||'Unscored',...([worked[k],optionNotes[k]].map(x=>x?'Yes':q.answer?'Pending':'N/A'))].join(','));
 }
 for(const key of [...Object.keys(worked),...Object.keys(optionNotes)])assert(seen.has(key),key);

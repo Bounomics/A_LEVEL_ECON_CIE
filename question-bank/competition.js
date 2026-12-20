@@ -224,10 +224,7 @@ function explainOptions(key,answer,chosen){
  box.replaceChildren();
  if(answer===chosen)return;
  const notes=optionNotes[key];
- if(!notes){
-  box.textContent='Individual option explanations are not available yet.';
-  return;
- }
+ if(!notes)return;
  for(const letter of [answer,chosen,...[...'ABCD'].filter(x=>x!==answer&&x!==chosen)]){
   const row=document.createElement('p'),title=document.createElement('strong');
   row.className=letter===answer?'rightOption':letter===chosen?'yourOption':'';

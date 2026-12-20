@@ -80,74 +80,74 @@ Reference,Level,Unit,Answer,Worked solution,All options
 9708_s25_qp_13_Q05,AS,1.6,A,Yes,Pending
 9708_s25_qp_14_Q03,AS,1.6,D,Yes,Pending
 9708_w25_qp_11_Q04,AS,1.6,D,Yes,Pending
-9708_s21_qp_13_Q05,AS,2.1,C,Pending,Pending
-9708_s22_qp_11_Q08,AS,2.1,A,Pending,Pending
-9708_s22_qp_12_Q08,AS,2.1,C,Pending,Pending
-9708_s22_qp_13_Q12,AS,2.1,C,Pending,Pending
-9708_w22_qp_12_Q13,AS,2.1,A,Pending,Pending
-9708_s23_qp_13_Q06,AS,2.1,C,Pending,Pending
-9708_w23_qp_12_Q09,AS,2.1,B,Pending,Pending
-9708_s24_qp_11_Q07,AS,2.1,D,Pending,Pending
-9708_s24_qp_13_Q10,AS,2.1,C,Pending,Pending
-9708_s24_qp_13_Q11,AS,2.1,B,Pending,Pending
-9708_w24_qp_11_Q09,AS,2.1,B,Pending,Pending
-9708_w24_qp_11_Q11,AS,2.1,D,Pending,Pending
-9708_w24_qp_12_Q06,AS,2.1,D,Pending,Pending
-9708_s25_qp_11_Q09,AS,2.1,B,Pending,Pending
-9708_s25_qp_14_Q06,AS,2.1,B,Pending,Pending
-9708_w25_qp_12_Q07,AS,2.1,B,Pending,Pending
-9708_w25_qp_13_Q07,AS,2.1,C,Pending,Pending
-9708_s21_qp_12_Q06,AS,2.2,D,Pending,Pending
-9708_s21_qp_12_Q13,AS,2.2,A,Pending,Pending
-9708_s21_qp_13_Q13,AS,2.2,C,Pending,Pending
-9708_w21_qp_11_Q05,AS,2.2,D,Pending,Pending
-9708_w21_qp_11_Q07,AS,2.2,B,Pending,Pending
-9708_w21_qp_11_Q13,AS,2.2,C,Pending,Pending
-9708_w21_qp_13_Q10,AS,2.2,C,Pending,Pending
-9708_w21_qp_13_Q13,AS,2.2,C,Pending,Pending
-9708_s22_qp_11_Q13,AS,2.2,C,Pending,Pending
-9708_s22_qp_12_Q09,AS,2.2,B,Pending,Pending
-9708_s22_qp_12_Q10,AS,2.2,C,Pending,Pending
-9708_s22_qp_12_Q11,AS,2.2,A,Pending,Pending
-9708_s22_qp_13_Q13,AS,2.2,D,Pending,Pending
-9708_s22_qp_14_Q09,AS,2.2,A,Pending,Pending
-9708_s22_qp_14_Q11,AS,2.2,B,Pending,Pending
-9708_s22_qp_14_Q12,AS,2.2,D,Pending,Pending
-9708_w22_qp_11_Q08,AS,2.2,B,Pending,Pending
-9708_w22_qp_12_Q14,AS,2.2,C,Pending,Pending
-9708_w22_qp_13_Q08,AS,2.2,C,Pending,Pending
-9708_w22_qp_13_Q12,AS,2.2,D,Pending,Pending
-9708_s23_qp_11_Q05,AS,2.2,C,Pending,Pending
-9708_s23_qp_11_Q09,AS,2.2,D,Pending,Pending
-9708_s23_qp_12_Q08,AS,2.2,A,Pending,Pending
-9708_s23_qp_12_Q09,AS,2.2,C,Pending,Pending
-9708_s23_qp_12_Q14,AS,2.2,A,Pending,Pending
-9708_s23_qp_12_Q15,AS,2.2,D,Pending,Pending
-9708_s23_qp_13_Q05,AS,2.2,A,Pending,Pending
-9708_s23_qp_13_Q08,AS,2.2,C,Pending,Pending
-9708_s23_qp_13_Q10,AS,2.2,D,Pending,Pending
-9708_s23_qp_13_Q11,AS,2.2,A,Pending,Pending
-9708_w23_qp_11_Q06,AS,2.2,B,Pending,Pending
-9708_w23_qp_11_Q08,AS,2.2,C,Pending,Pending
-9708_w23_qp_11_Q11,AS,2.2,C,Pending,Pending
-9708_w23_qp_11_Q13,AS,2.2,D,Pending,Pending
-9708_w23_qp_12_Q08,AS,2.2,B,Pending,Pending
-9708_w23_qp_13_Q07,AS,2.2,B,Pending,Pending
-9708_w23_qp_13_Q10,AS,2.2,A,Pending,Pending
-9708_w23_qp_13_Q12,AS,2.2,C,Pending,Pending
-9708_s24_qp_11_Q08,AS,2.2,B,Pending,Pending
+9708_s21_qp_13_Q05,AS,2.1,C,Yes,Pending
+9708_s22_qp_11_Q08,AS,2.1,A,Yes,Pending
+9708_s22_qp_12_Q08,AS,2.1,C,Yes,Pending
+9708_s22_qp_13_Q12,AS,2.1,C,Yes,Pending
+9708_w22_qp_12_Q13,AS,2.1,A,Yes,Pending
+9708_s23_qp_13_Q06,AS,2.1,C,Yes,Pending
+9708_w23_qp_12_Q09,AS,2.1,B,Yes,Pending
+9708_s24_qp_11_Q07,AS,2.1,D,Yes,Pending
+9708_s24_qp_13_Q10,AS,2.1,C,Yes,Pending
+9708_s24_qp_13_Q11,AS,2.1,B,Yes,Pending
+9708_w24_qp_11_Q09,AS,2.1,B,Yes,Pending
+9708_w24_qp_11_Q11,AS,2.1,D,Yes,Pending
+9708_w24_qp_12_Q06,AS,2.1,D,Yes,Pending
+9708_s25_qp_11_Q09,AS,2.1,B,Yes,Pending
+9708_s25_qp_14_Q06,AS,2.1,B,Yes,Pending
+9708_w25_qp_12_Q07,AS,2.1,B,Yes,Pending
+9708_w25_qp_13_Q07,AS,2.1,C,Yes,Pending
+9708_s21_qp_12_Q06,AS,2.2,D,Yes,Pending
+9708_s21_qp_12_Q13,AS,2.2,A,Yes,Pending
+9708_s21_qp_13_Q13,AS,2.2,C,Yes,Pending
+9708_w21_qp_11_Q05,AS,2.2,D,Yes,Pending
+9708_w21_qp_11_Q07,AS,2.2,B,Yes,Pending
+9708_w21_qp_11_Q13,AS,2.2,C,Yes,Pending
+9708_w21_qp_13_Q10,AS,2.2,C,Yes,Pending
+9708_w21_qp_13_Q13,AS,2.2,C,Yes,Pending
+9708_s22_qp_11_Q13,AS,2.2,C,Yes,Pending
+9708_s22_qp_12_Q09,AS,2.2,B,Yes,Pending
+9708_s22_qp_12_Q10,AS,2.2,C,Yes,Pending
+9708_s22_qp_12_Q11,AS,2.2,A,Yes,Pending
+9708_s22_qp_13_Q13,AS,2.2,D,Yes,Pending
+9708_s22_qp_14_Q09,AS,2.2,A,Yes,Pending
+9708_s22_qp_14_Q11,AS,2.2,B,Yes,Pending
+9708_s22_qp_14_Q12,AS,2.2,D,Yes,Pending
+9708_w22_qp_11_Q08,AS,2.2,B,Yes,Pending
+9708_w22_qp_12_Q14,AS,2.2,C,Yes,Pending
+9708_w22_qp_13_Q08,AS,2.2,C,Yes,Pending
+9708_w22_qp_13_Q12,AS,2.2,D,Yes,Pending
+9708_s23_qp_11_Q05,AS,2.2,C,Yes,Pending
+9708_s23_qp_11_Q09,AS,2.2,D,Yes,Pending
+9708_s23_qp_12_Q08,AS,2.2,A,Yes,Pending
+9708_s23_qp_12_Q09,AS,2.2,C,Yes,Pending
+9708_s23_qp_12_Q14,AS,2.2,A,Yes,Pending
+9708_s23_qp_12_Q15,AS,2.2,D,Yes,Pending
+9708_s23_qp_13_Q05,AS,2.2,A,Yes,Pending
+9708_s23_qp_13_Q08,AS,2.2,C,Yes,Pending
+9708_s23_qp_13_Q10,AS,2.2,D,Yes,Pending
+9708_s23_qp_13_Q11,AS,2.2,A,Yes,Pending
+9708_w23_qp_11_Q06,AS,2.2,B,Yes,Pending
+9708_w23_qp_11_Q08,AS,2.2,C,Yes,Pending
+9708_w23_qp_11_Q11,AS,2.2,C,Yes,Pending
+9708_w23_qp_11_Q13,AS,2.2,D,Yes,Pending
+9708_w23_qp_12_Q08,AS,2.2,B,Yes,Pending
+9708_w23_qp_13_Q07,AS,2.2,B,Yes,Pending
+9708_w23_qp_13_Q10,AS,2.2,A,Yes,Pending
+9708_w23_qp_13_Q12,AS,2.2,C,Yes,Pending
+9708_s24_qp_11_Q08,AS,2.2,B,Yes,Pending
 9708_s24_qp_12_Q08,AS,2.2,Unscored,N/A,N/A
-9708_s24_qp_13_Q08,AS,2.2,A,Pending,Pending
-9708_w24_qp_11_Q08,AS,2.2,C,Pending,Pending
-9708_w24_qp_13_Q09,AS,2.2,C,Pending,Pending
-9708_w24_qp_13_Q11,AS,2.2,A,Pending,Pending
-9708_s25_qp_12_Q07,AS,2.2,D,Pending,Pending
-9708_s25_qp_13_Q09,AS,2.2,B,Pending,Pending
-9708_s25_qp_14_Q08,AS,2.2,B,Pending,Pending
-9708_w25_qp_11_Q08,AS,2.2,A,Pending,Pending
-9708_w25_qp_12_Q08,AS,2.2,B,Pending,Pending
-9708_w25_qp_12_Q09,AS,2.2,A,Pending,Pending
-9708_w25_qp_13_Q09,AS,2.2,C,Pending,Pending
+9708_s24_qp_13_Q08,AS,2.2,A,Yes,Pending
+9708_w24_qp_11_Q08,AS,2.2,C,Yes,Pending
+9708_w24_qp_13_Q09,AS,2.2,C,Yes,Pending
+9708_w24_qp_13_Q11,AS,2.2,A,Yes,Pending
+9708_s25_qp_12_Q07,AS,2.2,D,Yes,Pending
+9708_s25_qp_13_Q09,AS,2.2,B,Yes,Pending
+9708_s25_qp_14_Q08,AS,2.2,B,Yes,Pending
+9708_w25_qp_11_Q08,AS,2.2,A,Yes,Pending
+9708_w25_qp_12_Q08,AS,2.2,B,Yes,Pending
+9708_w25_qp_12_Q09,AS,2.2,A,Yes,Pending
+9708_w25_qp_13_Q09,AS,2.2,C,Yes,Pending
 9708_s21_qp_12_Q05,AS,2.3,B,Yes,Pending
 9708_s21_qp_13_Q07,AS,2.3,B,Yes,Pending
 9708_s21_qp_13_Q08,AS,2.3,D,Yes,Pending
@@ -183,752 +183,752 @@ Reference,Level,Unit,Answer,Worked solution,All options
 9708_s25_qp_14_Q09,AS,2.3,D,Yes,Pending
 9708_w25_qp_11_Q07,AS,2.3,B,Yes,Pending
 9708_w25_qp_13_Q10,AS,2.3,D,Yes,Pending
-9708_s21_qp_12_Q09,AS,2.4,A,Pending,Pending
-9708_s21_qp_12_Q10,AS,2.4,D,Pending,Pending
-9708_w21_qp_11_Q06,AS,2.4,D,Pending,Pending
-9708_w21_qp_11_Q10,AS,2.4,C,Pending,Pending
-9708_w21_qp_12_Q09,AS,2.4,D,Pending,Pending
-9708_w21_qp_12_Q11,AS,2.4,C,Pending,Pending
-9708_w21_qp_13_Q06,AS,2.4,C,Pending,Pending
-9708_w21_qp_13_Q07,AS,2.4,B,Pending,Pending
-9708_w21_qp_13_Q08,AS,2.4,C,Pending,Pending
-9708_w21_qp_13_Q11,AS,2.4,C,Pending,Pending
-9708_s22_qp_11_Q05,AS,2.4,B,Pending,Pending
-9708_s22_qp_11_Q07,AS,2.4,C,Pending,Pending
-9708_s22_qp_11_Q12,AS,2.4,C,Pending,Pending
-9708_s22_qp_12_Q07,AS,2.4,C,Pending,Pending
-9708_s22_qp_12_Q12,AS,2.4,A,Pending,Pending
-9708_s22_qp_12_Q13,AS,2.4,A,Pending,Pending
-9708_s22_qp_13_Q05,AS,2.4,A,Pending,Pending
-9708_s22_qp_13_Q08,AS,2.4,C,Pending,Pending
-9708_s22_qp_13_Q10,AS,2.4,B,Pending,Pending
-9708_s22_qp_14_Q05,AS,2.4,D,Pending,Pending
-9708_s22_qp_14_Q13,AS,2.4,B,Pending,Pending
-9708_w22_qp_11_Q10,AS,2.4,C,Pending,Pending
-9708_w22_qp_12_Q08,AS,2.4,C,Pending,Pending
-9708_w22_qp_12_Q11,AS,2.4,C,Pending,Pending
-9708_w22_qp_13_Q10,AS,2.4,B,Pending,Pending
-9708_w22_qp_13_Q11,AS,2.4,B,Pending,Pending
-9708_w22_qp_13_Q13,AS,2.4,B,Pending,Pending
-9708_w22_qp_13_Q14,AS,2.4,A,Pending,Pending
-9708_s23_qp_11_Q10,AS,2.4,B,Pending,Pending
-9708_s23_qp_11_Q13,AS,2.4,C,Pending,Pending
-9708_s23_qp_12_Q05,AS,2.4,B,Pending,Pending
-9708_s23_qp_12_Q06,AS,2.4,D,Pending,Pending
-9708_s23_qp_12_Q07,AS,2.4,C,Pending,Pending
-9708_s23_qp_12_Q12,AS,2.4,C,Pending,Pending
-9708_s23_qp_12_Q13,AS,2.4,B,Pending,Pending
-9708_s23_qp_13_Q07,AS,2.4,C,Pending,Pending
-9708_s23_qp_13_Q09,AS,2.4,C,Pending,Pending
-9708_w23_qp_11_Q10,AS,2.4,D,Pending,Pending
-9708_w23_qp_12_Q05,AS,2.4,B,Pending,Pending
-9708_w23_qp_12_Q12,AS,2.4,B,Pending,Pending
-9708_w23_qp_12_Q13,AS,2.4,B,Pending,Pending
-9708_w23_qp_13_Q08,AS,2.4,B,Pending,Pending
-9708_w23_qp_13_Q09,AS,2.4,C,Pending,Pending
+9708_s21_qp_12_Q09,AS,2.4,A,Yes,Pending
+9708_s21_qp_12_Q10,AS,2.4,D,Yes,Pending
+9708_w21_qp_11_Q06,AS,2.4,D,Yes,Pending
+9708_w21_qp_11_Q10,AS,2.4,C,Yes,Pending
+9708_w21_qp_12_Q09,AS,2.4,D,Yes,Pending
+9708_w21_qp_12_Q11,AS,2.4,C,Yes,Pending
+9708_w21_qp_13_Q06,AS,2.4,C,Yes,Pending
+9708_w21_qp_13_Q07,AS,2.4,B,Yes,Pending
+9708_w21_qp_13_Q08,AS,2.4,C,Yes,Pending
+9708_w21_qp_13_Q11,AS,2.4,C,Yes,Pending
+9708_s22_qp_11_Q05,AS,2.4,B,Yes,Pending
+9708_s22_qp_11_Q07,AS,2.4,C,Yes,Pending
+9708_s22_qp_11_Q12,AS,2.4,C,Yes,Pending
+9708_s22_qp_12_Q07,AS,2.4,C,Yes,Pending
+9708_s22_qp_12_Q12,AS,2.4,A,Yes,Pending
+9708_s22_qp_12_Q13,AS,2.4,A,Yes,Pending
+9708_s22_qp_13_Q05,AS,2.4,A,Yes,Pending
+9708_s22_qp_13_Q08,AS,2.4,C,Yes,Pending
+9708_s22_qp_13_Q10,AS,2.4,B,Yes,Pending
+9708_s22_qp_14_Q05,AS,2.4,D,Yes,Pending
+9708_s22_qp_14_Q13,AS,2.4,B,Yes,Pending
+9708_w22_qp_11_Q10,AS,2.4,C,Yes,Pending
+9708_w22_qp_12_Q08,AS,2.4,C,Yes,Pending
+9708_w22_qp_12_Q11,AS,2.4,C,Yes,Pending
+9708_w22_qp_13_Q10,AS,2.4,B,Yes,Pending
+9708_w22_qp_13_Q11,AS,2.4,B,Yes,Pending
+9708_w22_qp_13_Q13,AS,2.4,B,Yes,Pending
+9708_w22_qp_13_Q14,AS,2.4,A,Yes,Pending
+9708_s23_qp_11_Q10,AS,2.4,B,Yes,Pending
+9708_s23_qp_11_Q13,AS,2.4,C,Yes,Pending
+9708_s23_qp_12_Q05,AS,2.4,B,Yes,Pending
+9708_s23_qp_12_Q06,AS,2.4,D,Yes,Pending
+9708_s23_qp_12_Q07,AS,2.4,C,Yes,Pending
+9708_s23_qp_12_Q12,AS,2.4,C,Yes,Pending
+9708_s23_qp_12_Q13,AS,2.4,B,Yes,Pending
+9708_s23_qp_13_Q07,AS,2.4,C,Yes,Pending
+9708_s23_qp_13_Q09,AS,2.4,C,Yes,Pending
+9708_w23_qp_11_Q10,AS,2.4,D,Yes,Pending
+9708_w23_qp_12_Q05,AS,2.4,B,Yes,Pending
+9708_w23_qp_12_Q12,AS,2.4,B,Yes,Pending
+9708_w23_qp_12_Q13,AS,2.4,B,Yes,Pending
+9708_w23_qp_13_Q08,AS,2.4,B,Yes,Pending
+9708_w23_qp_13_Q09,AS,2.4,C,Yes,Pending
 9708_s24_qp_12_Q06,AS,2.4,Unscored,N/A,N/A
-9708_s24_qp_12_Q11,AS,2.4,B,Pending,Pending
-9708_s24_qp_13_Q09,AS,2.4,C,Pending,Pending
-9708_w24_qp_13_Q06,AS,2.4,B,Pending,Pending
-9708_w24_qp_13_Q07,AS,2.4,C,Pending,Pending
-9708_s25_qp_11_Q07,AS,2.4,C,Pending,Pending
-9708_s25_qp_12_Q10,AS,2.4,C,Pending,Pending
-9708_s25_qp_13_Q08,AS,2.4,B,Pending,Pending
-9708_s25_qp_13_Q10,AS,2.4,C,Pending,Pending
-9708_s25_qp_14_Q10,AS,2.4,B,Pending,Pending
-9708_w25_qp_11_Q06,AS,2.4,B,Pending,Pending
-9708_w25_qp_11_Q09,AS,2.4,D,Pending,Pending
-9708_w25_qp_13_Q08,AS,2.4,D,Pending,Pending
-9708_s21_qp_13_Q12,AS,2.5,C,Pending,Pending
-9708_w21_qp_11_Q08,AS,2.5,A,Pending,Pending
-9708_w21_qp_12_Q13,AS,2.5,A,Pending,Pending
-9708_w21_qp_13_Q05,AS,2.5,D,Pending,Pending
-9708_s22_qp_11_Q10,AS,2.5,A,Pending,Pending
-9708_s22_qp_12_Q06,AS,2.5,A,Pending,Pending
-9708_s22_qp_13_Q11,AS,2.5,A,Pending,Pending
-9708_s22_qp_14_Q10,AS,2.5,C,Pending,Pending
-9708_w22_qp_11_Q11,AS,2.5,D,Pending,Pending
-9708_w22_qp_13_Q06,AS,2.5,C,Pending,Pending
-9708_w22_qp_13_Q07,AS,2.5,B,Pending,Pending
-9708_s23_qp_11_Q06,AS,2.5,D,Pending,Pending
-9708_s23_qp_11_Q08,AS,2.5,C,Pending,Pending
-9708_w23_qp_11_Q05,AS,2.5,A,Pending,Pending
-9708_w23_qp_12_Q07,AS,2.5,B,Pending,Pending
-9708_w23_qp_13_Q05,AS,2.5,B,Pending,Pending
-9708_s24_qp_11_Q09,AS,2.5,B,Pending,Pending
-9708_s24_qp_12_Q07,AS,2.5,D,Pending,Pending
-9708_s24_qp_12_Q10,AS,2.5,B,Pending,Pending
-9708_w24_qp_11_Q07,AS,2.5,A,Pending,Pending
-9708_w24_qp_12_Q10,AS,2.5,D,Pending,Pending
-9708_w24_qp_13_Q10,AS,2.5,B,Pending,Pending
-9708_s25_qp_11_Q06,AS,2.5,B,Pending,Pending
-9708_s25_qp_11_Q10,AS,2.5,B,Pending,Pending
-9708_s25_qp_13_Q07,AS,2.5,A,Pending,Pending
-9708_s25_qp_14_Q11,AS,2.5,D,Pending,Pending
-9708_s21_qp_12_Q18,AS,3.1,A,Pending,Pending
-9708_s21_qp_13_Q14,AS,3.1,D,Pending,Pending
-9708_w21_qp_13_Q15,AS,3.1,B,Pending,Pending
-9708_s22_qp_14_Q01,AS,3.1,D,Pending,Pending
-9708_w22_qp_11_Q14,AS,3.1,A,Pending,Pending
-9708_w22_qp_13_Q05,AS,3.1,C,Pending,Pending
-9708_w24_qp_11_Q14,AS,3.1,C,Pending,Pending
-9708_s21_qp_12_Q08,AS,3.2,D,Pending,Pending
-9708_s21_qp_12_Q11,AS,3.2,D,Pending,Pending
-9708_s21_qp_12_Q15,AS,3.2,C,Pending,Pending
-9708_s21_qp_12_Q16,AS,3.2,D,Pending,Pending
-9708_s21_qp_13_Q09,AS,3.2,D,Pending,Pending
-9708_s21_qp_13_Q16,AS,3.2,A,Pending,Pending
-9708_s21_qp_13_Q17,AS,3.2,C,Pending,Pending
-9708_w21_qp_11_Q12,AS,3.2,A,Pending,Pending
-9708_w21_qp_11_Q16,AS,3.2,A,Pending,Pending
-9708_w21_qp_12_Q07,AS,3.2,C,Pending,Pending
-9708_w21_qp_12_Q08,AS,3.2,D,Pending,Pending
-9708_w21_qp_12_Q17,AS,3.2,A,Pending,Pending
-9708_w21_qp_12_Q18,AS,3.2,D,Pending,Pending
-9708_w21_qp_13_Q12,AS,3.2,D,Pending,Pending
-9708_w21_qp_13_Q14,AS,3.2,A,Pending,Pending
-9708_w21_qp_13_Q17,AS,3.2,D,Pending,Pending
-9708_w21_qp_13_Q18,AS,3.2,C,Pending,Pending
-9708_s22_qp_11_Q06,AS,3.2,B,Pending,Pending
-9708_s22_qp_11_Q11,AS,3.2,B,Pending,Pending
-9708_s22_qp_11_Q14,AS,3.2,C,Pending,Pending
-9708_s22_qp_11_Q15,AS,3.2,A,Pending,Pending
-9708_s22_qp_11_Q17,AS,3.2,D,Pending,Pending
-9708_s22_qp_12_Q15,AS,3.2,D,Pending,Pending
-9708_s22_qp_12_Q16,AS,3.2,D,Pending,Pending
-9708_s22_qp_12_Q18,AS,3.2,D,Pending,Pending
-9708_s22_qp_13_Q09,AS,3.2,B,Pending,Pending
-9708_s22_qp_13_Q17,AS,3.2,A,Pending,Pending
-9708_s22_qp_14_Q16,AS,3.2,B,Pending,Pending
-9708_s22_qp_14_Q17,AS,3.2,D,Pending,Pending
-9708_w22_qp_11_Q16,AS,3.2,B,Pending,Pending
-9708_w22_qp_11_Q17,AS,3.2,D,Pending,Pending
-9708_w22_qp_12_Q06,AS,3.2,D,Pending,Pending
-9708_w22_qp_12_Q10,AS,3.2,B,Pending,Pending
-9708_w22_qp_12_Q15,AS,3.2,D,Pending,Pending
-9708_w22_qp_12_Q16,AS,3.2,C,Pending,Pending
-9708_w22_qp_13_Q16,AS,3.2,A,Pending,Pending
-9708_w22_qp_13_Q18,AS,3.2,A,Pending,Pending
-9708_w22_qp_13_Q19,AS,3.2,B,Pending,Pending
-9708_s23_qp_11_Q11,AS,3.2,B,Pending,Pending
-9708_s23_qp_11_Q12,AS,3.2,B,Pending,Pending
-9708_s23_qp_11_Q14,AS,3.2,C,Pending,Pending
-9708_s23_qp_12_Q10,AS,3.2,B,Pending,Pending
-9708_s23_qp_12_Q16,AS,3.2,A,Pending,Pending
-9708_s23_qp_13_Q14,AS,3.2,C,Pending,Pending
-9708_s23_qp_13_Q15,AS,3.2,A,Pending,Pending
-9708_w23_qp_11_Q07,AS,3.2,B,Pending,Pending
-9708_w23_qp_12_Q11,AS,3.2,D,Pending,Pending
-9708_w23_qp_12_Q16,AS,3.2,D,Pending,Pending
-9708_w23_qp_13_Q14,AS,3.2,C,Pending,Pending
-9708_s24_qp_11_Q13,AS,3.2,C,Pending,Pending
-9708_s24_qp_12_Q12,AS,3.2,B,Pending,Pending
-9708_s24_qp_12_Q14,AS,3.2,D,Pending,Pending
-9708_s24_qp_13_Q12,AS,3.2,A,Pending,Pending
-9708_s24_qp_13_Q13,AS,3.2,B,Pending,Pending
-9708_s24_qp_13_Q14,AS,3.2,D,Pending,Pending
-9708_w24_qp_11_Q12,AS,3.2,A,Pending,Pending
-9708_w24_qp_11_Q13,AS,3.2,B,Pending,Pending
-9708_w24_qp_12_Q11,AS,3.2,C,Pending,Pending
-9708_w24_qp_12_Q12,AS,3.2,D,Pending,Pending
-9708_w24_qp_12_Q14,AS,3.2,B,Pending,Pending
-9708_w24_qp_13_Q05,AS,3.2,B,Pending,Pending
-9708_w24_qp_13_Q12,AS,3.2,B,Pending,Pending
-9708_s25_qp_11_Q12,AS,3.2,D,Pending,Pending
-9708_s25_qp_11_Q13,AS,3.2,A,Pending,Pending
-9708_s25_qp_11_Q14,AS,3.2,D,Pending,Pending
-9708_s25_qp_12_Q06,AS,3.2,C,Pending,Pending
-9708_s25_qp_12_Q09,AS,3.2,D,Pending,Pending
-9708_s25_qp_12_Q11,AS,3.2,A,Pending,Pending
-9708_s25_qp_12_Q14,AS,3.2,A,Pending,Pending
-9708_s25_qp_12_Q15,AS,3.2,A,Pending,Pending
-9708_s25_qp_13_Q12,AS,3.2,A,Pending,Pending
-9708_s25_qp_13_Q13,AS,3.2,C,Pending,Pending
-9708_s25_qp_13_Q14,AS,3.2,D,Pending,Pending
-9708_s25_qp_14_Q13,AS,3.2,B,Pending,Pending
-9708_w25_qp_11_Q10,AS,3.2,D,Pending,Pending
-9708_w25_qp_11_Q12,AS,3.2,D,Pending,Pending
-9708_w25_qp_11_Q14,AS,3.2,D,Pending,Pending
-9708_w25_qp_11_Q15,AS,3.2,C,Pending,Pending
-9708_w25_qp_12_Q10,AS,3.2,C,Pending,Pending
-9708_w25_qp_12_Q11,AS,3.2,D,Pending,Pending
-9708_w25_qp_12_Q12,AS,3.2,D,Pending,Pending
-9708_w25_qp_12_Q13,AS,3.2,C,Pending,Pending
-9708_w25_qp_13_Q11,AS,3.2,D,Pending,Pending
-9708_w25_qp_13_Q12,AS,3.2,A,Pending,Pending
-9708_w25_qp_13_Q13,AS,3.2,C,Pending,Pending
-9708_w25_qp_13_Q15,AS,3.2,B,Pending,Pending
-9708_w25_qp_13_Q16,AS,3.2,A,Pending,Pending
-9708_s21_qp_13_Q18,AS,3.3,B,Pending,Pending
-9708_w21_qp_13_Q16,AS,3.3,B,Pending,Pending
-9708_s22_qp_11_Q18,AS,3.3,D,Pending,Pending
-9708_s22_qp_12_Q17,AS,3.3,D,Pending,Pending
-9708_s22_qp_13_Q15,AS,3.3,B,Pending,Pending
-9708_s22_qp_14_Q14,AS,3.3,C,Pending,Pending
-9708_w22_qp_11_Q15,AS,3.3,C,Pending,Pending
-9708_w22_qp_12_Q17,AS,3.3,B,Pending,Pending
-9708_s23_qp_11_Q16,AS,3.3,B,Pending,Pending
-9708_w23_qp_12_Q15,AS,3.3,D,Pending,Pending
-9708_w23_qp_13_Q15,AS,3.3,B,Pending,Pending
-9708_w23_qp_13_Q16,AS,3.3,B,Pending,Pending
-9708_s25_qp_11_Q11,AS,3.3,C,Pending,Pending
-9708_s25_qp_11_Q15,AS,3.3,D,Pending,Pending
-9708_s25_qp_12_Q12,AS,3.3,D,Pending,Pending
-9708_w25_qp_11_Q13,AS,3.3,D,Pending,Pending
-9708_w25_qp_13_Q14,AS,3.3,B,Pending,Pending
-9708_s23_qp_13_Q21,AS,4.1,A,Pending,Pending
-9708_w23_qp_12_Q20,AS,4.1,B,Pending,Pending
-9708_w23_qp_13_Q22,AS,4.1,D,Pending,Pending
-9708_s24_qp_12_Q19,AS,4.1,D,Pending,Pending
-9708_w24_qp_12_Q18,AS,4.1,D,Pending,Pending
-9708_w24_qp_13_Q18,AS,4.1,B,Pending,Pending
-9708_s25_qp_12_Q20,AS,4.1,A,Pending,Pending
-9708_w25_qp_11_Q16,AS,4.1,B,Pending,Pending
-9708_w25_qp_13_Q17,AS,4.1,B,Pending,Pending
-9708_s23_qp_12_Q21,AS,4.2,D,Pending,Pending
-9708_w23_qp_11_Q24,AS,4.2,B,Pending,Pending
-9708_w23_qp_13_Q17,AS,4.2,D,Pending,Pending
-9708_w24_qp_13_Q16,AS,4.2,C,Pending,Pending
-9708_s25_qp_12_Q17,AS,4.2,B,Pending,Pending
-9708_s25_qp_14_Q16,AS,4.2,D,Pending,Pending
-9708_s25_qp_14_Q17,AS,4.2,C,Pending,Pending
-9708_w25_qp_12_Q15,AS,4.2,B,Pending,Pending
-9708_w25_qp_13_Q19,AS,4.2,A,Pending,Pending
-9708_s21_qp_12_Q19,AS,4.3,A,Pending,Pending
-9708_w21_qp_13_Q30,AS,4.3,A,Pending,Pending
-9708_s22_qp_11_Q22,AS,4.3,B,Pending,Pending
-9708_s22_qp_12_Q19,AS,4.3,A,Pending,Pending
-9708_s22_qp_13_Q19,AS,4.3,C,Pending,Pending
-9708_s22_qp_13_Q21,AS,4.3,D,Pending,Pending
-9708_s22_qp_14_Q24,AS,4.3,C,Pending,Pending
-9708_w22_qp_13_Q21,AS,4.3,D,Pending,Pending
-9708_w22_qp_13_Q24,AS,4.3,B,Pending,Pending
-9708_s23_qp_11_Q19,AS,4.3,C,Pending,Pending
-9708_s23_qp_13_Q28,AS,4.3,B,Pending,Pending
-9708_w23_qp_11_Q16,AS,4.3,A,Pending,Pending
-9708_w23_qp_11_Q21,AS,4.3,B,Pending,Pending
-9708_s24_qp_11_Q15,AS,4.3,C,Pending,Pending
-9708_w24_qp_11_Q19,AS,4.3,B,Pending,Pending
-9708_s25_qp_11_Q19,AS,4.3,A,Pending,Pending
-9708_s25_qp_13_Q18,AS,4.3,C,Pending,Pending
-9708_s25_qp_14_Q19,AS,4.3,D,Pending,Pending
-9708_w25_qp_11_Q21,AS,4.3,B,Pending,Pending
-9708_s22_qp_11_Q20,AS,4.4,B,Pending,Pending
-9708_s23_qp_12_Q30,AS,4.4,B,Pending,Pending
-9708_s23_qp_13_Q20,AS,4.4,D,Pending,Pending
-9708_w23_qp_11_Q23,AS,4.4,C,Pending,Pending
-9708_w23_qp_12_Q23,AS,4.4,A,Pending,Pending
-9708_s24_qp_13_Q16,AS,4.4,A,Pending,Pending
-9708_s25_qp_13_Q16,AS,4.4,A,Pending,Pending
-9708_s25_qp_14_Q15,AS,4.4,B,Pending,Pending
-9708_w25_qp_11_Q17,AS,4.4,C,Pending,Pending
-9708_w25_qp_13_Q18,AS,4.4,C,Pending,Pending
-9708_s23_qp_11_Q20,AS,4.5,C,Pending,Pending
-9708_s23_qp_12_Q18,AS,4.5,B,Pending,Pending
-9708_w23_qp_11_Q17,AS,4.5,A,Pending,Pending
-9708_w23_qp_11_Q18,AS,4.5,D,Pending,Pending
-9708_w23_qp_11_Q25,AS,4.5,D,Pending,Pending
-9708_w23_qp_13_Q19,AS,4.5,A,Pending,Pending
-9708_s24_qp_11_Q17,AS,4.5,B,Pending,Pending
-9708_s24_qp_12_Q18,AS,4.5,C,Pending,Pending
-9708_w24_qp_12_Q16,AS,4.5,A,Pending,Pending
-9708_w24_qp_12_Q23,AS,4.5,D,Pending,Pending
-9708_w24_qp_13_Q17,AS,4.5,D,Pending,Pending
-9708_w24_qp_13_Q19,AS,4.5,B,Pending,Pending
-9708_s25_qp_11_Q18,AS,4.5,C,Pending,Pending
-9708_s25_qp_12_Q19,AS,4.5,B,Pending,Pending
-9708_s25_qp_13_Q17,AS,4.5,B,Pending,Pending
-9708_w25_qp_13_Q21,AS,4.5,D,Pending,Pending
-9708_w21_qp_11_Q20,AS,4.6,C,Pending,Pending
-9708_w21_qp_11_Q27,AS,4.6,C,Pending,Pending
-9708_w21_qp_12_Q20,AS,4.6,C,Pending,Pending
-9708_w21_qp_12_Q24,AS,4.6,B,Pending,Pending
-9708_s22_qp_12_Q22,AS,4.6,C,Pending,Pending
-9708_s22_qp_12_Q27,AS,4.6,C,Pending,Pending
-9708_s22_qp_13_Q23,AS,4.6,C,Pending,Pending
-9708_s22_qp_14_Q23,AS,4.6,C,Pending,Pending
-9708_w22_qp_11_Q19,AS,4.6,C,Pending,Pending
-9708_w22_qp_13_Q26,AS,4.6,A,Pending,Pending
-9708_w22_qp_13_Q27,AS,4.6,C,Pending,Pending
-9708_s23_qp_11_Q17,AS,4.6,D,Pending,Pending
-9708_s23_qp_12_Q24,AS,4.6,D,Pending,Pending
-9708_s23_qp_13_Q18,AS,4.6,B,Pending,Pending
-9708_w23_qp_11_Q19,AS,4.6,C,Pending,Pending
-9708_w23_qp_11_Q27,AS,4.6,A,Pending,Pending
-9708_w23_qp_11_Q30,AS,4.6,A,Pending,Pending
-9708_w23_qp_12_Q21,AS,4.6,A,Pending,Pending
-9708_w23_qp_12_Q22,AS,4.6,B,Pending,Pending
-9708_w23_qp_12_Q29,AS,4.6,A,Pending,Pending
-9708_w23_qp_13_Q23,AS,4.6,A,Pending,Pending
-9708_s24_qp_11_Q18,AS,4.6,B,Pending,Pending
-9708_s24_qp_12_Q16,AS,4.6,C,Pending,Pending
-9708_w24_qp_11_Q15,AS,4.6,D,Pending,Pending
-9708_w24_qp_11_Q18,AS,4.6,B,Pending,Pending
-9708_w24_qp_12_Q15,AS,4.6,B,Pending,Pending
-9708_w24_qp_13_Q15,AS,4.6,B,Pending,Pending
-9708_s25_qp_11_Q16,AS,4.6,B,Pending,Pending
-9708_s25_qp_11_Q20,AS,4.6,C,Pending,Pending
-9708_s25_qp_12_Q16,AS,4.6,D,Pending,Pending
-9708_s25_qp_13_Q19,AS,4.6,A,Pending,Pending
-9708_w25_qp_12_Q20,AS,4.6,C,Pending,Pending
-9708_w25_qp_13_Q22,AS,4.6,B,Pending,Pending
-9708_s24_qp_12_Q20,AS,5.1,C,Pending,Pending
-9708_w24_qp_12_Q20,AS,5.1,C,Pending,Pending
-9708_w25_qp_11_Q22,AS,5.1,B,Pending,Pending
-9708_s21_qp_12_Q17,AS,5.2,A,Pending,Pending
-9708_s21_qp_13_Q29,AS,5.2,D,Pending,Pending
-9708_w21_qp_11_Q15,AS,5.2,A,Pending,Pending
-9708_w21_qp_11_Q19,AS,5.2,C,Pending,Pending
-9708_w21_qp_12_Q15,AS,5.2,A,Pending,Pending
-9708_s22_qp_12_Q14,AS,5.2,D,Pending,Pending
-9708_s22_qp_14_Q18,AS,5.2,D,Pending,Pending
-9708_w22_qp_11_Q18,AS,5.2,A,Pending,Pending
-9708_w22_qp_12_Q19,AS,5.2,B,Pending,Pending
-9708_w22_qp_12_Q30,AS,5.2,A,Pending,Pending
-9708_w22_qp_13_Q15,AS,5.2,B,Pending,Pending
-9708_w22_qp_13_Q22,AS,5.2,A,Pending,Pending
-9708_s23_qp_11_Q28,AS,5.2,A,Pending,Pending
-9708_s23_qp_13_Q16,AS,5.2,B,Pending,Pending
-9708_w23_qp_11_Q15,AS,5.2,B,Pending,Pending
-9708_w23_qp_11_Q28,AS,5.2,D,Pending,Pending
-9708_w23_qp_12_Q14,AS,5.2,C,Pending,Pending
-9708_w23_qp_12_Q24,AS,5.2,A,Pending,Pending
-9708_w23_qp_12_Q27,AS,5.2,A,Pending,Pending
-9708_w23_qp_12_Q30,AS,5.2,B,Pending,Pending
-9708_w24_qp_11_Q20,AS,5.2,C,Pending,Pending
-9708_w24_qp_12_Q22,AS,5.2,A,Pending,Pending
-9708_w24_qp_13_Q22,AS,5.2,A,Pending,Pending
-9708_s25_qp_11_Q25,AS,5.2,C,Pending,Pending
-9708_s25_qp_12_Q22,AS,5.2,C,Pending,Pending
-9708_s25_qp_12_Q23,AS,5.2,B,Pending,Pending
-9708_s25_qp_13_Q15,AS,5.2,C,Pending,Pending
-9708_s25_qp_14_Q21,AS,5.2,D,Pending,Pending
-9708_w25_qp_11_Q11,AS,5.2,C,Pending,Pending
-9708_w25_qp_11_Q18,AS,5.2,A,Pending,Pending
-9708_w25_qp_12_Q16,AS,5.2,C,Pending,Pending
-9708_w25_qp_12_Q24,AS,5.2,B,Pending,Pending
-9708_w25_qp_13_Q24,AS,5.2,A,Pending,Pending
-9708_s21_qp_12_Q28,AS,5.3,B,Pending,Pending
-9708_s21_qp_12_Q30,AS,5.3,C,Pending,Pending
-9708_s21_qp_13_Q27,AS,5.3,B,Pending,Pending
-9708_s21_qp_13_Q30,AS,5.3,C,Pending,Pending
-9708_w21_qp_12_Q29,AS,5.3,B,Pending,Pending
-9708_w21_qp_13_Q28,AS,5.3,B,Pending,Pending
-9708_s22_qp_11_Q29,AS,5.3,D,Pending,Pending
-9708_s22_qp_12_Q29,AS,5.3,B,Pending,Pending
-9708_w22_qp_13_Q29,AS,5.3,B,Pending,Pending
-9708_s23_qp_12_Q19,AS,5.3,A,Pending,Pending
-9708_s23_qp_12_Q27,AS,5.3,A,Pending,Pending
-9708_s23_qp_13_Q26,AS,5.3,A,Pending,Pending
-9708_s23_qp_13_Q30,AS,5.3,D,Pending,Pending
-9708_w23_qp_11_Q29,AS,5.3,B,Pending,Pending
-9708_w23_qp_13_Q20,AS,5.3,C,Pending,Pending
-9708_w23_qp_13_Q26,AS,5.3,C,Pending,Pending
-9708_s24_qp_11_Q19,AS,5.3,C,Pending,Pending
-9708_s24_qp_11_Q23,AS,5.3,D,Pending,Pending
-9708_s24_qp_12_Q21,AS,5.3,D,Pending,Pending
-9708_s24_qp_12_Q22,AS,5.3,D,Pending,Pending
-9708_s24_qp_13_Q15,AS,5.3,A,Pending,Pending
-9708_s24_qp_13_Q20,AS,5.3,C,Pending,Pending
-9708_w24_qp_11_Q22,AS,5.3,C,Pending,Pending
-9708_w24_qp_11_Q23,AS,5.3,C,Pending,Pending
-9708_s25_qp_11_Q22,AS,5.3,D,Pending,Pending
-9708_s25_qp_11_Q23,AS,5.3,C,Pending,Pending
-9708_s25_qp_12_Q18,AS,5.3,D,Pending,Pending
-9708_s25_qp_13_Q21,AS,5.3,B,Pending,Pending
-9708_s25_qp_14_Q20,AS,5.3,C,Pending,Pending
-9708_s25_qp_14_Q22,AS,5.3,C,Pending,Pending
-9708_s25_qp_14_Q23,AS,5.3,A,Pending,Pending
-9708_w25_qp_11_Q19,AS,5.3,C,Pending,Pending
-9708_w25_qp_11_Q25,AS,5.3,B,Pending,Pending
-9708_w25_qp_12_Q19,AS,5.3,D,Pending,Pending
-9708_w25_qp_12_Q22,AS,5.3,C,Pending,Pending
-9708_w25_qp_13_Q20,AS,5.3,D,Pending,Pending
-9708_s21_qp_13_Q28,AS,5.4,A,Pending,Pending
-9708_s22_qp_14_Q30,AS,5.4,A,Pending,Pending
-9708_w22_qp_11_Q28,AS,5.4,A,Pending,Pending
-9708_s23_qp_11_Q21,AS,5.4,C,Pending,Pending
-9708_w23_qp_13_Q27,AS,5.4,D,Pending,Pending
-9708_w23_qp_13_Q28,AS,5.4,A,Pending,Pending
-9708_s24_qp_13_Q22,AS,5.4,D,Pending,Pending
-9708_w24_qp_11_Q21,AS,5.4,B,Pending,Pending
-9708_w24_qp_12_Q21,AS,5.4,C,Pending,Pending
-9708_w24_qp_13_Q21,AS,5.4,C,Pending,Pending
-9708_s25_qp_12_Q25,AS,5.4,B,Pending,Pending
-9708_s25_qp_13_Q24,AS,5.4,D,Pending,Pending
-9708_w25_qp_11_Q24,AS,5.4,A,Pending,Pending
-9708_w25_qp_12_Q18,AS,5.4,C,Pending,Pending
-9708_w25_qp_13_Q23,AS,5.4,C,Pending,Pending
-9708_w25_qp_13_Q25,AS,5.4,B,Pending,Pending
-9708_s21_qp_12_Q24,AS,6.1,C,Pending,Pending
-9708_w21_qp_11_Q04,AS,6.1,C,Pending,Pending
-9708_w21_qp_11_Q21,AS,6.1,B,Pending,Pending
-9708_w21_qp_11_Q23,AS,6.1,D,Pending,Pending
-9708_w21_qp_12_Q25,AS,6.1,A,Pending,Pending
-9708_w21_qp_13_Q19,AS,6.1,B,Pending,Pending
-9708_w21_qp_13_Q21,AS,6.1,A,Pending,Pending
-9708_s22_qp_11_Q24,AS,6.1,A,Pending,Pending
-9708_s22_qp_12_Q21,AS,6.1,D,Pending,Pending
-9708_w22_qp_11_Q24,AS,6.1,A,Pending,Pending
-9708_w22_qp_12_Q22,AS,6.1,C,Pending,Pending
-9708_w22_qp_12_Q25,AS,6.1,D,Pending,Pending
-9708_w22_qp_13_Q23,AS,6.1,C,Pending,Pending
-9708_s23_qp_11_Q15,AS,6.1,D,Pending,Pending
-9708_s23_qp_11_Q23,AS,6.1,A,Pending,Pending
-9708_s23_qp_12_Q26,AS,6.1,C,Pending,Pending
-9708_s23_qp_13_Q22,AS,6.1,C,Pending,Pending
-9708_s23_qp_13_Q23,AS,6.1,C,Pending,Pending
-9708_w23_qp_11_Q20,AS,6.1,B,Pending,Pending
-9708_w23_qp_12_Q19,AS,6.1,B,Pending,Pending
-9708_w23_qp_13_Q24,AS,6.1,A,Pending,Pending
-9708_s24_qp_11_Q26,AS,6.1,C,Pending,Pending
-9708_s24_qp_12_Q27,AS,6.1,B,Pending,Pending
-9708_s24_qp_13_Q28,AS,6.1,D,Pending,Pending
-9708_s24_qp_13_Q29,AS,6.1,B,Pending,Pending
-9708_w24_qp_11_Q26,AS,6.1,A,Pending,Pending
-9708_w24_qp_11_Q30,AS,6.1,C,Pending,Pending
-9708_w24_qp_12_Q27,AS,6.1,D,Pending,Pending
-9708_w24_qp_13_Q26,AS,6.1,A,Pending,Pending
-9708_w24_qp_13_Q29,AS,6.1,B,Pending,Pending
-9708_s25_qp_11_Q26,AS,6.1,C,Pending,Pending
-9708_s25_qp_12_Q28,AS,6.1,A,Pending,Pending
-9708_s25_qp_13_Q29,AS,6.1,A,Pending,Pending
-9708_s25_qp_13_Q30,AS,6.1,B,Pending,Pending
-9708_s25_qp_14_Q24,AS,6.1,D,Pending,Pending
-9708_s25_qp_14_Q25,AS,6.1,C,Pending,Pending
-9708_w25_qp_11_Q27,AS,6.1,B,Pending,Pending
-9708_w25_qp_12_Q27,AS,6.1,D,Pending,Pending
-9708_w25_qp_13_Q28,AS,6.1,A,Pending,Pending
-9708_w25_qp_13_Q29,AS,6.1,D,Pending,Pending
-9708_s21_qp_12_Q25,AS,6.2,D,Pending,Pending
-9708_s21_qp_13_Q24,AS,6.2,A,Pending,Pending
-9708_s21_qp_13_Q26,AS,6.2,D,Pending,Pending
-9708_w21_qp_12_Q27,AS,6.2,C,Pending,Pending
-9708_w21_qp_13_Q22,AS,6.2,D,Pending,Pending
-9708_w21_qp_13_Q26,AS,6.2,B,Pending,Pending
-9708_s22_qp_11_Q21,AS,6.2,C,Pending,Pending
-9708_s22_qp_12_Q25,AS,6.2,B,Pending,Pending
-9708_s22_qp_12_Q26,AS,6.2,D,Pending,Pending
-9708_s22_qp_14_Q20,AS,6.2,D,Pending,Pending
-9708_w22_qp_11_Q21,AS,6.2,C,Pending,Pending
-9708_w22_qp_12_Q27,AS,6.2,D,Pending,Pending
-9708_w22_qp_13_Q20,AS,6.2,A,Pending,Pending
-9708_s23_qp_11_Q26,AS,6.2,C,Pending,Pending
-9708_s23_qp_13_Q29,AS,6.2,C,Pending,Pending
-9708_s24_qp_11_Q25,AS,6.2,B,Pending,Pending
-9708_s24_qp_12_Q25,AS,6.2,B,Pending,Pending
-9708_s24_qp_13_Q25,AS,6.2,B,Pending,Pending
-9708_w24_qp_11_Q29,AS,6.2,A,Pending,Pending
-9708_w24_qp_12_Q28,AS,6.2,B,Pending,Pending
-9708_w24_qp_13_Q24,AS,6.2,A,Pending,Pending
-9708_w24_qp_13_Q28,AS,6.2,C,Pending,Pending
-9708_s25_qp_11_Q27,AS,6.2,D,Pending,Pending
-9708_s25_qp_12_Q26,AS,6.2,C,Pending,Pending
-9708_s25_qp_13_Q26,AS,6.2,D,Pending,Pending
-9708_s25_qp_13_Q28,AS,6.2,B,Pending,Pending
-9708_w25_qp_12_Q30,AS,6.2,C,Pending,Pending
-9708_s21_qp_12_Q26,AS,6.3,A,Pending,Pending
-9708_s21_qp_13_Q22,AS,6.3,A,Pending,Pending
-9708_w21_qp_11_Q22,AS,6.3,A,Pending,Pending
-9708_w21_qp_13_Q20,AS,6.3,B,Pending,Pending
-9708_s22_qp_11_Q23,AS,6.3,C,Pending,Pending
-9708_s22_qp_11_Q25,AS,6.3,B,Pending,Pending
-9708_w22_qp_11_Q23,AS,6.3,C,Pending,Pending
-9708_w22_qp_13_Q25,AS,6.3,C,Pending,Pending
-9708_s23_qp_11_Q29,AS,6.3,B,Pending,Pending
-9708_s23_qp_12_Q17,AS,6.3,D,Pending,Pending
-9708_w23_qp_11_Q22,AS,6.3,D,Pending,Pending
-9708_w23_qp_11_Q26,AS,6.3,A,Pending,Pending
-9708_w23_qp_12_Q28,AS,6.3,C,Pending,Pending
-9708_w23_qp_13_Q18,AS,6.3,B,Pending,Pending
-9708_w23_qp_13_Q21,AS,6.3,D,Pending,Pending
-9708_s24_qp_11_Q29,AS,6.3,A,Pending,Pending
-9708_s24_qp_12_Q26,AS,6.3,B,Pending,Pending
-9708_s24_qp_12_Q30,AS,6.3,D,Pending,Pending
-9708_s24_qp_13_Q17,AS,6.3,C,Pending,Pending
-9708_s24_qp_13_Q26,AS,6.3,B,Pending,Pending
-9708_w24_qp_11_Q24,AS,6.3,C,Pending,Pending
-9708_w24_qp_11_Q28,AS,6.3,C,Pending,Pending
-9708_w24_qp_12_Q29,AS,6.3,A,Pending,Pending
-9708_w24_qp_13_Q25,AS,6.3,A,Pending,Pending
-9708_s25_qp_11_Q17,AS,6.3,D,Pending,Pending
-9708_s25_qp_11_Q29,AS,6.3,C,Pending,Pending
-9708_s25_qp_14_Q27,AS,6.3,C,Pending,Pending
-9708_s25_qp_14_Q28,AS,6.3,B,Pending,Pending
-9708_w25_qp_11_Q29,AS,6.3,B,Pending,Pending
-9708_w25_qp_13_Q27,AS,6.3,C,Pending,Pending
-9708_w25_qp_13_Q30,AS,6.3,A,Pending,Pending
-9708_s21_qp_12_Q27,AS,6.4,D,Pending,Pending
-9708_w21_qp_11_Q29,AS,6.4,D,Pending,Pending
-9708_w21_qp_13_Q25,AS,6.4,C,Pending,Pending
-9708_w21_qp_13_Q27,AS,6.4,C,Pending,Pending
-9708_s22_qp_11_Q19,AS,6.4,B,Pending,Pending
-9708_s22_qp_11_Q26,AS,6.4,B,Pending,Pending
-9708_s22_qp_14_Q19,AS,6.4,D,Pending,Pending
-9708_s22_qp_14_Q22,AS,6.4,C,Pending,Pending
-9708_s22_qp_14_Q25,AS,6.4,D,Pending,Pending
-9708_s22_qp_14_Q26,AS,6.4,C,Pending,Pending
-9708_w22_qp_11_Q25,AS,6.4,D,Pending,Pending
-9708_w22_qp_11_Q26,AS,6.4,A,Pending,Pending
-9708_w22_qp_12_Q24,AS,6.4,B,Pending,Pending
-9708_w22_qp_12_Q26,AS,6.4,A,Pending,Pending
-9708_s23_qp_11_Q24,AS,6.4,C,Pending,Pending
-9708_s23_qp_11_Q25,AS,6.4,C,Pending,Pending
-9708_s23_qp_12_Q25,AS,6.4,C,Pending,Pending
-9708_w23_qp_12_Q25,AS,6.4,B,Pending,Pending
-9708_w23_qp_13_Q25,AS,6.4,D,Pending,Pending
-9708_s24_qp_11_Q24,AS,6.4,B,Pending,Pending
-9708_s24_qp_11_Q28,AS,6.4,D,Pending,Pending
-9708_s24_qp_12_Q29,AS,6.4,B,Pending,Pending
-9708_w24_qp_11_Q27,AS,6.4,D,Pending,Pending
-9708_w24_qp_12_Q24,AS,6.4,A,Pending,Pending
-9708_w24_qp_12_Q25,AS,6.4,D,Pending,Pending
-9708_w24_qp_12_Q30,AS,6.4,A,Pending,Pending
-9708_w24_qp_13_Q27,AS,6.4,B,Pending,Pending
-9708_w24_qp_13_Q30,AS,6.4,B,Pending,Pending
-9708_s25_qp_11_Q30,AS,6.4,B,Pending,Pending
-9708_s25_qp_12_Q27,AS,6.4,B,Pending,Pending
-9708_s25_qp_12_Q30,AS,6.4,C,Pending,Pending
-9708_s25_qp_13_Q27,AS,6.4,A,Pending,Pending
-9708_s25_qp_14_Q29,AS,6.4,B,Pending,Pending
-9708_w25_qp_11_Q26,AS,6.4,C,Pending,Pending
-9708_w25_qp_12_Q26,AS,6.4,C,Pending,Pending
-9708_w25_qp_12_Q28,AS,6.4,A,Pending,Pending
-9708_w25_qp_13_Q26,AS,6.4,C,Pending,Pending
-9708_s21_qp_12_Q29,AS,6.5,B,Pending,Pending
-9708_w22_qp_11_Q29,AS,6.5,D,Pending,Pending
-9708_w22_qp_12_Q28,AS,6.5,D,Pending,Pending
-9708_s23_qp_12_Q28,AS,6.5,D,Pending,Pending
-9708_s23_qp_13_Q19,AS,6.5,B,Pending,Pending
-9708_s23_qp_13_Q27,AS,6.5,A,Pending,Pending
-9708_s24_qp_12_Q24,AS,6.5,A,Pending,Pending
-9708_s24_qp_13_Q24,AS,6.5,D,Pending,Pending
-9708_w24_qp_11_Q25,AS,6.5,B,Pending,Pending
-9708_w24_qp_12_Q26,AS,6.5,C,Pending,Pending
-9708_s25_qp_11_Q28,AS,6.5,D,Pending,Pending
-9708_s25_qp_12_Q29,AS,6.5,D,Pending,Pending
-9708_s25_qp_14_Q30,AS,6.5,C,Pending,Pending
-9708_w25_qp_11_Q30,AS,6.5,D,Pending,Pending
+9708_s24_qp_12_Q11,AS,2.4,B,Yes,Pending
+9708_s24_qp_13_Q09,AS,2.4,C,Yes,Pending
+9708_w24_qp_13_Q06,AS,2.4,B,Yes,Pending
+9708_w24_qp_13_Q07,AS,2.4,C,Yes,Pending
+9708_s25_qp_11_Q07,AS,2.4,C,Yes,Pending
+9708_s25_qp_12_Q10,AS,2.4,C,Yes,Pending
+9708_s25_qp_13_Q08,AS,2.4,B,Yes,Pending
+9708_s25_qp_13_Q10,AS,2.4,C,Yes,Pending
+9708_s25_qp_14_Q10,AS,2.4,B,Yes,Pending
+9708_w25_qp_11_Q06,AS,2.4,B,Yes,Pending
+9708_w25_qp_11_Q09,AS,2.4,D,Yes,Pending
+9708_w25_qp_13_Q08,AS,2.4,D,Yes,Pending
+9708_s21_qp_13_Q12,AS,2.5,C,Yes,Pending
+9708_w21_qp_11_Q08,AS,2.5,A,Yes,Pending
+9708_w21_qp_12_Q13,AS,2.5,A,Yes,Pending
+9708_w21_qp_13_Q05,AS,2.5,D,Yes,Pending
+9708_s22_qp_11_Q10,AS,2.5,A,Yes,Pending
+9708_s22_qp_12_Q06,AS,2.5,A,Yes,Pending
+9708_s22_qp_13_Q11,AS,2.5,A,Yes,Pending
+9708_s22_qp_14_Q10,AS,2.5,C,Yes,Pending
+9708_w22_qp_11_Q11,AS,2.5,D,Yes,Pending
+9708_w22_qp_13_Q06,AS,2.5,C,Yes,Pending
+9708_w22_qp_13_Q07,AS,2.5,B,Yes,Pending
+9708_s23_qp_11_Q06,AS,2.5,D,Yes,Pending
+9708_s23_qp_11_Q08,AS,2.5,C,Yes,Pending
+9708_w23_qp_11_Q05,AS,2.5,A,Yes,Pending
+9708_w23_qp_12_Q07,AS,2.5,B,Yes,Pending
+9708_w23_qp_13_Q05,AS,2.5,B,Yes,Pending
+9708_s24_qp_11_Q09,AS,2.5,B,Yes,Pending
+9708_s24_qp_12_Q07,AS,2.5,D,Yes,Pending
+9708_s24_qp_12_Q10,AS,2.5,B,Yes,Pending
+9708_w24_qp_11_Q07,AS,2.5,A,Yes,Pending
+9708_w24_qp_12_Q10,AS,2.5,D,Yes,Pending
+9708_w24_qp_13_Q10,AS,2.5,B,Yes,Pending
+9708_s25_qp_11_Q06,AS,2.5,B,Yes,Pending
+9708_s25_qp_11_Q10,AS,2.5,B,Yes,Pending
+9708_s25_qp_13_Q07,AS,2.5,A,Yes,Pending
+9708_s25_qp_14_Q11,AS,2.5,D,Yes,Pending
+9708_s21_qp_12_Q18,AS,3.1,A,Yes,Pending
+9708_s21_qp_13_Q14,AS,3.1,D,Yes,Pending
+9708_w21_qp_13_Q15,AS,3.1,B,Yes,Pending
+9708_s22_qp_14_Q01,AS,3.1,D,Yes,Pending
+9708_w22_qp_11_Q14,AS,3.1,A,Yes,Pending
+9708_w22_qp_13_Q05,AS,3.1,C,Yes,Pending
+9708_w24_qp_11_Q14,AS,3.1,C,Yes,Pending
+9708_s21_qp_12_Q08,AS,3.2,D,Yes,Pending
+9708_s21_qp_12_Q11,AS,3.2,D,Yes,Pending
+9708_s21_qp_12_Q15,AS,3.2,C,Yes,Pending
+9708_s21_qp_12_Q16,AS,3.2,D,Yes,Pending
+9708_s21_qp_13_Q09,AS,3.2,D,Yes,Pending
+9708_s21_qp_13_Q16,AS,3.2,A,Yes,Pending
+9708_s21_qp_13_Q17,AS,3.2,C,Yes,Pending
+9708_w21_qp_11_Q12,AS,3.2,A,Yes,Pending
+9708_w21_qp_11_Q16,AS,3.2,A,Yes,Pending
+9708_w21_qp_12_Q07,AS,3.2,C,Yes,Pending
+9708_w21_qp_12_Q08,AS,3.2,D,Yes,Pending
+9708_w21_qp_12_Q17,AS,3.2,A,Yes,Pending
+9708_w21_qp_12_Q18,AS,3.2,D,Yes,Pending
+9708_w21_qp_13_Q12,AS,3.2,D,Yes,Pending
+9708_w21_qp_13_Q14,AS,3.2,A,Yes,Pending
+9708_w21_qp_13_Q17,AS,3.2,D,Yes,Pending
+9708_w21_qp_13_Q18,AS,3.2,C,Yes,Pending
+9708_s22_qp_11_Q06,AS,3.2,B,Yes,Pending
+9708_s22_qp_11_Q11,AS,3.2,B,Yes,Pending
+9708_s22_qp_11_Q14,AS,3.2,C,Yes,Pending
+9708_s22_qp_11_Q15,AS,3.2,A,Yes,Pending
+9708_s22_qp_11_Q17,AS,3.2,D,Yes,Pending
+9708_s22_qp_12_Q15,AS,3.2,D,Yes,Pending
+9708_s22_qp_12_Q16,AS,3.2,D,Yes,Pending
+9708_s22_qp_12_Q18,AS,3.2,D,Yes,Pending
+9708_s22_qp_13_Q09,AS,3.2,B,Yes,Pending
+9708_s22_qp_13_Q17,AS,3.2,A,Yes,Pending
+9708_s22_qp_14_Q16,AS,3.2,B,Yes,Pending
+9708_s22_qp_14_Q17,AS,3.2,D,Yes,Pending
+9708_w22_qp_11_Q16,AS,3.2,B,Yes,Pending
+9708_w22_qp_11_Q17,AS,3.2,D,Yes,Pending
+9708_w22_qp_12_Q06,AS,3.2,D,Yes,Pending
+9708_w22_qp_12_Q10,AS,3.2,B,Yes,Pending
+9708_w22_qp_12_Q15,AS,3.2,D,Yes,Pending
+9708_w22_qp_12_Q16,AS,3.2,C,Yes,Pending
+9708_w22_qp_13_Q16,AS,3.2,A,Yes,Pending
+9708_w22_qp_13_Q18,AS,3.2,A,Yes,Pending
+9708_w22_qp_13_Q19,AS,3.2,B,Yes,Pending
+9708_s23_qp_11_Q11,AS,3.2,B,Yes,Pending
+9708_s23_qp_11_Q12,AS,3.2,B,Yes,Pending
+9708_s23_qp_11_Q14,AS,3.2,C,Yes,Pending
+9708_s23_qp_12_Q10,AS,3.2,B,Yes,Pending
+9708_s23_qp_12_Q16,AS,3.2,A,Yes,Pending
+9708_s23_qp_13_Q14,AS,3.2,C,Yes,Pending
+9708_s23_qp_13_Q15,AS,3.2,A,Yes,Pending
+9708_w23_qp_11_Q07,AS,3.2,B,Yes,Pending
+9708_w23_qp_12_Q11,AS,3.2,D,Yes,Pending
+9708_w23_qp_12_Q16,AS,3.2,D,Yes,Pending
+9708_w23_qp_13_Q14,AS,3.2,C,Yes,Pending
+9708_s24_qp_11_Q13,AS,3.2,C,Yes,Pending
+9708_s24_qp_12_Q12,AS,3.2,B,Yes,Pending
+9708_s24_qp_12_Q14,AS,3.2,D,Yes,Pending
+9708_s24_qp_13_Q12,AS,3.2,A,Yes,Pending
+9708_s24_qp_13_Q13,AS,3.2,B,Yes,Pending
+9708_s24_qp_13_Q14,AS,3.2,D,Yes,Pending
+9708_w24_qp_11_Q12,AS,3.2,A,Yes,Pending
+9708_w24_qp_11_Q13,AS,3.2,B,Yes,Pending
+9708_w24_qp_12_Q11,AS,3.2,C,Yes,Pending
+9708_w24_qp_12_Q12,AS,3.2,D,Yes,Pending
+9708_w24_qp_12_Q14,AS,3.2,B,Yes,Pending
+9708_w24_qp_13_Q05,AS,3.2,B,Yes,Pending
+9708_w24_qp_13_Q12,AS,3.2,B,Yes,Pending
+9708_s25_qp_11_Q12,AS,3.2,D,Yes,Pending
+9708_s25_qp_11_Q13,AS,3.2,A,Yes,Pending
+9708_s25_qp_11_Q14,AS,3.2,D,Yes,Pending
+9708_s25_qp_12_Q06,AS,3.2,C,Yes,Pending
+9708_s25_qp_12_Q09,AS,3.2,D,Yes,Pending
+9708_s25_qp_12_Q11,AS,3.2,A,Yes,Pending
+9708_s25_qp_12_Q14,AS,3.2,A,Yes,Pending
+9708_s25_qp_12_Q15,AS,3.2,A,Yes,Pending
+9708_s25_qp_13_Q12,AS,3.2,A,Yes,Pending
+9708_s25_qp_13_Q13,AS,3.2,C,Yes,Pending
+9708_s25_qp_13_Q14,AS,3.2,D,Yes,Pending
+9708_s25_qp_14_Q13,AS,3.2,B,Yes,Pending
+9708_w25_qp_11_Q10,AS,3.2,D,Yes,Pending
+9708_w25_qp_11_Q12,AS,3.2,D,Yes,Pending
+9708_w25_qp_11_Q14,AS,3.2,D,Yes,Pending
+9708_w25_qp_11_Q15,AS,3.2,C,Yes,Pending
+9708_w25_qp_12_Q10,AS,3.2,C,Yes,Pending
+9708_w25_qp_12_Q11,AS,3.2,D,Yes,Pending
+9708_w25_qp_12_Q12,AS,3.2,D,Yes,Pending
+9708_w25_qp_12_Q13,AS,3.2,C,Yes,Pending
+9708_w25_qp_13_Q11,AS,3.2,D,Yes,Pending
+9708_w25_qp_13_Q12,AS,3.2,A,Yes,Pending
+9708_w25_qp_13_Q13,AS,3.2,C,Yes,Pending
+9708_w25_qp_13_Q15,AS,3.2,B,Yes,Pending
+9708_w25_qp_13_Q16,AS,3.2,A,Yes,Pending
+9708_s21_qp_13_Q18,AS,3.3,B,Yes,Pending
+9708_w21_qp_13_Q16,AS,3.3,B,Yes,Pending
+9708_s22_qp_11_Q18,AS,3.3,D,Yes,Pending
+9708_s22_qp_12_Q17,AS,3.3,D,Yes,Pending
+9708_s22_qp_13_Q15,AS,3.3,B,Yes,Pending
+9708_s22_qp_14_Q14,AS,3.3,C,Yes,Pending
+9708_w22_qp_11_Q15,AS,3.3,C,Yes,Pending
+9708_w22_qp_12_Q17,AS,3.3,B,Yes,Pending
+9708_s23_qp_11_Q16,AS,3.3,B,Yes,Pending
+9708_w23_qp_12_Q15,AS,3.3,D,Yes,Pending
+9708_w23_qp_13_Q15,AS,3.3,B,Yes,Pending
+9708_w23_qp_13_Q16,AS,3.3,B,Yes,Pending
+9708_s25_qp_11_Q11,AS,3.3,C,Yes,Pending
+9708_s25_qp_11_Q15,AS,3.3,D,Yes,Pending
+9708_s25_qp_12_Q12,AS,3.3,D,Yes,Pending
+9708_w25_qp_11_Q13,AS,3.3,D,Yes,Pending
+9708_w25_qp_13_Q14,AS,3.3,B,Yes,Pending
+9708_s23_qp_13_Q21,AS,4.1,A,Yes,Pending
+9708_w23_qp_12_Q20,AS,4.1,B,Yes,Pending
+9708_w23_qp_13_Q22,AS,4.1,D,Yes,Pending
+9708_s24_qp_12_Q19,AS,4.1,D,Yes,Pending
+9708_w24_qp_12_Q18,AS,4.1,D,Yes,Pending
+9708_w24_qp_13_Q18,AS,4.1,B,Yes,Pending
+9708_s25_qp_12_Q20,AS,4.1,A,Yes,Pending
+9708_w25_qp_11_Q16,AS,4.1,B,Yes,Pending
+9708_w25_qp_13_Q17,AS,4.1,B,Yes,Pending
+9708_s23_qp_12_Q21,AS,4.2,D,Yes,Pending
+9708_w23_qp_11_Q24,AS,4.2,B,Yes,Pending
+9708_w23_qp_13_Q17,AS,4.2,D,Yes,Pending
+9708_w24_qp_13_Q16,AS,4.2,C,Yes,Pending
+9708_s25_qp_12_Q17,AS,4.2,B,Yes,Pending
+9708_s25_qp_14_Q16,AS,4.2,D,Yes,Pending
+9708_s25_qp_14_Q17,AS,4.2,C,Yes,Pending
+9708_w25_qp_12_Q15,AS,4.2,B,Yes,Pending
+9708_w25_qp_13_Q19,AS,4.2,A,Yes,Pending
+9708_s21_qp_12_Q19,AS,4.3,A,Yes,Pending
+9708_w21_qp_13_Q30,AS,4.3,A,Yes,Pending
+9708_s22_qp_11_Q22,AS,4.3,B,Yes,Pending
+9708_s22_qp_12_Q19,AS,4.3,A,Yes,Pending
+9708_s22_qp_13_Q19,AS,4.3,C,Yes,Pending
+9708_s22_qp_13_Q21,AS,4.3,D,Yes,Pending
+9708_s22_qp_14_Q24,AS,4.3,C,Yes,Pending
+9708_w22_qp_13_Q21,AS,4.3,D,Yes,Pending
+9708_w22_qp_13_Q24,AS,4.3,B,Yes,Pending
+9708_s23_qp_11_Q19,AS,4.3,C,Yes,Pending
+9708_s23_qp_13_Q28,AS,4.3,B,Yes,Pending
+9708_w23_qp_11_Q16,AS,4.3,A,Yes,Pending
+9708_w23_qp_11_Q21,AS,4.3,B,Yes,Pending
+9708_s24_qp_11_Q15,AS,4.3,C,Yes,Pending
+9708_w24_qp_11_Q19,AS,4.3,B,Yes,Pending
+9708_s25_qp_11_Q19,AS,4.3,A,Yes,Pending
+9708_s25_qp_13_Q18,AS,4.3,C,Yes,Pending
+9708_s25_qp_14_Q19,AS,4.3,D,Yes,Pending
+9708_w25_qp_11_Q21,AS,4.3,B,Yes,Pending
+9708_s22_qp_11_Q20,AS,4.4,B,Yes,Pending
+9708_s23_qp_12_Q30,AS,4.4,B,Yes,Pending
+9708_s23_qp_13_Q20,AS,4.4,D,Yes,Pending
+9708_w23_qp_11_Q23,AS,4.4,C,Yes,Pending
+9708_w23_qp_12_Q23,AS,4.4,A,Yes,Pending
+9708_s24_qp_13_Q16,AS,4.4,A,Yes,Pending
+9708_s25_qp_13_Q16,AS,4.4,A,Yes,Pending
+9708_s25_qp_14_Q15,AS,4.4,B,Yes,Pending
+9708_w25_qp_11_Q17,AS,4.4,C,Yes,Pending
+9708_w25_qp_13_Q18,AS,4.4,C,Yes,Pending
+9708_s23_qp_11_Q20,AS,4.5,C,Yes,Pending
+9708_s23_qp_12_Q18,AS,4.5,B,Yes,Pending
+9708_w23_qp_11_Q17,AS,4.5,A,Yes,Pending
+9708_w23_qp_11_Q18,AS,4.5,D,Yes,Pending
+9708_w23_qp_11_Q25,AS,4.5,D,Yes,Pending
+9708_w23_qp_13_Q19,AS,4.5,A,Yes,Pending
+9708_s24_qp_11_Q17,AS,4.5,B,Yes,Pending
+9708_s24_qp_12_Q18,AS,4.5,C,Yes,Pending
+9708_w24_qp_12_Q16,AS,4.5,A,Yes,Pending
+9708_w24_qp_12_Q23,AS,4.5,D,Yes,Pending
+9708_w24_qp_13_Q17,AS,4.5,D,Yes,Pending
+9708_w24_qp_13_Q19,AS,4.5,B,Yes,Pending
+9708_s25_qp_11_Q18,AS,4.5,C,Yes,Pending
+9708_s25_qp_12_Q19,AS,4.5,B,Yes,Pending
+9708_s25_qp_13_Q17,AS,4.5,B,Yes,Pending
+9708_w25_qp_13_Q21,AS,4.5,D,Yes,Pending
+9708_w21_qp_11_Q20,AS,4.6,C,Yes,Pending
+9708_w21_qp_11_Q27,AS,4.6,C,Yes,Pending
+9708_w21_qp_12_Q20,AS,4.6,C,Yes,Pending
+9708_w21_qp_12_Q24,AS,4.6,B,Yes,Pending
+9708_s22_qp_12_Q22,AS,4.6,C,Yes,Pending
+9708_s22_qp_12_Q27,AS,4.6,C,Yes,Pending
+9708_s22_qp_13_Q23,AS,4.6,C,Yes,Pending
+9708_s22_qp_14_Q23,AS,4.6,C,Yes,Pending
+9708_w22_qp_11_Q19,AS,4.6,C,Yes,Pending
+9708_w22_qp_13_Q26,AS,4.6,A,Yes,Pending
+9708_w22_qp_13_Q27,AS,4.6,C,Yes,Pending
+9708_s23_qp_11_Q17,AS,4.6,D,Yes,Pending
+9708_s23_qp_12_Q24,AS,4.6,D,Yes,Pending
+9708_s23_qp_13_Q18,AS,4.6,B,Yes,Pending
+9708_w23_qp_11_Q19,AS,4.6,C,Yes,Pending
+9708_w23_qp_11_Q27,AS,4.6,A,Yes,Pending
+9708_w23_qp_11_Q30,AS,4.6,A,Yes,Pending
+9708_w23_qp_12_Q21,AS,4.6,A,Yes,Pending
+9708_w23_qp_12_Q22,AS,4.6,B,Yes,Pending
+9708_w23_qp_12_Q29,AS,4.6,A,Yes,Pending
+9708_w23_qp_13_Q23,AS,4.6,A,Yes,Pending
+9708_s24_qp_11_Q18,AS,4.6,B,Yes,Pending
+9708_s24_qp_12_Q16,AS,4.6,C,Yes,Pending
+9708_w24_qp_11_Q15,AS,4.6,D,Yes,Pending
+9708_w24_qp_11_Q18,AS,4.6,B,Yes,Pending
+9708_w24_qp_12_Q15,AS,4.6,B,Yes,Pending
+9708_w24_qp_13_Q15,AS,4.6,B,Yes,Pending
+9708_s25_qp_11_Q16,AS,4.6,B,Yes,Pending
+9708_s25_qp_11_Q20,AS,4.6,C,Yes,Pending
+9708_s25_qp_12_Q16,AS,4.6,D,Yes,Pending
+9708_s25_qp_13_Q19,AS,4.6,A,Yes,Pending
+9708_w25_qp_12_Q20,AS,4.6,C,Yes,Pending
+9708_w25_qp_13_Q22,AS,4.6,B,Yes,Pending
+9708_s24_qp_12_Q20,AS,5.1,C,Yes,Pending
+9708_w24_qp_12_Q20,AS,5.1,C,Yes,Pending
+9708_w25_qp_11_Q22,AS,5.1,B,Yes,Pending
+9708_s21_qp_12_Q17,AS,5.2,A,Yes,Pending
+9708_s21_qp_13_Q29,AS,5.2,D,Yes,Pending
+9708_w21_qp_11_Q15,AS,5.2,A,Yes,Pending
+9708_w21_qp_11_Q19,AS,5.2,C,Yes,Pending
+9708_w21_qp_12_Q15,AS,5.2,A,Yes,Pending
+9708_s22_qp_12_Q14,AS,5.2,D,Yes,Pending
+9708_s22_qp_14_Q18,AS,5.2,D,Yes,Pending
+9708_w22_qp_11_Q18,AS,5.2,A,Yes,Pending
+9708_w22_qp_12_Q19,AS,5.2,B,Yes,Pending
+9708_w22_qp_12_Q30,AS,5.2,A,Yes,Pending
+9708_w22_qp_13_Q15,AS,5.2,B,Yes,Pending
+9708_w22_qp_13_Q22,AS,5.2,A,Yes,Pending
+9708_s23_qp_11_Q28,AS,5.2,A,Yes,Pending
+9708_s23_qp_13_Q16,AS,5.2,B,Yes,Pending
+9708_w23_qp_11_Q15,AS,5.2,B,Yes,Pending
+9708_w23_qp_11_Q28,AS,5.2,D,Yes,Pending
+9708_w23_qp_12_Q14,AS,5.2,C,Yes,Pending
+9708_w23_qp_12_Q24,AS,5.2,A,Yes,Pending
+9708_w23_qp_12_Q27,AS,5.2,A,Yes,Pending
+9708_w23_qp_12_Q30,AS,5.2,B,Yes,Pending
+9708_w24_qp_11_Q20,AS,5.2,C,Yes,Pending
+9708_w24_qp_12_Q22,AS,5.2,A,Yes,Pending
+9708_w24_qp_13_Q22,AS,5.2,A,Yes,Pending
+9708_s25_qp_11_Q25,AS,5.2,C,Yes,Pending
+9708_s25_qp_12_Q22,AS,5.2,C,Yes,Pending
+9708_s25_qp_12_Q23,AS,5.2,B,Yes,Pending
+9708_s25_qp_13_Q15,AS,5.2,C,Yes,Pending
+9708_s25_qp_14_Q21,AS,5.2,D,Yes,Pending
+9708_w25_qp_11_Q11,AS,5.2,C,Yes,Pending
+9708_w25_qp_11_Q18,AS,5.2,A,Yes,Pending
+9708_w25_qp_12_Q16,AS,5.2,C,Yes,Pending
+9708_w25_qp_12_Q24,AS,5.2,B,Yes,Pending
+9708_w25_qp_13_Q24,AS,5.2,A,Yes,Pending
+9708_s21_qp_12_Q28,AS,5.3,B,Yes,Pending
+9708_s21_qp_12_Q30,AS,5.3,C,Yes,Pending
+9708_s21_qp_13_Q27,AS,5.3,B,Yes,Pending
+9708_s21_qp_13_Q30,AS,5.3,C,Yes,Pending
+9708_w21_qp_12_Q29,AS,5.3,B,Yes,Pending
+9708_w21_qp_13_Q28,AS,5.3,B,Yes,Pending
+9708_s22_qp_11_Q29,AS,5.3,D,Yes,Pending
+9708_s22_qp_12_Q29,AS,5.3,B,Yes,Pending
+9708_w22_qp_13_Q29,AS,5.3,B,Yes,Pending
+9708_s23_qp_12_Q19,AS,5.3,A,Yes,Pending
+9708_s23_qp_12_Q27,AS,5.3,A,Yes,Pending
+9708_s23_qp_13_Q26,AS,5.3,A,Yes,Pending
+9708_s23_qp_13_Q30,AS,5.3,D,Yes,Pending
+9708_w23_qp_11_Q29,AS,5.3,B,Yes,Pending
+9708_w23_qp_13_Q20,AS,5.3,C,Yes,Pending
+9708_w23_qp_13_Q26,AS,5.3,C,Yes,Pending
+9708_s24_qp_11_Q19,AS,5.3,C,Yes,Pending
+9708_s24_qp_11_Q23,AS,5.3,D,Yes,Pending
+9708_s24_qp_12_Q21,AS,5.3,D,Yes,Pending
+9708_s24_qp_12_Q22,AS,5.3,D,Yes,Pending
+9708_s24_qp_13_Q15,AS,5.3,A,Yes,Pending
+9708_s24_qp_13_Q20,AS,5.3,C,Yes,Pending
+9708_w24_qp_11_Q22,AS,5.3,C,Yes,Pending
+9708_w24_qp_11_Q23,AS,5.3,C,Yes,Pending
+9708_s25_qp_11_Q22,AS,5.3,D,Yes,Pending
+9708_s25_qp_11_Q23,AS,5.3,C,Yes,Pending
+9708_s25_qp_12_Q18,AS,5.3,D,Yes,Pending
+9708_s25_qp_13_Q21,AS,5.3,B,Yes,Pending
+9708_s25_qp_14_Q20,AS,5.3,C,Yes,Pending
+9708_s25_qp_14_Q22,AS,5.3,C,Yes,Pending
+9708_s25_qp_14_Q23,AS,5.3,A,Yes,Pending
+9708_w25_qp_11_Q19,AS,5.3,C,Yes,Pending
+9708_w25_qp_11_Q25,AS,5.3,B,Yes,Pending
+9708_w25_qp_12_Q19,AS,5.3,D,Yes,Pending
+9708_w25_qp_12_Q22,AS,5.3,C,Yes,Pending
+9708_w25_qp_13_Q20,AS,5.3,D,Yes,Pending
+9708_s21_qp_13_Q28,AS,5.4,A,Yes,Pending
+9708_s22_qp_14_Q30,AS,5.4,A,Yes,Pending
+9708_w22_qp_11_Q28,AS,5.4,A,Yes,Pending
+9708_s23_qp_11_Q21,AS,5.4,C,Yes,Pending
+9708_w23_qp_13_Q27,AS,5.4,D,Yes,Pending
+9708_w23_qp_13_Q28,AS,5.4,A,Yes,Pending
+9708_s24_qp_13_Q22,AS,5.4,D,Yes,Pending
+9708_w24_qp_11_Q21,AS,5.4,B,Yes,Pending
+9708_w24_qp_12_Q21,AS,5.4,C,Yes,Pending
+9708_w24_qp_13_Q21,AS,5.4,C,Yes,Pending
+9708_s25_qp_12_Q25,AS,5.4,B,Yes,Pending
+9708_s25_qp_13_Q24,AS,5.4,D,Yes,Pending
+9708_w25_qp_11_Q24,AS,5.4,A,Yes,Pending
+9708_w25_qp_12_Q18,AS,5.4,C,Yes,Pending
+9708_w25_qp_13_Q23,AS,5.4,C,Yes,Pending
+9708_w25_qp_13_Q25,AS,5.4,B,Yes,Pending
+9708_s21_qp_12_Q24,AS,6.1,C,Yes,Pending
+9708_w21_qp_11_Q04,AS,6.1,C,Yes,Pending
+9708_w21_qp_11_Q21,AS,6.1,B,Yes,Pending
+9708_w21_qp_11_Q23,AS,6.1,D,Yes,Pending
+9708_w21_qp_12_Q25,AS,6.1,A,Yes,Pending
+9708_w21_qp_13_Q19,AS,6.1,B,Yes,Pending
+9708_w21_qp_13_Q21,AS,6.1,A,Yes,Pending
+9708_s22_qp_11_Q24,AS,6.1,A,Yes,Pending
+9708_s22_qp_12_Q21,AS,6.1,D,Yes,Pending
+9708_w22_qp_11_Q24,AS,6.1,A,Yes,Pending
+9708_w22_qp_12_Q22,AS,6.1,C,Yes,Pending
+9708_w22_qp_12_Q25,AS,6.1,D,Yes,Pending
+9708_w22_qp_13_Q23,AS,6.1,C,Yes,Pending
+9708_s23_qp_11_Q15,AS,6.1,D,Yes,Pending
+9708_s23_qp_11_Q23,AS,6.1,A,Yes,Pending
+9708_s23_qp_12_Q26,AS,6.1,C,Yes,Pending
+9708_s23_qp_13_Q22,AS,6.1,C,Yes,Pending
+9708_s23_qp_13_Q23,AS,6.1,C,Yes,Pending
+9708_w23_qp_11_Q20,AS,6.1,B,Yes,Pending
+9708_w23_qp_12_Q19,AS,6.1,B,Yes,Pending
+9708_w23_qp_13_Q24,AS,6.1,A,Yes,Pending
+9708_s24_qp_11_Q26,AS,6.1,C,Yes,Pending
+9708_s24_qp_12_Q27,AS,6.1,B,Yes,Pending
+9708_s24_qp_13_Q28,AS,6.1,D,Yes,Pending
+9708_s24_qp_13_Q29,AS,6.1,B,Yes,Pending
+9708_w24_qp_11_Q26,AS,6.1,A,Yes,Pending
+9708_w24_qp_11_Q30,AS,6.1,C,Yes,Pending
+9708_w24_qp_12_Q27,AS,6.1,D,Yes,Pending
+9708_w24_qp_13_Q26,AS,6.1,A,Yes,Pending
+9708_w24_qp_13_Q29,AS,6.1,B,Yes,Pending
+9708_s25_qp_11_Q26,AS,6.1,C,Yes,Pending
+9708_s25_qp_12_Q28,AS,6.1,A,Yes,Pending
+9708_s25_qp_13_Q29,AS,6.1,A,Yes,Pending
+9708_s25_qp_13_Q30,AS,6.1,B,Yes,Pending
+9708_s25_qp_14_Q24,AS,6.1,D,Yes,Pending
+9708_s25_qp_14_Q25,AS,6.1,C,Yes,Pending
+9708_w25_qp_11_Q27,AS,6.1,B,Yes,Pending
+9708_w25_qp_12_Q27,AS,6.1,D,Yes,Pending
+9708_w25_qp_13_Q28,AS,6.1,A,Yes,Pending
+9708_w25_qp_13_Q29,AS,6.1,D,Yes,Pending
+9708_s21_qp_12_Q25,AS,6.2,D,Yes,Pending
+9708_s21_qp_13_Q24,AS,6.2,A,Yes,Pending
+9708_s21_qp_13_Q26,AS,6.2,D,Yes,Pending
+9708_w21_qp_12_Q27,AS,6.2,C,Yes,Pending
+9708_w21_qp_13_Q22,AS,6.2,D,Yes,Pending
+9708_w21_qp_13_Q26,AS,6.2,B,Yes,Pending
+9708_s22_qp_11_Q21,AS,6.2,C,Yes,Pending
+9708_s22_qp_12_Q25,AS,6.2,B,Yes,Pending
+9708_s22_qp_12_Q26,AS,6.2,D,Yes,Pending
+9708_s22_qp_14_Q20,AS,6.2,D,Yes,Pending
+9708_w22_qp_11_Q21,AS,6.2,C,Yes,Pending
+9708_w22_qp_12_Q27,AS,6.2,D,Yes,Pending
+9708_w22_qp_13_Q20,AS,6.2,A,Yes,Pending
+9708_s23_qp_11_Q26,AS,6.2,C,Yes,Pending
+9708_s23_qp_13_Q29,AS,6.2,C,Yes,Pending
+9708_s24_qp_11_Q25,AS,6.2,B,Yes,Pending
+9708_s24_qp_12_Q25,AS,6.2,B,Yes,Pending
+9708_s24_qp_13_Q25,AS,6.2,B,Yes,Pending
+9708_w24_qp_11_Q29,AS,6.2,A,Yes,Pending
+9708_w24_qp_12_Q28,AS,6.2,B,Yes,Pending
+9708_w24_qp_13_Q24,AS,6.2,A,Yes,Pending
+9708_w24_qp_13_Q28,AS,6.2,C,Yes,Pending
+9708_s25_qp_11_Q27,AS,6.2,D,Yes,Pending
+9708_s25_qp_12_Q26,AS,6.2,C,Yes,Pending
+9708_s25_qp_13_Q26,AS,6.2,D,Yes,Pending
+9708_s25_qp_13_Q28,AS,6.2,B,Yes,Pending
+9708_w25_qp_12_Q30,AS,6.2,C,Yes,Pending
+9708_s21_qp_12_Q26,AS,6.3,A,Yes,Pending
+9708_s21_qp_13_Q22,AS,6.3,A,Yes,Pending
+9708_w21_qp_11_Q22,AS,6.3,A,Yes,Pending
+9708_w21_qp_13_Q20,AS,6.3,B,Yes,Pending
+9708_s22_qp_11_Q23,AS,6.3,C,Yes,Pending
+9708_s22_qp_11_Q25,AS,6.3,B,Yes,Pending
+9708_w22_qp_11_Q23,AS,6.3,C,Yes,Pending
+9708_w22_qp_13_Q25,AS,6.3,C,Yes,Pending
+9708_s23_qp_11_Q29,AS,6.3,B,Yes,Pending
+9708_s23_qp_12_Q17,AS,6.3,D,Yes,Pending
+9708_w23_qp_11_Q22,AS,6.3,D,Yes,Pending
+9708_w23_qp_11_Q26,AS,6.3,A,Yes,Pending
+9708_w23_qp_12_Q28,AS,6.3,C,Yes,Pending
+9708_w23_qp_13_Q18,AS,6.3,B,Yes,Pending
+9708_w23_qp_13_Q21,AS,6.3,D,Yes,Pending
+9708_s24_qp_11_Q29,AS,6.3,A,Yes,Pending
+9708_s24_qp_12_Q26,AS,6.3,B,Yes,Pending
+9708_s24_qp_12_Q30,AS,6.3,D,Yes,Pending
+9708_s24_qp_13_Q17,AS,6.3,C,Yes,Pending
+9708_s24_qp_13_Q26,AS,6.3,B,Yes,Pending
+9708_w24_qp_11_Q24,AS,6.3,C,Yes,Pending
+9708_w24_qp_11_Q28,AS,6.3,C,Yes,Pending
+9708_w24_qp_12_Q29,AS,6.3,A,Yes,Pending
+9708_w24_qp_13_Q25,AS,6.3,A,Yes,Pending
+9708_s25_qp_11_Q17,AS,6.3,D,Yes,Pending
+9708_s25_qp_11_Q29,AS,6.3,C,Yes,Pending
+9708_s25_qp_14_Q27,AS,6.3,C,Yes,Pending
+9708_s25_qp_14_Q28,AS,6.3,B,Yes,Pending
+9708_w25_qp_11_Q29,AS,6.3,B,Yes,Pending
+9708_w25_qp_13_Q27,AS,6.3,C,Yes,Pending
+9708_w25_qp_13_Q30,AS,6.3,A,Yes,Pending
+9708_s21_qp_12_Q27,AS,6.4,D,Yes,Pending
+9708_w21_qp_11_Q29,AS,6.4,D,Yes,Pending
+9708_w21_qp_13_Q25,AS,6.4,C,Yes,Pending
+9708_w21_qp_13_Q27,AS,6.4,C,Yes,Pending
+9708_s22_qp_11_Q19,AS,6.4,B,Yes,Pending
+9708_s22_qp_11_Q26,AS,6.4,B,Yes,Pending
+9708_s22_qp_14_Q19,AS,6.4,D,Yes,Pending
+9708_s22_qp_14_Q22,AS,6.4,C,Yes,Pending
+9708_s22_qp_14_Q25,AS,6.4,D,Yes,Pending
+9708_s22_qp_14_Q26,AS,6.4,C,Yes,Pending
+9708_w22_qp_11_Q25,AS,6.4,D,Yes,Pending
+9708_w22_qp_11_Q26,AS,6.4,A,Yes,Pending
+9708_w22_qp_12_Q24,AS,6.4,B,Yes,Pending
+9708_w22_qp_12_Q26,AS,6.4,A,Yes,Pending
+9708_s23_qp_11_Q24,AS,6.4,C,Yes,Pending
+9708_s23_qp_11_Q25,AS,6.4,C,Yes,Pending
+9708_s23_qp_12_Q25,AS,6.4,C,Yes,Pending
+9708_w23_qp_12_Q25,AS,6.4,B,Yes,Pending
+9708_w23_qp_13_Q25,AS,6.4,D,Yes,Pending
+9708_s24_qp_11_Q24,AS,6.4,B,Yes,Pending
+9708_s24_qp_11_Q28,AS,6.4,D,Yes,Pending
+9708_s24_qp_12_Q29,AS,6.4,B,Yes,Pending
+9708_w24_qp_11_Q27,AS,6.4,D,Yes,Pending
+9708_w24_qp_12_Q24,AS,6.4,A,Yes,Pending
+9708_w24_qp_12_Q25,AS,6.4,D,Yes,Pending
+9708_w24_qp_12_Q30,AS,6.4,A,Yes,Pending
+9708_w24_qp_13_Q27,AS,6.4,B,Yes,Pending
+9708_w24_qp_13_Q30,AS,6.4,B,Yes,Pending
+9708_s25_qp_11_Q30,AS,6.4,B,Yes,Pending
+9708_s25_qp_12_Q27,AS,6.4,B,Yes,Pending
+9708_s25_qp_12_Q30,AS,6.4,C,Yes,Pending
+9708_s25_qp_13_Q27,AS,6.4,A,Yes,Pending
+9708_s25_qp_14_Q29,AS,6.4,B,Yes,Pending
+9708_w25_qp_11_Q26,AS,6.4,C,Yes,Pending
+9708_w25_qp_12_Q26,AS,6.4,C,Yes,Pending
+9708_w25_qp_12_Q28,AS,6.4,A,Yes,Pending
+9708_w25_qp_13_Q26,AS,6.4,C,Yes,Pending
+9708_s21_qp_12_Q29,AS,6.5,B,Yes,Pending
+9708_w22_qp_11_Q29,AS,6.5,D,Yes,Pending
+9708_w22_qp_12_Q28,AS,6.5,D,Yes,Pending
+9708_s23_qp_12_Q28,AS,6.5,D,Yes,Pending
+9708_s23_qp_13_Q19,AS,6.5,B,Yes,Pending
+9708_s23_qp_13_Q27,AS,6.5,A,Yes,Pending
+9708_s24_qp_12_Q24,AS,6.5,A,Yes,Pending
+9708_s24_qp_13_Q24,AS,6.5,D,Yes,Pending
+9708_w24_qp_11_Q25,AS,6.5,B,Yes,Pending
+9708_w24_qp_12_Q26,AS,6.5,C,Yes,Pending
+9708_s25_qp_11_Q28,AS,6.5,D,Yes,Pending
+9708_s25_qp_12_Q29,AS,6.5,D,Yes,Pending
+9708_s25_qp_14_Q30,AS,6.5,C,Yes,Pending
+9708_w25_qp_11_Q30,AS,6.5,D,Yes,Pending
 9708_w23_qp_13_Q03,AS,Mixed revision,D,Yes,Pending
 9708_s24_qp_11_Q04,AS,Mixed revision,B,Yes,Pending
 9708_s24_qp_13_Q04,AS,Mixed revision,A,Yes,Pending
 9708_w25_qp_13_Q03,AS,Mixed revision,D,Yes,Pending
-9708_s21_qp_12_Q04,AS,Mixed revision,D,Pending,Pending
-9708_w21_qp_13_Q04,AS,Mixed revision,B,Pending,Pending
-9708_s22_qp_11_Q02,AS,Mixed revision,C,Pending,Pending
-9708_s22_qp_13_Q02,AS,Mixed revision,D,Pending,Pending
-9708_w22_qp_11_Q03,AS,Mixed revision,A,Pending,Pending
-9708_s24_qp_11_Q14,AS,Mixed revision,C,Pending,Pending
-9708_w24_qp_11_Q01,AS,Mixed revision,D,Pending,Pending
-9708_w24_qp_12_Q04,AS,Mixed revision,D,Pending,Pending
-9708_s25_qp_11_Q01,AS,Mixed revision,B,Pending,Pending
-9708_s25_qp_12_Q01,AS,Mixed revision,A,Pending,Pending
-9708_w25_qp_11_Q01,AS,Mixed revision,C,Pending,Pending
-9708_w25_qp_12_Q01,AS,Mixed revision,C,Pending,Pending
-9708_w25_qp_13_Q01,AS,Mixed revision,D,Pending,Pending
-9708_s23_qp_13_Q04,AS,Mixed revision,C,Pending,Pending
-9708_s24_qp_12_Q05,AS,Mixed revision,B,Pending,Pending
-9708_w24_qp_11_Q02,AS,Mixed revision,A,Pending,Pending
-9708_w24_qp_13_Q14,AS,Mixed revision,A,Pending,Pending
-9708_s25_qp_11_Q04,AS,Mixed revision,A,Pending,Pending
-9708_s25_qp_12_Q04,AS,Mixed revision,C,Pending,Pending
-9708_s22_qp_12_Q02,AS,Mixed revision,B,Pending,Pending
-9708_w22_qp_12_Q02,AS,Mixed revision,B,Pending,Pending
-9708_w23_qp_11_Q04,AS,Mixed revision,C,Pending,Pending
-9708_w25_qp_11_Q02,AS,Mixed revision,B,Pending,Pending
-9708_w25_qp_13_Q04,AS,Mixed revision,A,Pending,Pending
-9708_w22_qp_12_Q05,AS,Mixed revision,B,Pending,Pending
-9708_s23_qp_11_Q03,AS,Mixed revision,C,Pending,Pending
-9708_s24_qp_11_Q05,AS,Mixed revision,C,Pending,Pending
-9708_s24_qp_12_Q01,AS,Mixed revision,C,Pending,Pending
-9708_w24_qp_12_Q01,AS,Mixed revision,C,Pending,Pending
-9708_w24_qp_12_Q05,AS,Mixed revision,D,Pending,Pending
-9708_w24_qp_13_Q01,AS,Mixed revision,D,Pending,Pending
-9708_s25_qp_13_Q02,AS,Mixed revision,C,Pending,Pending
-9708_s25_qp_14_Q04,AS,Mixed revision,B,Pending,Pending
-9708_s21_qp_13_Q01,AS,Mixed revision,C,Pending,Pending
-9708_w23_qp_12_Q06,AS,Mixed revision,D,Pending,Pending
-9708_s24_qp_11_Q12,AS,Mixed revision,D,Pending,Pending
-9708_s25_qp_13_Q01,AS,Mixed revision,D,Pending,Pending
-9708_w25_qp_11_Q05,AS,Mixed revision,B,Pending,Pending
-9708_w25_qp_13_Q06,AS,Mixed revision,D,Pending,Pending
-9708_s21_qp_12_Q07,AS,Mixed revision,B,Pending,Pending
-9708_s21_qp_12_Q12,AS,Mixed revision,B,Pending,Pending
-9708_s21_qp_13_Q06,AS,Mixed revision,C,Pending,Pending
-9708_w21_qp_12_Q06,AS,Mixed revision,D,Pending,Pending
-9708_w21_qp_12_Q10,AS,Mixed revision,A,Pending,Pending
-9708_s22_qp_13_Q07,AS,Mixed revision,A,Pending,Pending
-9708_s22_qp_14_Q06,AS,Mixed revision,B,Pending,Pending
-9708_w22_qp_11_Q05,AS,Mixed revision,A,Pending,Pending
-9708_w22_qp_11_Q06,AS,Mixed revision,C,Pending,Pending
-9708_w22_qp_11_Q09,AS,Mixed revision,B,Pending,Pending
-9708_s24_qp_11_Q06,AS,Mixed revision,C,Pending,Pending
-9708_s24_qp_12_Q09,AS,Mixed revision,C,Pending,Pending
-9708_w24_qp_12_Q08,AS,Mixed revision,B,Pending,Pending
-9708_s25_qp_14_Q07,AS,Mixed revision,C,Pending,Pending
-9708_s24_qp_11_Q10,AS,Mixed revision,B,Pending,Pending
-9708_w21_qp_11_Q11,AS,Mixed revision,C,Pending,Pending
-9708_w22_qp_13_Q09,AS,Mixed revision,D,Pending,Pending
-9708_w24_qp_12_Q07,AS,Mixed revision,C,Pending,Pending
-9708_s21_qp_13_Q11,AS,Mixed revision,D,Pending,Pending
-9708_w22_qp_11_Q13,AS,Mixed revision,C,Pending,Pending
-9708_w23_qp_12_Q10,AS,Mixed revision,B,Pending,Pending
-9708_w23_qp_13_Q13,AS,Mixed revision,D,Pending,Pending
-9708_s24_qp_11_Q11,AS,Mixed revision,D,Pending,Pending
-9708_s24_qp_13_Q07,AS,Mixed revision,C,Pending,Pending
-9708_w25_qp_12_Q06,AS,Mixed revision,D,Pending,Pending
-9708_s22_qp_14_Q15,AS,Mixed revision,D,Pending,Pending
-9708_w21_qp_11_Q17,AS,Mixed revision,D,Pending,Pending
-9708_w21_qp_11_Q18,AS,Mixed revision,A,Pending,Pending
-9708_s22_qp_13_Q14,AS,Mixed revision,A,Pending,Pending
-9708_s22_qp_13_Q18,AS,Mixed revision,D,Pending,Pending
-9708_w22_qp_12_Q29,AS,Mixed revision,A,Pending,Pending
-9708_w24_qp_12_Q13,AS,Mixed revision,B,Pending,Pending
-9708_w24_qp_13_Q13,AS,Mixed revision,B,Pending,Pending
-9708_s25_qp_14_Q14,AS,Mixed revision,B,Pending,Pending
-9708_w25_qp_12_Q14,AS,Mixed revision,B,Pending,Pending
-9708_s24_qp_11_Q16,AS,Mixed revision,D,Pending,Pending
-9708_w24_qp_11_Q17,AS,Mixed revision,A,Pending,Pending
-9708_w21_qp_11_Q30,AS,Mixed revision,B,Pending,Pending
-9708_w21_qp_13_Q23,AS,Mixed revision,D,Pending,Pending
-9708_s22_qp_13_Q29,AS,Mixed revision,B,Pending,Pending
-9708_w22_qp_11_Q22,AS,Mixed revision,B,Pending,Pending
-9708_w22_qp_12_Q20,AS,Mixed revision,A,Pending,Pending
-9708_s23_qp_11_Q18,AS,Mixed revision,D,Pending,Pending
-9708_s23_qp_13_Q25,AS,Mixed revision,D,Pending,Pending
-9708_s24_qp_12_Q15,AS,Mixed revision,B,Pending,Pending
-9708_w24_qp_12_Q17,AS,Mixed revision,C,Pending,Pending
-9708_s25_qp_14_Q18,AS,Mixed revision,B,Pending,Pending
-9708_w25_qp_11_Q20,AS,Mixed revision,D,Pending,Pending
-9708_w25_qp_12_Q17,AS,Mixed revision,A,Pending,Pending
-9708_s23_qp_12_Q20,AS,Mixed revision,B,Pending,Pending
-9708_s24_qp_13_Q18,AS,Mixed revision,C,Pending,Pending
-9708_s25_qp_13_Q20,AS,Mixed revision,C,Pending,Pending
-9708_w25_qp_12_Q25,AS,Mixed revision,C,Pending,Pending
-9708_s23_qp_12_Q22,AS,Mixed revision,A,Pending,Pending
-9708_s21_qp_12_Q22,AS,Mixed revision,D,Pending,Pending
-9708_s21_qp_13_Q19,AS,Mixed revision,C,Pending,Pending
-9708_w21_qp_11_Q26,AS,Mixed revision,C,Pending,Pending
-9708_w21_qp_13_Q29,AS,Mixed revision,D,Pending,Pending
-9708_s22_qp_12_Q28,AS,Mixed revision,A,Pending,Pending
-9708_s22_qp_13_Q25,AS,Mixed revision,C,Pending,Pending
-9708_w22_qp_11_Q30,AS,Mixed revision,B,Pending,Pending
-9708_w22_qp_12_Q21,AS,Mixed revision,D,Pending,Pending
-9708_w22_qp_13_Q28,AS,Mixed revision,C,Pending,Pending
-9708_w23_qp_12_Q17,AS,Mixed revision,D,Pending,Pending
-9708_s24_qp_12_Q17,AS,Mixed revision,C,Pending,Pending
-9708_s24_qp_13_Q19,AS,Mixed revision,C,Pending,Pending
-9708_w24_qp_11_Q16,AS,Mixed revision,B,Pending,Pending
-9708_s22_qp_14_Q28,AS,Mixed revision,B,Pending,Pending
-9708_w22_qp_13_Q30,AS,Mixed revision,A,Pending,Pending
-9708_s23_qp_13_Q24,AS,Mixed revision,A,Pending,Pending
-9708_s24_qp_12_Q23,AS,Mixed revision,D,Pending,Pending
-9708_s24_qp_13_Q21,AS,Mixed revision,D,Pending,Pending
-9708_w25_qp_12_Q23,AS,Mixed revision,D,Pending,Pending
-9708_w21_qp_12_Q28,AS,Mixed revision,C,Pending,Pending
-9708_s22_qp_11_Q28,AS,Mixed revision,B,Pending,Pending
-9708_s22_qp_13_Q16,AS,Mixed revision,A,Pending,Pending
-9708_s22_qp_14_Q29,AS,Mixed revision,A,Pending,Pending
-9708_w23_qp_13_Q29,AS,Mixed revision,D,Pending,Pending
-9708_s24_qp_11_Q21,AS,Mixed revision,D,Pending,Pending
-9708_w24_qp_13_Q23,AS,Mixed revision,A,Pending,Pending
-9708_s25_qp_13_Q22,AS,Mixed revision,D,Pending,Pending
-9708_s25_qp_13_Q23,AS,Mixed revision,A,Pending,Pending
-9708_w25_qp_12_Q29,AS,Mixed revision,D,Pending,Pending
-9708_w23_qp_13_Q30,AS,Mixed revision,D,Pending,Pending
-9708_s24_qp_11_Q20,AS,Mixed revision,B,Pending,Pending
-9708_w24_qp_12_Q19,AS,Mixed revision,C,Pending,Pending
-9708_w24_qp_13_Q20,AS,Mixed revision,D,Pending,Pending
-9708_s25_qp_11_Q21,AS,Mixed revision,A,Pending,Pending
-9708_s25_qp_12_Q21,AS,Mixed revision,B,Pending,Pending
-9708_s25_qp_13_Q25,AS,Mixed revision,B,Pending,Pending
-9708_w25_qp_12_Q21,AS,Mixed revision,A,Pending,Pending
-9708_s21_qp_13_Q23,AS,Mixed revision,A,Pending,Pending
-9708_w21_qp_12_Q23,AS,Mixed revision,D,Pending,Pending
-9708_s22_qp_13_Q20,AS,Mixed revision,C,Pending,Pending
-9708_s22_qp_14_Q27,AS,Mixed revision,A,Pending,Pending
-9708_w23_qp_12_Q18,AS,Mixed revision,B,Pending,Pending
-9708_s24_qp_11_Q27,AS,Mixed revision,D,Pending,Pending
-9708_s24_qp_12_Q28,AS,Mixed revision,C,Pending,Pending
-9708_s24_qp_13_Q30,AS,Mixed revision,C,Pending,Pending
-9708_s25_qp_14_Q26,AS,Mixed revision,D,Pending,Pending
-9708_w25_qp_11_Q28,AS,Mixed revision,C,Pending,Pending
-9708_s21_qp_13_Q20,AS,Mixed revision,B,Pending,Pending
-9708_w21_qp_12_Q22,AS,Mixed revision,C,Pending,Pending
-9708_w21_qp_13_Q24,AS,Mixed revision,D,Pending,Pending
-9708_s22_qp_13_Q27,AS,Mixed revision,D,Pending,Pending
-9708_s24_qp_11_Q30,AS,Mixed revision,D,Pending,Pending
-9708_s24_qp_13_Q27,AS,Mixed revision,A,Pending,Pending
-9708_s24_qp_11_Q22,AS,Mixed revision,B,Pending,Pending
-9708_s21_qp_13_Q02,AS,Supplement,D,Pending,Pending
-9708_w22_qp_12_Q04,AS,Supplement,B,Pending,Pending
-9708_w21_qp_11_Q02,AS,Supplement,D,Pending,Pending
-9708_w22_qp_11_Q01,AS,Supplement,C,Pending,Pending
-9708_w23_qp_12_Q04,AS,Supplement,B,Pending,Pending
-9708_w23_qp_13_Q04,AS,Supplement,D,Pending,Pending
-9708_s25_qp_11_Q05,AS,Supplement,B,Pending,Pending
-9708_s25_qp_14_Q05,AS,Supplement,A,Pending,Pending
-9708_w25_qp_12_Q02,AS,Supplement,D,Pending,Pending
-9708_w23_qp_11_Q12,AS,Supplement,C,Pending,Pending
-9708_w24_qp_11_Q06,AS,Supplement,B,Pending,Pending
-9708_s25_qp_12_Q13,AS,Supplement,A,Pending,Pending
-9708_s25_qp_14_Q12,AS,Supplement,B,Pending,Pending
-9708_s24_qp_13_Q23,AS,Supplement,B,Pending,Pending
-9708_w21_qp_11_Q28,AS,Supplement,D,Pending,Pending
-9708_s22_qp_11_Q27,AS,Supplement,A,Pending,Pending
-9708_w25_qp_11_Q23,AS,Supplement,B,Pending,Pending
-9708_s23_qp_12_Q29,AS,Supplement,D,Pending,Pending
-9708_w23_qp_12_Q26,AS,Supplement,A,Pending,Pending
-9708_s25_qp_11_Q24,AS,Supplement,A,Pending,Pending
-9708_s25_qp_12_Q24,AS,Supplement,A,Pending,Pending
-9708_w21_qp_12_Q19,AS,Supplement,B,Pending,Pending
-9708_w22_qp_12_Q23,AS,Supplement,B,Pending,Pending
-9708_s23_qp_11_Q27,AS,Supplement,A,Pending,Pending
-9708_s21_qp_12_Q21,AS,Supplement,B,Pending,Pending
-9708_s21_qp_12_Q23,AS,Supplement,C,Pending,Pending
-9708_w21_qp_11_Q25,AS,Supplement,C,Pending,Pending
-9708_w21_qp_12_Q21,AS,Supplement,C,Pending,Pending
-9708_s22_qp_12_Q24,AS,Supplement,A,Pending,Pending
-9708_s22_qp_13_Q22,AS,Supplement,B,Pending,Pending
+9708_s21_qp_12_Q04,AS,Mixed revision,D,Yes,Pending
+9708_w21_qp_13_Q04,AS,Mixed revision,B,Yes,Pending
+9708_s22_qp_11_Q02,AS,Mixed revision,C,Yes,Pending
+9708_s22_qp_13_Q02,AS,Mixed revision,D,Yes,Pending
+9708_w22_qp_11_Q03,AS,Mixed revision,A,Yes,Pending
+9708_s24_qp_11_Q14,AS,Mixed revision,C,Yes,Pending
+9708_w24_qp_11_Q01,AS,Mixed revision,D,Yes,Pending
+9708_w24_qp_12_Q04,AS,Mixed revision,D,Yes,Pending
+9708_s25_qp_11_Q01,AS,Mixed revision,B,Yes,Pending
+9708_s25_qp_12_Q01,AS,Mixed revision,A,Yes,Pending
+9708_w25_qp_11_Q01,AS,Mixed revision,C,Yes,Pending
+9708_w25_qp_12_Q01,AS,Mixed revision,C,Yes,Pending
+9708_w25_qp_13_Q01,AS,Mixed revision,D,Yes,Pending
+9708_s23_qp_13_Q04,AS,Mixed revision,C,Yes,Pending
+9708_s24_qp_12_Q05,AS,Mixed revision,B,Yes,Pending
+9708_w24_qp_11_Q02,AS,Mixed revision,A,Yes,Pending
+9708_w24_qp_13_Q14,AS,Mixed revision,A,Yes,Pending
+9708_s25_qp_11_Q04,AS,Mixed revision,A,Yes,Pending
+9708_s25_qp_12_Q04,AS,Mixed revision,C,Yes,Pending
+9708_s22_qp_12_Q02,AS,Mixed revision,B,Yes,Pending
+9708_w22_qp_12_Q02,AS,Mixed revision,B,Yes,Pending
+9708_w23_qp_11_Q04,AS,Mixed revision,C,Yes,Pending
+9708_w25_qp_11_Q02,AS,Mixed revision,B,Yes,Pending
+9708_w25_qp_13_Q04,AS,Mixed revision,A,Yes,Pending
+9708_w22_qp_12_Q05,AS,Mixed revision,B,Yes,Pending
+9708_s23_qp_11_Q03,AS,Mixed revision,C,Yes,Pending
+9708_s24_qp_11_Q05,AS,Mixed revision,C,Yes,Pending
+9708_s24_qp_12_Q01,AS,Mixed revision,C,Yes,Pending
+9708_w24_qp_12_Q01,AS,Mixed revision,C,Yes,Pending
+9708_w24_qp_12_Q05,AS,Mixed revision,D,Yes,Pending
+9708_w24_qp_13_Q01,AS,Mixed revision,D,Yes,Pending
+9708_s25_qp_13_Q02,AS,Mixed revision,C,Yes,Pending
+9708_s25_qp_14_Q04,AS,Mixed revision,B,Yes,Pending
+9708_s21_qp_13_Q01,AS,Mixed revision,C,Yes,Pending
+9708_w23_qp_12_Q06,AS,Mixed revision,D,Yes,Pending
+9708_s24_qp_11_Q12,AS,Mixed revision,D,Yes,Pending
+9708_s25_qp_13_Q01,AS,Mixed revision,D,Yes,Pending
+9708_w25_qp_11_Q05,AS,Mixed revision,B,Yes,Pending
+9708_w25_qp_13_Q06,AS,Mixed revision,D,Yes,Pending
+9708_s21_qp_12_Q07,AS,Mixed revision,B,Yes,Pending
+9708_s21_qp_12_Q12,AS,Mixed revision,B,Yes,Pending
+9708_s21_qp_13_Q06,AS,Mixed revision,C,Yes,Pending
+9708_w21_qp_12_Q06,AS,Mixed revision,D,Yes,Pending
+9708_w21_qp_12_Q10,AS,Mixed revision,A,Yes,Pending
+9708_s22_qp_13_Q07,AS,Mixed revision,A,Yes,Pending
+9708_s22_qp_14_Q06,AS,Mixed revision,B,Yes,Pending
+9708_w22_qp_11_Q05,AS,Mixed revision,A,Yes,Pending
+9708_w22_qp_11_Q06,AS,Mixed revision,C,Yes,Pending
+9708_w22_qp_11_Q09,AS,Mixed revision,B,Yes,Pending
+9708_s24_qp_11_Q06,AS,Mixed revision,C,Yes,Pending
+9708_s24_qp_12_Q09,AS,Mixed revision,C,Yes,Pending
+9708_w24_qp_12_Q08,AS,Mixed revision,B,Yes,Pending
+9708_s25_qp_14_Q07,AS,Mixed revision,C,Yes,Pending
+9708_s24_qp_11_Q10,AS,Mixed revision,B,Yes,Pending
+9708_w21_qp_11_Q11,AS,Mixed revision,C,Yes,Pending
+9708_w22_qp_13_Q09,AS,Mixed revision,D,Yes,Pending
+9708_w24_qp_12_Q07,AS,Mixed revision,C,Yes,Pending
+9708_s21_qp_13_Q11,AS,Mixed revision,D,Yes,Pending
+9708_w22_qp_11_Q13,AS,Mixed revision,C,Yes,Pending
+9708_w23_qp_12_Q10,AS,Mixed revision,B,Yes,Pending
+9708_w23_qp_13_Q13,AS,Mixed revision,D,Yes,Pending
+9708_s24_qp_11_Q11,AS,Mixed revision,D,Yes,Pending
+9708_s24_qp_13_Q07,AS,Mixed revision,C,Yes,Pending
+9708_w25_qp_12_Q06,AS,Mixed revision,D,Yes,Pending
+9708_s22_qp_14_Q15,AS,Mixed revision,D,Yes,Pending
+9708_w21_qp_11_Q17,AS,Mixed revision,D,Yes,Pending
+9708_w21_qp_11_Q18,AS,Mixed revision,A,Yes,Pending
+9708_s22_qp_13_Q14,AS,Mixed revision,A,Yes,Pending
+9708_s22_qp_13_Q18,AS,Mixed revision,D,Yes,Pending
+9708_w22_qp_12_Q29,AS,Mixed revision,A,Yes,Pending
+9708_w24_qp_12_Q13,AS,Mixed revision,B,Yes,Pending
+9708_w24_qp_13_Q13,AS,Mixed revision,B,Yes,Pending
+9708_s25_qp_14_Q14,AS,Mixed revision,B,Yes,Pending
+9708_w25_qp_12_Q14,AS,Mixed revision,B,Yes,Pending
+9708_s24_qp_11_Q16,AS,Mixed revision,D,Yes,Pending
+9708_w24_qp_11_Q17,AS,Mixed revision,A,Yes,Pending
+9708_w21_qp_11_Q30,AS,Mixed revision,B,Yes,Pending
+9708_w21_qp_13_Q23,AS,Mixed revision,D,Yes,Pending
+9708_s22_qp_13_Q29,AS,Mixed revision,B,Yes,Pending
+9708_w22_qp_11_Q22,AS,Mixed revision,B,Yes,Pending
+9708_w22_qp_12_Q20,AS,Mixed revision,A,Yes,Pending
+9708_s23_qp_11_Q18,AS,Mixed revision,D,Yes,Pending
+9708_s23_qp_13_Q25,AS,Mixed revision,D,Yes,Pending
+9708_s24_qp_12_Q15,AS,Mixed revision,B,Yes,Pending
+9708_w24_qp_12_Q17,AS,Mixed revision,C,Yes,Pending
+9708_s25_qp_14_Q18,AS,Mixed revision,B,Yes,Pending
+9708_w25_qp_11_Q20,AS,Mixed revision,D,Yes,Pending
+9708_w25_qp_12_Q17,AS,Mixed revision,A,Yes,Pending
+9708_s23_qp_12_Q20,AS,Mixed revision,B,Yes,Pending
+9708_s24_qp_13_Q18,AS,Mixed revision,C,Yes,Pending
+9708_s25_qp_13_Q20,AS,Mixed revision,C,Yes,Pending
+9708_w25_qp_12_Q25,AS,Mixed revision,C,Yes,Pending
+9708_s23_qp_12_Q22,AS,Mixed revision,A,Yes,Pending
+9708_s21_qp_12_Q22,AS,Mixed revision,D,Yes,Pending
+9708_s21_qp_13_Q19,AS,Mixed revision,C,Yes,Pending
+9708_w21_qp_11_Q26,AS,Mixed revision,C,Yes,Pending
+9708_w21_qp_13_Q29,AS,Mixed revision,D,Yes,Pending
+9708_s22_qp_12_Q28,AS,Mixed revision,A,Yes,Pending
+9708_s22_qp_13_Q25,AS,Mixed revision,C,Yes,Pending
+9708_w22_qp_11_Q30,AS,Mixed revision,B,Yes,Pending
+9708_w22_qp_12_Q21,AS,Mixed revision,D,Yes,Pending
+9708_w22_qp_13_Q28,AS,Mixed revision,C,Yes,Pending
+9708_w23_qp_12_Q17,AS,Mixed revision,D,Yes,Pending
+9708_s24_qp_12_Q17,AS,Mixed revision,C,Yes,Pending
+9708_s24_qp_13_Q19,AS,Mixed revision,C,Yes,Pending
+9708_w24_qp_11_Q16,AS,Mixed revision,B,Yes,Pending
+9708_s22_qp_14_Q28,AS,Mixed revision,B,Yes,Pending
+9708_w22_qp_13_Q30,AS,Mixed revision,A,Yes,Pending
+9708_s23_qp_13_Q24,AS,Mixed revision,A,Yes,Pending
+9708_s24_qp_12_Q23,AS,Mixed revision,D,Yes,Pending
+9708_s24_qp_13_Q21,AS,Mixed revision,D,Yes,Pending
+9708_w25_qp_12_Q23,AS,Mixed revision,D,Yes,Pending
+9708_w21_qp_12_Q28,AS,Mixed revision,C,Yes,Pending
+9708_s22_qp_11_Q28,AS,Mixed revision,B,Yes,Pending
+9708_s22_qp_13_Q16,AS,Mixed revision,A,Yes,Pending
+9708_s22_qp_14_Q29,AS,Mixed revision,A,Yes,Pending
+9708_w23_qp_13_Q29,AS,Mixed revision,D,Yes,Pending
+9708_s24_qp_11_Q21,AS,Mixed revision,D,Yes,Pending
+9708_w24_qp_13_Q23,AS,Mixed revision,A,Yes,Pending
+9708_s25_qp_13_Q22,AS,Mixed revision,D,Yes,Pending
+9708_s25_qp_13_Q23,AS,Mixed revision,A,Yes,Pending
+9708_w25_qp_12_Q29,AS,Mixed revision,D,Yes,Pending
+9708_w23_qp_13_Q30,AS,Mixed revision,D,Yes,Pending
+9708_s24_qp_11_Q20,AS,Mixed revision,B,Yes,Pending
+9708_w24_qp_12_Q19,AS,Mixed revision,C,Yes,Pending
+9708_w24_qp_13_Q20,AS,Mixed revision,D,Yes,Pending
+9708_s25_qp_11_Q21,AS,Mixed revision,A,Yes,Pending
+9708_s25_qp_12_Q21,AS,Mixed revision,B,Yes,Pending
+9708_s25_qp_13_Q25,AS,Mixed revision,B,Yes,Pending
+9708_w25_qp_12_Q21,AS,Mixed revision,A,Yes,Pending
+9708_s21_qp_13_Q23,AS,Mixed revision,A,Yes,Pending
+9708_w21_qp_12_Q23,AS,Mixed revision,D,Yes,Pending
+9708_s22_qp_13_Q20,AS,Mixed revision,C,Yes,Pending
+9708_s22_qp_14_Q27,AS,Mixed revision,A,Yes,Pending
+9708_w23_qp_12_Q18,AS,Mixed revision,B,Yes,Pending
+9708_s24_qp_11_Q27,AS,Mixed revision,D,Yes,Pending
+9708_s24_qp_12_Q28,AS,Mixed revision,C,Yes,Pending
+9708_s24_qp_13_Q30,AS,Mixed revision,C,Yes,Pending
+9708_s25_qp_14_Q26,AS,Mixed revision,D,Yes,Pending
+9708_w25_qp_11_Q28,AS,Mixed revision,C,Yes,Pending
+9708_s21_qp_13_Q20,AS,Mixed revision,B,Yes,Pending
+9708_w21_qp_12_Q22,AS,Mixed revision,C,Yes,Pending
+9708_w21_qp_13_Q24,AS,Mixed revision,D,Yes,Pending
+9708_s22_qp_13_Q27,AS,Mixed revision,D,Yes,Pending
+9708_s24_qp_11_Q30,AS,Mixed revision,D,Yes,Pending
+9708_s24_qp_13_Q27,AS,Mixed revision,A,Yes,Pending
+9708_s24_qp_11_Q22,AS,Mixed revision,B,Yes,Pending
+9708_s21_qp_13_Q02,AS,Supplement,D,Yes,Pending
+9708_w22_qp_12_Q04,AS,Supplement,B,Yes,Pending
+9708_w21_qp_11_Q02,AS,Supplement,D,Yes,Pending
+9708_w22_qp_11_Q01,AS,Supplement,C,Yes,Pending
+9708_w23_qp_12_Q04,AS,Supplement,B,Yes,Pending
+9708_w23_qp_13_Q04,AS,Supplement,D,Yes,Pending
+9708_s25_qp_11_Q05,AS,Supplement,B,Yes,Pending
+9708_s25_qp_14_Q05,AS,Supplement,A,Yes,Pending
+9708_w25_qp_12_Q02,AS,Supplement,D,Yes,Pending
+9708_w23_qp_11_Q12,AS,Supplement,C,Yes,Pending
+9708_w24_qp_11_Q06,AS,Supplement,B,Yes,Pending
+9708_s25_qp_12_Q13,AS,Supplement,A,Yes,Pending
+9708_s25_qp_14_Q12,AS,Supplement,B,Yes,Pending
+9708_s24_qp_13_Q23,AS,Supplement,B,Yes,Pending
+9708_w21_qp_11_Q28,AS,Supplement,D,Yes,Pending
+9708_s22_qp_11_Q27,AS,Supplement,A,Yes,Pending
+9708_w25_qp_11_Q23,AS,Supplement,B,Yes,Pending
+9708_s23_qp_12_Q29,AS,Supplement,D,Yes,Pending
+9708_w23_qp_12_Q26,AS,Supplement,A,Yes,Pending
+9708_s25_qp_11_Q24,AS,Supplement,A,Yes,Pending
+9708_s25_qp_12_Q24,AS,Supplement,A,Yes,Pending
+9708_w21_qp_12_Q19,AS,Supplement,B,Yes,Pending
+9708_w22_qp_12_Q23,AS,Supplement,B,Yes,Pending
+9708_s23_qp_11_Q27,AS,Supplement,A,Yes,Pending
+9708_s21_qp_12_Q21,AS,Supplement,B,Yes,Pending
+9708_s21_qp_12_Q23,AS,Supplement,C,Yes,Pending
+9708_w21_qp_11_Q25,AS,Supplement,C,Yes,Pending
+9708_w21_qp_12_Q21,AS,Supplement,C,Yes,Pending
+9708_s22_qp_12_Q24,AS,Supplement,A,Yes,Pending
+9708_s22_qp_13_Q22,AS,Supplement,B,Yes,Pending
 9708_s23_qp_11_Q22,AS,Supplement,Unscored,N/A,N/A
-9708_s23_qp_13_Q17,AS,Supplement,B,Pending,Pending
-9708_s21_qp_12_Q20,AS,Supplement,B,Pending,Pending
-9708_s21_qp_13_Q21,AS,Supplement,B,Pending,Pending
-9708_w21_qp_11_Q24,AS,Supplement,B,Pending,Pending
-9708_w21_qp_12_Q30,AS,Supplement,A,Pending,Pending
-9708_s22_qp_12_Q20,AS,Supplement,C,Pending,Pending
-9708_s22_qp_12_Q23,AS,Supplement,C,Pending,Pending
-9708_s22_qp_13_Q24,AS,Supplement,B,Pending,Pending
-9708_s22_qp_13_Q26,AS,Supplement,B,Pending,Pending
-9708_s22_qp_13_Q30,AS,Supplement,C,Pending,Pending
-9708_s22_qp_14_Q21,AS,Supplement,C,Pending,Pending
-9708_w22_qp_11_Q20,AS,Supplement,A,Pending,Pending
-9708_s21_qp_13_Q25,AS,Supplement,B,Pending,Pending
-9708_w21_qp_12_Q26,AS,Supplement,C,Pending,Pending
-9708_s22_qp_11_Q30,AS,Supplement,D,Pending,Pending
-9708_s22_qp_12_Q30,AS,Supplement,A,Pending,Pending
-9708_s22_qp_13_Q28,AS,Supplement,C,Pending,Pending
-9708_w22_qp_11_Q27,AS,Supplement,C,Pending,Pending
+9708_s23_qp_13_Q17,AS,Supplement,B,Yes,Pending
+9708_s21_qp_12_Q20,AS,Supplement,B,Yes,Pending
+9708_s21_qp_13_Q21,AS,Supplement,B,Yes,Pending
+9708_w21_qp_11_Q24,AS,Supplement,B,Yes,Pending
+9708_w21_qp_12_Q30,AS,Supplement,A,Yes,Pending
+9708_s22_qp_12_Q20,AS,Supplement,C,Yes,Pending
+9708_s22_qp_12_Q23,AS,Supplement,C,Yes,Pending
+9708_s22_qp_13_Q24,AS,Supplement,B,Yes,Pending
+9708_s22_qp_13_Q26,AS,Supplement,B,Yes,Pending
+9708_s22_qp_13_Q30,AS,Supplement,C,Yes,Pending
+9708_s22_qp_14_Q21,AS,Supplement,C,Yes,Pending
+9708_w22_qp_11_Q20,AS,Supplement,A,Yes,Pending
+9708_s21_qp_13_Q25,AS,Supplement,B,Yes,Pending
+9708_w21_qp_12_Q26,AS,Supplement,C,Yes,Pending
+9708_s22_qp_11_Q30,AS,Supplement,D,Yes,Pending
+9708_s22_qp_12_Q30,AS,Supplement,A,Yes,Pending
+9708_s22_qp_13_Q28,AS,Supplement,C,Yes,Pending
+9708_w22_qp_11_Q27,AS,Supplement,C,Yes,Pending
 9708_s23_qp_11_Q30,AS,Supplement,Unscored,N/A,N/A
-9708_s23_qp_12_Q23,AS,Supplement,C,Pending,Pending
-9708_s21_qp_12_Q03,AS,Supplement,C,Pending,Pending
-9708_s21_qp_12_Q14,AS,Supplement,A,Pending,Pending
-9708_s21_qp_13_Q04,AS,Supplement,D,Pending,Pending
-9708_s21_qp_13_Q15,AS,Supplement,C,Pending,Pending
-9708_w21_qp_11_Q14,AS,Supplement,A,Pending,Pending
-9708_w21_qp_12_Q02,AS,Supplement,D,Pending,Pending
-9708_w21_qp_12_Q14,AS,Supplement,B,Pending,Pending
-9708_w21_qp_12_Q16,AS,Supplement,B,Pending,Pending
-9708_w21_qp_13_Q03,AS,Supplement,A,Pending,Pending
-9708_s22_qp_11_Q04,AS,Supplement,D,Pending,Pending
-9708_s22_qp_11_Q16,AS,Supplement,B,Pending,Pending
-9708_s22_qp_12_Q04,AS,Supplement,A,Pending,Pending
-9708_s22_qp_13_Q01,AS,Supplement,B,Pending,Pending
-9708_s22_qp_14_Q03,AS,Supplement,A,Pending,Pending
-9708_w22_qp_12_Q01,AS,Supplement,A,Pending,Pending
-9708_w22_qp_12_Q18,AS,Supplement,D,Pending,Pending
-9708_w22_qp_13_Q02,AS,Supplement,D,Pending,Pending
-9708_w22_qp_13_Q17,AS,Supplement,B,Pending,Pending
+9708_s23_qp_12_Q23,AS,Supplement,C,Yes,Pending
+9708_s21_qp_12_Q03,AS,Supplement,C,Yes,Pending
+9708_s21_qp_12_Q14,AS,Supplement,A,Yes,Pending
+9708_s21_qp_13_Q04,AS,Supplement,D,Yes,Pending
+9708_s21_qp_13_Q15,AS,Supplement,C,Yes,Pending
+9708_w21_qp_11_Q14,AS,Supplement,A,Yes,Pending
+9708_w21_qp_12_Q02,AS,Supplement,D,Yes,Pending
+9708_w21_qp_12_Q14,AS,Supplement,B,Yes,Pending
+9708_w21_qp_12_Q16,AS,Supplement,B,Yes,Pending
+9708_w21_qp_13_Q03,AS,Supplement,A,Yes,Pending
+9708_s22_qp_11_Q04,AS,Supplement,D,Yes,Pending
+9708_s22_qp_11_Q16,AS,Supplement,B,Yes,Pending
+9708_s22_qp_12_Q04,AS,Supplement,A,Yes,Pending
+9708_s22_qp_13_Q01,AS,Supplement,B,Yes,Pending
+9708_s22_qp_14_Q03,AS,Supplement,A,Yes,Pending
+9708_w22_qp_12_Q01,AS,Supplement,A,Yes,Pending
+9708_w22_qp_12_Q18,AS,Supplement,D,Yes,Pending
+9708_w22_qp_13_Q02,AS,Supplement,D,Yes,Pending
+9708_w22_qp_13_Q17,AS,Supplement,B,Yes,Pending
 9708_s21_qp_31_Q05,A2,7.1,A,Yes,Yes
 9708_s21_qp_32_Q04,A2,7.1,D,Yes,Yes
 9708_s21_qp_33_Q05,A2,7.1,A,Yes,Yes
@@ -956,43 +956,43 @@ Reference,Level,Unit,Answer,Worked solution,All options
 9708_s25_qp_33_Q01,A2,7.1,B,Yes,Yes
 9708_w25_qp_31_Q04,A2,7.1,A,Yes,Yes
 9708_w25_qp_32_Q05,A2,7.1,C,Yes,Yes
-9708_s21_qp_31_Q04,A2,7.2,D,Pending,Pending
-9708_s21_qp_32_Q05,A2,7.2,C,Pending,Pending
-9708_s21_qp_33_Q04,A2,7.2,D,Pending,Pending
-9708_w21_qp_31_Q05,A2,7.2,B,Pending,Pending
-9708_w21_qp_32_Q04,A2,7.2,A,Pending,Pending
-9708_w21_qp_32_Q05,A2,7.2,B,Pending,Pending
-9708_w21_qp_33_Q06,A2,7.2,D,Pending,Pending
-9708_w21_qp_33_Q07,A2,7.2,A,Pending,Pending
-9708_s22_qp_31_Q05,A2,7.2,C,Pending,Pending
-9708_s22_qp_31_Q06,A2,7.2,B,Pending,Pending
-9708_s22_qp_32_Q05,A2,7.2,D,Pending,Pending
-9708_s22_qp_32_Q06,A2,7.2,C,Pending,Pending
-9708_s22_qp_33_Q05,A2,7.2,C,Pending,Pending
-9708_s22_qp_33_Q06,A2,7.2,B,Pending,Pending
-9708_w22_qp_31_Q05,A2,7.2,A,Pending,Pending
-9708_w22_qp_31_Q06,A2,7.2,A,Pending,Pending
-9708_w22_qp_32_Q05,A2,7.2,B,Pending,Pending
-9708_w22_qp_32_Q06,A2,7.2,A,Pending,Pending
-9708_w22_qp_33_Q05,A2,7.2,D,Pending,Pending
-9708_w22_qp_33_Q06,A2,7.2,C,Pending,Pending
-9708_s23_qp_31_Q03,A2,7.2,B,Pending,Pending
-9708_s23_qp_32_Q02,A2,7.2,B,Pending,Pending
-9708_s23_qp_33_Q03,A2,7.2,B,Pending,Pending
-9708_w23_qp_31_Q02,A2,7.2,B,Pending,Pending
-9708_w23_qp_32_Q02,A2,7.2,C,Pending,Pending
-9708_s24_qp_31_Q02,A2,7.2,C,Pending,Pending
-9708_s24_qp_32_Q02,A2,7.2,C,Pending,Pending
-9708_s24_qp_33_Q02,A2,7.2,C,Pending,Pending
-9708_w24_qp_31_Q02,A2,7.2,B,Pending,Pending
-9708_w24_qp_32_Q02,A2,7.2,B,Pending,Pending
-9708_w24_qp_33_Q02,A2,7.2,B,Pending,Pending
-9708_s25_qp_31_Q03,A2,7.2,A,Pending,Pending
-9708_s25_qp_32_Q01,A2,7.2,C,Pending,Pending
-9708_s25_qp_33_Q03,A2,7.2,A,Pending,Pending
-9708_s25_qp_34_Q01,A2,7.2,C,Pending,Pending
-9708_w25_qp_32_Q02,A2,7.2,D,Pending,Pending
-9708_w25_qp_34_Q02,A2,7.2,C,Pending,Pending
+9708_s21_qp_31_Q04,A2,7.2,D,Yes,Pending
+9708_s21_qp_32_Q05,A2,7.2,C,Yes,Pending
+9708_s21_qp_33_Q04,A2,7.2,D,Yes,Pending
+9708_w21_qp_31_Q05,A2,7.2,B,Yes,Pending
+9708_w21_qp_32_Q04,A2,7.2,A,Yes,Pending
+9708_w21_qp_32_Q05,A2,7.2,B,Yes,Pending
+9708_w21_qp_33_Q06,A2,7.2,D,Yes,Pending
+9708_w21_qp_33_Q07,A2,7.2,A,Yes,Pending
+9708_s22_qp_31_Q05,A2,7.2,C,Yes,Pending
+9708_s22_qp_31_Q06,A2,7.2,B,Yes,Pending
+9708_s22_qp_32_Q05,A2,7.2,D,Yes,Pending
+9708_s22_qp_32_Q06,A2,7.2,C,Yes,Pending
+9708_s22_qp_33_Q05,A2,7.2,C,Yes,Pending
+9708_s22_qp_33_Q06,A2,7.2,B,Yes,Pending
+9708_w22_qp_31_Q05,A2,7.2,A,Yes,Pending
+9708_w22_qp_31_Q06,A2,7.2,A,Yes,Pending
+9708_w22_qp_32_Q05,A2,7.2,B,Yes,Pending
+9708_w22_qp_32_Q06,A2,7.2,A,Yes,Pending
+9708_w22_qp_33_Q05,A2,7.2,D,Yes,Pending
+9708_w22_qp_33_Q06,A2,7.2,C,Yes,Pending
+9708_s23_qp_31_Q03,A2,7.2,B,Yes,Pending
+9708_s23_qp_32_Q02,A2,7.2,B,Yes,Pending
+9708_s23_qp_33_Q03,A2,7.2,B,Yes,Pending
+9708_w23_qp_31_Q02,A2,7.2,B,Yes,Pending
+9708_w23_qp_32_Q02,A2,7.2,C,Yes,Pending
+9708_s24_qp_31_Q02,A2,7.2,C,Yes,Pending
+9708_s24_qp_32_Q02,A2,7.2,C,Yes,Pending
+9708_s24_qp_33_Q02,A2,7.2,C,Yes,Pending
+9708_w24_qp_31_Q02,A2,7.2,B,Yes,Pending
+9708_w24_qp_32_Q02,A2,7.2,B,Yes,Pending
+9708_w24_qp_33_Q02,A2,7.2,B,Yes,Pending
+9708_s25_qp_31_Q03,A2,7.2,A,Yes,Pending
+9708_s25_qp_32_Q01,A2,7.2,C,Yes,Pending
+9708_s25_qp_33_Q03,A2,7.2,A,Yes,Pending
+9708_s25_qp_34_Q01,A2,7.2,C,Yes,Pending
+9708_w25_qp_32_Q02,A2,7.2,D,Yes,Pending
+9708_w25_qp_34_Q02,A2,7.2,C,Yes,Pending
 9708_w21_qp_31_Q01,A2,7.3,A,Yes,Pending
 9708_w21_qp_32_Q01,A2,7.3,C,Yes,Pending
 9708_s22_qp_31_Q01,A2,7.3,C,Yes,Pending
@@ -1006,579 +1006,579 @@ Reference,Level,Unit,Answer,Worked solution,All options
 9708_w25_qp_31_Q05,A2,7.3,D,Yes,Pending
 9708_w25_qp_33_Q01,A2,7.3,C,Yes,Pending
 9708_w25_qp_34_Q06,A2,7.3,D,Yes,Pending
-9708_s21_qp_31_Q01,A2,7.4,C,Pending,Pending
-9708_s21_qp_31_Q03,A2,7.4,D,Pending,Pending
-9708_s21_qp_31_Q14,A2,7.4,C,Pending,Pending
-9708_s21_qp_32_Q03,A2,7.4,C,Pending,Pending
-9708_s21_qp_33_Q01,A2,7.4,C,Pending,Pending
-9708_s21_qp_33_Q03,A2,7.4,D,Pending,Pending
-9708_s21_qp_33_Q14,A2,7.4,C,Pending,Pending
-9708_w21_qp_32_Q03,A2,7.4,D,Pending,Pending
-9708_w21_qp_33_Q01,A2,7.4,A,Pending,Pending
-9708_w21_qp_33_Q03,A2,7.4,C,Pending,Pending
-9708_s22_qp_31_Q03,A2,7.4,C,Pending,Pending
-9708_s22_qp_32_Q01,A2,7.4,D,Pending,Pending
-9708_s22_qp_33_Q03,A2,7.4,C,Pending,Pending
-9708_w22_qp_31_Q02,A2,7.4,B,Pending,Pending
-9708_w22_qp_31_Q03,A2,7.4,A,Pending,Pending
-9708_w22_qp_32_Q02,A2,7.4,A,Pending,Pending
-9708_w22_qp_32_Q03,A2,7.4,C,Pending,Pending
-9708_w22_qp_33_Q01,A2,7.4,A,Pending,Pending
-9708_w22_qp_33_Q02,A2,7.4,B,Pending,Pending
-9708_w22_qp_33_Q03,A2,7.4,C,Pending,Pending
-9708_s23_qp_31_Q09,A2,7.4,D,Pending,Pending
-9708_s23_qp_31_Q10,A2,7.4,B,Pending,Pending
-9708_s23_qp_32_Q01,A2,7.4,A,Pending,Pending
-9708_s23_qp_32_Q06,A2,7.4,C,Pending,Pending
-9708_s23_qp_32_Q07,A2,7.4,B,Pending,Pending
-9708_s23_qp_32_Q08,A2,7.4,C,Pending,Pending
-9708_s23_qp_32_Q12,A2,7.4,D,Pending,Pending
-9708_s23_qp_33_Q09,A2,7.4,D,Pending,Pending
-9708_s23_qp_33_Q10,A2,7.4,B,Pending,Pending
-9708_w23_qp_31_Q09,A2,7.4,D,Pending,Pending
-9708_w23_qp_32_Q08,A2,7.4,A,Pending,Pending
-9708_w23_qp_32_Q09,A2,7.4,A,Pending,Pending
-9708_w23_qp_33_Q08,A2,7.4,B,Pending,Pending
-9708_w23_qp_33_Q09,A2,7.4,A,Pending,Pending
-9708_w23_qp_33_Q10,A2,7.4,C,Pending,Pending
-9708_s24_qp_31_Q03,A2,7.4,A,Pending,Pending
-9708_s24_qp_31_Q06,A2,7.4,C,Pending,Pending
-9708_s24_qp_32_Q03,A2,7.4,A,Pending,Pending
-9708_s24_qp_32_Q07,A2,7.4,A,Pending,Pending
-9708_s24_qp_33_Q03,A2,7.4,A,Pending,Pending
-9708_s24_qp_33_Q06,A2,7.4,C,Pending,Pending
-9708_w24_qp_31_Q03,A2,7.4,C,Pending,Pending
-9708_w24_qp_32_Q04,A2,7.4,A,Pending,Pending
-9708_w24_qp_32_Q08,A2,7.4,A,Pending,Pending
-9708_s25_qp_31_Q04,A2,7.4,C,Pending,Pending
-9708_s25_qp_32_Q04,A2,7.4,C,Pending,Pending
-9708_s25_qp_33_Q04,A2,7.4,C,Pending,Pending
-9708_s25_qp_34_Q02,A2,7.4,B,Pending,Pending
-9708_s25_qp_34_Q04,A2,7.4,B,Pending,Pending
-9708_s25_qp_34_Q07,A2,7.4,B,Pending,Pending
-9708_w25_qp_31_Q06,A2,7.4,A,Pending,Pending
-9708_w25_qp_32_Q01,A2,7.4,A,Pending,Pending
-9708_w25_qp_32_Q03,A2,7.4,C,Pending,Pending
-9708_w25_qp_32_Q06,A2,7.4,A,Pending,Pending
-9708_w25_qp_33_Q03,A2,7.4,B,Pending,Pending
-9708_w25_qp_34_Q04,A2,7.4,B,Pending,Pending
-9708_s21_qp_31_Q02,A2,7.5,B,Pending,Pending
-9708_s21_qp_31_Q10,A2,7.5,D,Pending,Pending
-9708_s21_qp_31_Q11,A2,7.5,C,Pending,Pending
-9708_s21_qp_32_Q08,A2,7.5,B,Pending,Pending
-9708_s21_qp_33_Q02,A2,7.5,B,Pending,Pending
-9708_s21_qp_33_Q10,A2,7.5,D,Pending,Pending
-9708_s21_qp_33_Q11,A2,7.5,C,Pending,Pending
-9708_w21_qp_31_Q08,A2,7.5,C,Pending,Pending
-9708_w21_qp_31_Q11,A2,7.5,B,Pending,Pending
-9708_w21_qp_32_Q06,A2,7.5,C,Pending,Pending
-9708_w21_qp_33_Q02,A2,7.5,C,Pending,Pending
-9708_w21_qp_33_Q16,A2,7.5,C,Pending,Pending
-9708_w22_qp_31_Q11,A2,7.5,B,Pending,Pending
-9708_w22_qp_32_Q08,A2,7.5,B,Pending,Pending
-9708_w22_qp_32_Q10,A2,7.5,B,Pending,Pending
-9708_w22_qp_32_Q22,A2,7.5,A,Pending,Pending
-9708_w22_qp_33_Q09,A2,7.5,B,Pending,Pending
-9708_w22_qp_33_Q10,A2,7.5,D,Pending,Pending
-9708_w22_qp_33_Q11,A2,7.5,C,Pending,Pending
-9708_s23_qp_31_Q04,A2,7.5,B,Pending,Pending
-9708_s23_qp_31_Q07,A2,7.5,B,Pending,Pending
-9708_s23_qp_32_Q11,A2,7.5,A,Pending,Pending
-9708_s23_qp_32_Q14,A2,7.5,D,Pending,Pending
-9708_s23_qp_33_Q04,A2,7.5,B,Pending,Pending
-9708_s23_qp_33_Q07,A2,7.5,B,Pending,Pending
-9708_w23_qp_31_Q04,A2,7.5,D,Pending,Pending
-9708_w23_qp_31_Q08,A2,7.5,B,Pending,Pending
-9708_w23_qp_33_Q04,A2,7.5,A,Pending,Pending
-9708_w23_qp_33_Q05,A2,7.5,A,Pending,Pending
-9708_s24_qp_32_Q04,A2,7.5,A,Pending,Pending
-9708_w24_qp_31_Q04,A2,7.5,B,Pending,Pending
-9708_w24_qp_31_Q07,A2,7.5,B,Pending,Pending
-9708_w24_qp_31_Q14,A2,7.5,B,Pending,Pending
-9708_w24_qp_32_Q03,A2,7.5,D,Pending,Pending
-9708_w24_qp_33_Q03,A2,7.5,A,Pending,Pending
-9708_w24_qp_33_Q08,A2,7.5,D,Pending,Pending
-9708_s25_qp_31_Q05,A2,7.5,C,Pending,Pending
-9708_s25_qp_32_Q05,A2,7.5,C,Pending,Pending
-9708_s25_qp_33_Q05,A2,7.5,C,Pending,Pending
-9708_w25_qp_31_Q02,A2,7.5,A,Pending,Pending
-9708_w25_qp_31_Q03,A2,7.5,C,Pending,Pending
-9708_w25_qp_33_Q04,A2,7.5,D,Pending,Pending
-9708_w25_qp_33_Q06,A2,7.5,C,Pending,Pending
-9708_w25_qp_33_Q07,A2,7.5,C,Pending,Pending
-9708_w25_qp_34_Q05,A2,7.5,C,Pending,Pending
-9708_s21_qp_32_Q01,A2,7.6,C,Pending,Pending
-9708_s21_qp_32_Q09,A2,7.6,B,Pending,Pending
-9708_s21_qp_32_Q11,A2,7.6,C,Pending,Pending
-9708_w21_qp_31_Q07,A2,7.6,B,Pending,Pending
-9708_w21_qp_32_Q07,A2,7.6,A,Pending,Pending
-9708_w21_qp_32_Q09,A2,7.6,A,Pending,Pending
-9708_w21_qp_33_Q08,A2,7.6,D,Pending,Pending
-9708_w21_qp_33_Q10,A2,7.6,B,Pending,Pending
-9708_s22_qp_31_Q07,A2,7.6,D,Pending,Pending
-9708_s22_qp_32_Q07,A2,7.6,C,Pending,Pending
-9708_s22_qp_33_Q07,A2,7.6,D,Pending,Pending
-9708_w22_qp_31_Q07,A2,7.6,C,Pending,Pending
-9708_w22_qp_31_Q08,A2,7.6,D,Pending,Pending
-9708_w22_qp_33_Q07,A2,7.6,D,Pending,Pending
-9708_s23_qp_31_Q06,A2,7.6,B,Pending,Pending
-9708_s23_qp_32_Q04,A2,7.6,C,Pending,Pending
-9708_s23_qp_32_Q10,A2,7.6,B,Pending,Pending
-9708_s23_qp_33_Q06,A2,7.6,B,Pending,Pending
-9708_w23_qp_31_Q03,A2,7.6,D,Pending,Pending
-9708_w23_qp_31_Q05,A2,7.6,C,Pending,Pending
-9708_w23_qp_31_Q07,A2,7.6,A,Pending,Pending
-9708_s24_qp_31_Q07,A2,7.6,B,Pending,Pending
-9708_s24_qp_31_Q10,A2,7.6,B,Pending,Pending
-9708_s24_qp_32_Q05,A2,7.6,D,Pending,Pending
-9708_s24_qp_32_Q09,A2,7.6,A,Pending,Pending
-9708_s24_qp_33_Q07,A2,7.6,B,Pending,Pending
-9708_s24_qp_33_Q10,A2,7.6,B,Pending,Pending
-9708_w24_qp_31_Q08,A2,7.6,A,Pending,Pending
-9708_w24_qp_32_Q05,A2,7.6,D,Pending,Pending
-9708_w24_qp_33_Q05,A2,7.6,D,Pending,Pending
-9708_w24_qp_33_Q10,A2,7.6,A,Pending,Pending
-9708_s25_qp_31_Q02,A2,7.6,C,Pending,Pending
-9708_s25_qp_31_Q06,A2,7.6,D,Pending,Pending
-9708_s25_qp_32_Q02,A2,7.6,A,Pending,Pending
-9708_s25_qp_32_Q06,A2,7.6,D,Pending,Pending
-9708_s25_qp_33_Q02,A2,7.6,C,Pending,Pending
-9708_s25_qp_33_Q06,A2,7.6,D,Pending,Pending
-9708_s25_qp_34_Q05,A2,7.6,B,Pending,Pending
-9708_s25_qp_34_Q06,A2,7.6,B,Pending,Pending
-9708_w25_qp_34_Q01,A2,7.6,D,Pending,Pending
-9708_s21_qp_31_Q07,A2,7.7,C,Pending,Pending
-9708_s21_qp_32_Q07,A2,7.7,B,Pending,Pending
-9708_s21_qp_33_Q07,A2,7.7,C,Pending,Pending
-9708_w21_qp_31_Q06,A2,7.7,D,Pending,Pending
-9708_w21_qp_32_Q10,A2,7.7,D,Pending,Pending
-9708_w21_qp_33_Q09,A2,7.7,B,Pending,Pending
-9708_s22_qp_31_Q08,A2,7.7,C,Pending,Pending
-9708_s22_qp_32_Q09,A2,7.7,B,Pending,Pending
-9708_s22_qp_32_Q10,A2,7.7,D,Pending,Pending
-9708_s22_qp_32_Q11,A2,7.7,D,Pending,Pending
-9708_s22_qp_33_Q08,A2,7.7,C,Pending,Pending
-9708_w22_qp_31_Q12,A2,7.7,D,Pending,Pending
-9708_w22_qp_32_Q11,A2,7.7,B,Pending,Pending
-9708_w22_qp_33_Q08,A2,7.7,D,Pending,Pending
-9708_s23_qp_31_Q08,A2,7.7,A,Pending,Pending
-9708_s23_qp_32_Q05,A2,7.7,C,Pending,Pending
-9708_s23_qp_33_Q08,A2,7.7,A,Pending,Pending
-9708_w23_qp_32_Q04,A2,7.7,B,Pending,Pending
-9708_w23_qp_33_Q03,A2,7.7,C,Pending,Pending
-9708_w23_qp_33_Q06,A2,7.7,C,Pending,Pending
-9708_s24_qp_31_Q09,A2,7.7,C,Pending,Pending
-9708_s24_qp_32_Q08,A2,7.7,C,Pending,Pending
-9708_s24_qp_32_Q10,A2,7.7,A,Pending,Pending
-9708_s24_qp_33_Q09,A2,7.7,C,Pending,Pending
-9708_w24_qp_31_Q05,A2,7.7,B,Pending,Pending
-9708_w24_qp_31_Q09,A2,7.7,C,Pending,Pending
-9708_w24_qp_31_Q10,A2,7.7,D,Pending,Pending
-9708_w24_qp_32_Q10,A2,7.7,C,Pending,Pending
-9708_w24_qp_33_Q09,A2,7.7,A,Pending,Pending
-9708_s25_qp_31_Q07,A2,7.7,C,Pending,Pending
-9708_s25_qp_32_Q07,A2,7.7,D,Pending,Pending
-9708_s25_qp_33_Q07,A2,7.7,C,Pending,Pending
-9708_w25_qp_31_Q01,A2,7.7,A,Pending,Pending
-9708_w25_qp_34_Q03,A2,7.7,C,Pending,Pending
-9708_s21_qp_31_Q06,A2,7.8,D,Pending,Pending
-9708_s21_qp_31_Q09,A2,7.8,D,Pending,Pending
-9708_s21_qp_31_Q12,A2,7.8,D,Pending,Pending
-9708_s21_qp_32_Q06,A2,7.8,C,Pending,Pending
-9708_s21_qp_32_Q10,A2,7.8,B,Pending,Pending
-9708_s21_qp_32_Q12,A2,7.8,D,Pending,Pending
-9708_s21_qp_33_Q06,A2,7.8,D,Pending,Pending
-9708_s21_qp_33_Q09,A2,7.8,D,Pending,Pending
-9708_s21_qp_33_Q12,A2,7.8,D,Pending,Pending
-9708_w21_qp_31_Q10,A2,7.8,B,Pending,Pending
-9708_w21_qp_31_Q12,A2,7.8,D,Pending,Pending
-9708_w21_qp_32_Q08,A2,7.8,C,Pending,Pending
-9708_w21_qp_32_Q12,A2,7.8,C,Pending,Pending
-9708_w21_qp_33_Q11,A2,7.8,A,Pending,Pending
-9708_w21_qp_33_Q12,A2,7.8,C,Pending,Pending
-9708_s22_qp_31_Q09,A2,7.8,C,Pending,Pending
-9708_s22_qp_31_Q11,A2,7.8,C,Pending,Pending
-9708_s22_qp_32_Q02,A2,7.8,A,Pending,Pending
-9708_s22_qp_32_Q08,A2,7.8,C,Pending,Pending
-9708_s22_qp_32_Q12,A2,7.8,C,Pending,Pending
-9708_s22_qp_33_Q09,A2,7.8,C,Pending,Pending
-9708_s22_qp_33_Q11,A2,7.8,C,Pending,Pending
-9708_w22_qp_31_Q09,A2,7.8,B,Pending,Pending
-9708_w22_qp_31_Q10,A2,7.8,A,Pending,Pending
-9708_w22_qp_32_Q07,A2,7.8,B,Pending,Pending
-9708_w22_qp_32_Q09,A2,7.8,C,Pending,Pending
-9708_w22_qp_32_Q12,A2,7.8,D,Pending,Pending
-9708_w22_qp_33_Q12,A2,7.8,D,Pending,Pending
-9708_s23_qp_31_Q05,A2,7.8,D,Pending,Pending
-9708_s23_qp_31_Q11,A2,7.8,B,Pending,Pending
-9708_s23_qp_32_Q03,A2,7.8,D,Pending,Pending
-9708_s23_qp_33_Q05,A2,7.8,D,Pending,Pending
-9708_s23_qp_33_Q11,A2,7.8,B,Pending,Pending
-9708_w23_qp_31_Q06,A2,7.8,A,Pending,Pending
-9708_w23_qp_32_Q05,A2,7.8,D,Pending,Pending
-9708_w23_qp_32_Q06,A2,7.8,D,Pending,Pending
-9708_w23_qp_32_Q07,A2,7.8,D,Pending,Pending
-9708_w23_qp_33_Q07,A2,7.8,B,Pending,Pending
-9708_s24_qp_31_Q04,A2,7.8,B,Pending,Pending
-9708_s24_qp_31_Q05,A2,7.8,C,Pending,Pending
-9708_s24_qp_31_Q08,A2,7.8,A,Pending,Pending
-9708_s24_qp_32_Q06,A2,7.8,C,Pending,Pending
-9708_s24_qp_33_Q04,A2,7.8,B,Pending,Pending
-9708_s24_qp_33_Q05,A2,7.8,C,Pending,Pending
-9708_s24_qp_33_Q08,A2,7.8,A,Pending,Pending
-9708_w24_qp_31_Q06,A2,7.8,B,Pending,Pending
-9708_w24_qp_32_Q06,A2,7.8,D,Pending,Pending
-9708_w24_qp_32_Q07,A2,7.8,C,Pending,Pending
-9708_w24_qp_33_Q04,A2,7.8,C,Pending,Pending
-9708_w24_qp_33_Q07,A2,7.8,B,Pending,Pending
-9708_w25_qp_31_Q07,A2,7.8,D,Pending,Pending
-9708_w25_qp_32_Q07,A2,7.8,D,Pending,Pending
-9708_w25_qp_33_Q02,A2,7.8,A,Pending,Pending
-9708_w25_qp_33_Q05,A2,7.8,D,Pending,Pending
-9708_w25_qp_34_Q07,A2,7.8,D,Pending,Pending
-9708_s21_qp_32_Q02,A2,8.1,C,Pending,Pending
-9708_s21_qp_32_Q13,A2,8.1,D,Pending,Pending
-9708_s21_qp_32_Q14,A2,8.1,D,Pending,Pending
-9708_w21_qp_31_Q03,A2,8.1,B,Pending,Pending
-9708_w21_qp_32_Q02,A2,8.1,C,Pending,Pending
-9708_w21_qp_32_Q15,A2,8.1,D,Pending,Pending
-9708_w21_qp_33_Q13,A2,8.1,A,Pending,Pending
-9708_s22_qp_31_Q10,A2,8.1,B,Pending,Pending
-9708_s22_qp_31_Q14,A2,8.1,B,Pending,Pending
-9708_s22_qp_31_Q15,A2,8.1,D,Pending,Pending
-9708_s22_qp_32_Q04,A2,8.1,C,Pending,Pending
-9708_s22_qp_32_Q13,A2,8.1,D,Pending,Pending
-9708_s22_qp_32_Q14,A2,8.1,B,Pending,Pending
-9708_s22_qp_33_Q10,A2,8.1,B,Pending,Pending
-9708_s22_qp_33_Q14,A2,8.1,B,Pending,Pending
-9708_s22_qp_33_Q15,A2,8.1,D,Pending,Pending
-9708_w22_qp_31_Q14,A2,8.1,B,Pending,Pending
-9708_w22_qp_31_Q15,A2,8.1,C,Pending,Pending
-9708_w22_qp_32_Q13,A2,8.1,D,Pending,Pending
-9708_w22_qp_33_Q13,A2,8.1,B,Pending,Pending
-9708_w22_qp_33_Q14,A2,8.1,B,Pending,Pending
-9708_s23_qp_31_Q12,A2,8.1,A,Pending,Pending
-9708_s23_qp_31_Q13,A2,8.1,D,Pending,Pending
-9708_s23_qp_31_Q17,A2,8.1,B,Pending,Pending
-9708_s23_qp_32_Q17,A2,8.1,C,Pending,Pending
-9708_s23_qp_33_Q12,A2,8.1,A,Pending,Pending
-9708_s23_qp_33_Q13,A2,8.1,D,Pending,Pending
-9708_s23_qp_33_Q17,A2,8.1,B,Pending,Pending
-9708_w23_qp_31_Q11,A2,8.1,C,Pending,Pending
-9708_w23_qp_31_Q16,A2,8.1,D,Pending,Pending
-9708_w23_qp_32_Q03,A2,8.1,D,Pending,Pending
-9708_w23_qp_32_Q14,A2,8.1,B,Pending,Pending
-9708_w23_qp_33_Q14,A2,8.1,D,Pending,Pending
-9708_w23_qp_33_Q15,A2,8.1,D,Pending,Pending
-9708_s24_qp_31_Q11,A2,8.1,B,Pending,Pending
-9708_s24_qp_31_Q12,A2,8.1,A,Pending,Pending
-9708_s24_qp_31_Q24,A2,8.1,A,Pending,Pending
-9708_s24_qp_32_Q11,A2,8.1,B,Pending,Pending
-9708_s24_qp_32_Q12,A2,8.1,D,Pending,Pending
-9708_s24_qp_33_Q11,A2,8.1,B,Pending,Pending
-9708_s24_qp_33_Q12,A2,8.1,A,Pending,Pending
-9708_s24_qp_33_Q24,A2,8.1,A,Pending,Pending
-9708_w24_qp_31_Q11,A2,8.1,D,Pending,Pending
-9708_w24_qp_31_Q12,A2,8.1,B,Pending,Pending
-9708_w24_qp_32_Q11,A2,8.1,B,Pending,Pending
-9708_w24_qp_33_Q11,A2,8.1,C,Pending,Pending
-9708_s25_qp_31_Q08,A2,8.1,C,Pending,Pending
-9708_s25_qp_31_Q09,A2,8.1,B,Pending,Pending
-9708_s25_qp_31_Q10,A2,8.1,C,Pending,Pending
-9708_s25_qp_31_Q13,A2,8.1,C,Pending,Pending
-9708_s25_qp_32_Q08,A2,8.1,D,Pending,Pending
-9708_s25_qp_32_Q09,A2,8.1,C,Pending,Pending
-9708_s25_qp_32_Q11,A2,8.1,D,Pending,Pending
-9708_s25_qp_33_Q08,A2,8.1,C,Pending,Pending
-9708_s25_qp_33_Q09,A2,8.1,B,Pending,Pending
-9708_s25_qp_33_Q10,A2,8.1,C,Pending,Pending
-9708_s25_qp_33_Q13,A2,8.1,C,Pending,Pending
-9708_s25_qp_34_Q03,A2,8.1,B,Pending,Pending
-9708_s25_qp_34_Q08,A2,8.1,C,Pending,Pending
-9708_s25_qp_34_Q10,A2,8.1,C,Pending,Pending
-9708_w25_qp_31_Q08,A2,8.1,D,Pending,Pending
-9708_w25_qp_31_Q09,A2,8.1,B,Pending,Pending
-9708_w25_qp_31_Q11,A2,8.1,C,Pending,Pending
-9708_w25_qp_31_Q13,A2,8.1,D,Pending,Pending
-9708_w25_qp_32_Q09,A2,8.1,D,Pending,Pending
-9708_w25_qp_32_Q11,A2,8.1,B,Pending,Pending
-9708_w25_qp_33_Q10,A2,8.1,D,Pending,Pending
-9708_w25_qp_33_Q11,A2,8.1,A,Pending,Pending
-9708_w25_qp_33_Q12,A2,8.1,D,Pending,Pending
-9708_w25_qp_34_Q08,A2,8.1,A,Pending,Pending
-9708_w21_qp_31_Q13,A2,8.2,C,Pending,Pending
-9708_w21_qp_31_Q14,A2,8.2,D,Pending,Pending
-9708_w21_qp_32_Q13,A2,8.2,C,Pending,Pending
-9708_w21_qp_32_Q14,A2,8.2,B,Pending,Pending
-9708_w21_qp_33_Q14,A2,8.2,C,Pending,Pending
-9708_s22_qp_32_Q15,A2,8.2,B,Pending,Pending
-9708_w22_qp_32_Q14,A2,8.2,A,Pending,Pending
-9708_w22_qp_32_Q15,A2,8.2,A,Pending,Pending
-9708_w22_qp_33_Q15,A2,8.2,D,Pending,Pending
-9708_s23_qp_32_Q15,A2,8.2,B,Pending,Pending
-9708_w23_qp_31_Q14,A2,8.2,D,Pending,Pending
-9708_w23_qp_31_Q25,A2,8.2,A,Pending,Pending
-9708_w23_qp_32_Q12,A2,8.2,D,Pending,Pending
-9708_s24_qp_31_Q13,A2,8.2,D,Pending,Pending
-9708_s24_qp_33_Q13,A2,8.2,D,Pending,Pending
-9708_w24_qp_32_Q15,A2,8.2,B,Pending,Pending
-9708_w24_qp_33_Q15,A2,8.2,A,Pending,Pending
-9708_s25_qp_31_Q11,A2,8.2,B,Pending,Pending
-9708_s25_qp_32_Q17,A2,8.2,A,Pending,Pending
-9708_s25_qp_33_Q11,A2,8.2,B,Pending,Pending
-9708_w25_qp_31_Q10,A2,8.2,B,Pending,Pending
-9708_w25_qp_32_Q10,A2,8.2,B,Pending,Pending
-9708_w25_qp_33_Q23,A2,8.2,D,Pending,Pending
-9708_w25_qp_34_Q09,A2,8.2,B,Pending,Pending
-9708_w25_qp_34_Q13,A2,8.2,C,Pending,Pending
-9708_s21_qp_31_Q16,A2,8.3,A,Pending,Pending
-9708_s21_qp_31_Q17,A2,8.3,D,Pending,Pending
-9708_s21_qp_32_Q16,A2,8.3,C,Pending,Pending
-9708_s21_qp_32_Q17,A2,8.3,B,Pending,Pending
-9708_s21_qp_33_Q16,A2,8.3,A,Pending,Pending
-9708_s21_qp_33_Q17,A2,8.3,D,Pending,Pending
-9708_w21_qp_31_Q16,A2,8.3,D,Pending,Pending
-9708_w21_qp_31_Q17,A2,8.3,B,Pending,Pending
-9708_w21_qp_32_Q16,A2,8.3,C,Pending,Pending
-9708_w21_qp_32_Q17,A2,8.3,B,Pending,Pending
-9708_w21_qp_32_Q20,A2,8.3,B,Pending,Pending
-9708_w21_qp_33_Q15,A2,8.3,A,Pending,Pending
-9708_w21_qp_33_Q17,A2,8.3,C,Pending,Pending
-9708_s22_qp_31_Q16,A2,8.3,B,Pending,Pending
-9708_s22_qp_31_Q17,A2,8.3,D,Pending,Pending
-9708_s22_qp_32_Q16,A2,8.3,B,Pending,Pending
-9708_s22_qp_32_Q17,A2,8.3,D,Pending,Pending
-9708_s22_qp_33_Q16,A2,8.3,B,Pending,Pending
-9708_s22_qp_33_Q17,A2,8.3,D,Pending,Pending
-9708_w22_qp_31_Q16,A2,8.3,B,Pending,Pending
-9708_w22_qp_31_Q17,A2,8.3,D,Pending,Pending
-9708_w22_qp_32_Q16,A2,8.3,D,Pending,Pending
-9708_w22_qp_32_Q17,A2,8.3,B,Pending,Pending
-9708_w22_qp_33_Q16,A2,8.3,B,Pending,Pending
-9708_w22_qp_33_Q17,A2,8.3,B,Pending,Pending
-9708_s23_qp_31_Q14,A2,8.3,B,Pending,Pending
-9708_s23_qp_31_Q15,A2,8.3,D,Pending,Pending
-9708_s23_qp_32_Q13,A2,8.3,C,Pending,Pending
-9708_s23_qp_33_Q14,A2,8.3,B,Pending,Pending
-9708_s23_qp_33_Q15,A2,8.3,D,Pending,Pending
-9708_w23_qp_31_Q12,A2,8.3,A,Pending,Pending
-9708_w23_qp_31_Q13,A2,8.3,D,Pending,Pending
-9708_w23_qp_32_Q10,A2,8.3,B,Pending,Pending
-9708_w23_qp_32_Q11,A2,8.3,C,Pending,Pending
-9708_w23_qp_33_Q11,A2,8.3,C,Pending,Pending
-9708_w23_qp_33_Q12,A2,8.3,D,Pending,Pending
-9708_w23_qp_33_Q13,A2,8.3,D,Pending,Pending
-9708_s24_qp_31_Q14,A2,8.3,B,Pending,Pending
-9708_s24_qp_31_Q15,A2,8.3,C,Pending,Pending
-9708_s24_qp_32_Q13,A2,8.3,C,Pending,Pending
-9708_s24_qp_32_Q14,A2,8.3,C,Pending,Pending
-9708_s24_qp_32_Q15,A2,8.3,D,Pending,Pending
-9708_s24_qp_33_Q14,A2,8.3,B,Pending,Pending
-9708_s24_qp_33_Q15,A2,8.3,C,Pending,Pending
-9708_w24_qp_31_Q13,A2,8.3,D,Pending,Pending
-9708_w24_qp_31_Q15,A2,8.3,B,Pending,Pending
-9708_w24_qp_32_Q12,A2,8.3,D,Pending,Pending
-9708_w24_qp_32_Q13,A2,8.3,B,Pending,Pending
-9708_w24_qp_32_Q14,A2,8.3,C,Pending,Pending
-9708_w24_qp_33_Q12,A2,8.3,A,Pending,Pending
-9708_w24_qp_33_Q13,A2,8.3,B,Pending,Pending
-9708_w24_qp_33_Q14,A2,8.3,D,Pending,Pending
-9708_s25_qp_31_Q12,A2,8.3,B,Pending,Pending
-9708_s25_qp_31_Q14,A2,8.3,B,Pending,Pending
-9708_s25_qp_32_Q12,A2,8.3,C,Pending,Pending
-9708_s25_qp_32_Q13,A2,8.3,C,Pending,Pending
-9708_s25_qp_32_Q14,A2,8.3,C,Pending,Pending
-9708_s25_qp_32_Q25,A2,8.3,B,Pending,Pending
-9708_s25_qp_33_Q12,A2,8.3,B,Pending,Pending
-9708_s25_qp_33_Q14,A2,8.3,B,Pending,Pending
-9708_s25_qp_34_Q12,A2,8.3,B,Pending,Pending
-9708_w25_qp_31_Q12,A2,8.3,A,Pending,Pending
-9708_w25_qp_32_Q12,A2,8.3,D,Pending,Pending
-9708_w25_qp_33_Q09,A2,8.3,D,Pending,Pending
-9708_w25_qp_34_Q10,A2,8.3,D,Pending,Pending
-9708_w25_qp_34_Q12,A2,8.3,A,Pending,Pending
-9708_w25_qp_34_Q14,A2,8.3,D,Pending,Pending
-9708_s21_qp_31_Q24,A2,9.1,D,Pending,Pending
-9708_s21_qp_31_Q25,A2,9.1,B,Pending,Pending
-9708_s21_qp_31_Q27,A2,9.1,B,Pending,Pending
-9708_s21_qp_32_Q24,A2,9.1,B,Pending,Pending
-9708_s21_qp_33_Q24,A2,9.1,D,Pending,Pending
-9708_s21_qp_33_Q25,A2,9.1,B,Pending,Pending
-9708_s21_qp_33_Q27,A2,9.1,B,Pending,Pending
-9708_w21_qp_31_Q18,A2,9.1,D,Pending,Pending
-9708_w21_qp_31_Q24,A2,9.1,B,Pending,Pending
-9708_w21_qp_31_Q26,A2,9.1,D,Pending,Pending
-9708_w21_qp_31_Q30,A2,9.1,B,Pending,Pending
-9708_w21_qp_32_Q25,A2,9.1,D,Pending,Pending
-9708_w21_qp_33_Q23,A2,9.1,D,Pending,Pending
-9708_w21_qp_33_Q25,A2,9.1,A,Pending,Pending
-9708_w21_qp_33_Q26,A2,9.1,C,Pending,Pending
-9708_w21_qp_33_Q28,A2,9.1,A,Pending,Pending
-9708_s22_qp_31_Q23,A2,9.1,D,Pending,Pending
-9708_s22_qp_31_Q26,A2,9.1,B,Pending,Pending
-9708_s22_qp_31_Q28,A2,9.1,C,Pending,Pending
-9708_s22_qp_32_Q25,A2,9.1,D,Pending,Pending
-9708_s22_qp_32_Q27,A2,9.1,D,Pending,Pending
-9708_s22_qp_33_Q23,A2,9.1,D,Pending,Pending
-9708_s22_qp_33_Q26,A2,9.1,B,Pending,Pending
-9708_s22_qp_33_Q28,A2,9.1,C,Pending,Pending
-9708_w22_qp_31_Q26,A2,9.1,D,Pending,Pending
-9708_w22_qp_33_Q24,A2,9.1,B,Pending,Pending
-9708_s23_qp_31_Q20,A2,9.1,D,Pending,Pending
-9708_s23_qp_31_Q22,A2,9.1,C,Pending,Pending
-9708_s23_qp_32_Q18,A2,9.1,A,Pending,Pending
-9708_s23_qp_32_Q20,A2,9.1,C,Pending,Pending
-9708_s23_qp_32_Q21,A2,9.1,D,Pending,Pending
-9708_s23_qp_33_Q20,A2,9.1,D,Pending,Pending
-9708_s23_qp_33_Q22,A2,9.1,C,Pending,Pending
-9708_w23_qp_31_Q17,A2,9.1,D,Pending,Pending
-9708_w23_qp_31_Q18,A2,9.1,A,Pending,Pending
-9708_w23_qp_31_Q22,A2,9.1,C,Pending,Pending
-9708_w23_qp_32_Q15,A2,9.1,A,Pending,Pending
-9708_w23_qp_32_Q17,A2,9.1,B,Pending,Pending
-9708_w23_qp_32_Q19,A2,9.1,B,Pending,Pending
-9708_w23_qp_33_Q16,A2,9.1,C,Pending,Pending
-9708_w23_qp_33_Q20,A2,9.1,D,Pending,Pending
-9708_w23_qp_33_Q21,A2,9.1,B,Pending,Pending
-9708_s24_qp_31_Q19,A2,9.1,A,Pending,Pending
-9708_s24_qp_32_Q19,A2,9.1,A,Pending,Pending
-9708_s24_qp_33_Q19,A2,9.1,A,Pending,Pending
-9708_w24_qp_31_Q19,A2,9.1,C,Pending,Pending
-9708_w24_qp_31_Q24,A2,9.1,B,Pending,Pending
-9708_w24_qp_32_Q19,A2,9.1,A,Pending,Pending
-9708_w24_qp_33_Q19,A2,9.1,C,Pending,Pending
-9708_s25_qp_31_Q15,A2,9.1,B,Pending,Pending
-9708_s25_qp_32_Q15,A2,9.1,D,Pending,Pending
-9708_s25_qp_32_Q16,A2,9.1,A,Pending,Pending
-9708_s25_qp_33_Q15,A2,9.1,B,Pending,Pending
-9708_s25_qp_34_Q13,A2,9.1,D,Pending,Pending
-9708_s25_qp_34_Q14,A2,9.1,A,Pending,Pending
-9708_s25_qp_34_Q15,A2,9.1,D,Pending,Pending
-9708_w25_qp_34_Q15,A2,9.1,A,Pending,Pending
-9708_w25_qp_34_Q17,A2,9.1,D,Pending,Pending
-9708_s21_qp_32_Q18,A2,9.2,A,Pending,Pending
-9708_s21_qp_32_Q23,A2,9.2,A,Pending,Pending
-9708_w21_qp_32_Q18,A2,9.2,B,Pending,Pending
-9708_w21_qp_32_Q23,A2,9.2,C,Pending,Pending
-9708_w21_qp_33_Q18,A2,9.2,A,Pending,Pending
-9708_s22_qp_31_Q18,A2,9.2,A,Pending,Pending
-9708_s22_qp_31_Q24,A2,9.2,C,Pending,Pending
-9708_s22_qp_32_Q18,A2,9.2,C,Pending,Pending
-9708_s22_qp_33_Q18,A2,9.2,A,Pending,Pending
-9708_s22_qp_33_Q24,A2,9.2,C,Pending,Pending
-9708_w22_qp_31_Q18,A2,9.2,D,Pending,Pending
-9708_w22_qp_31_Q24,A2,9.2,C,Pending,Pending
-9708_w22_qp_32_Q18,A2,9.2,C,Pending,Pending
-9708_w22_qp_33_Q18,A2,9.2,A,Pending,Pending
-9708_w22_qp_33_Q22,A2,9.2,B,Pending,Pending
-9708_s23_qp_31_Q18,A2,9.2,D,Pending,Pending
-9708_s23_qp_33_Q18,A2,9.2,D,Pending,Pending
-9708_w23_qp_31_Q19,A2,9.2,D,Pending,Pending
-9708_w23_qp_31_Q20,A2,9.2,B,Pending,Pending
-9708_w23_qp_32_Q18,A2,9.2,C,Pending,Pending
-9708_w23_qp_32_Q26,A2,9.2,B,Pending,Pending
-9708_s24_qp_32_Q20,A2,9.2,C,Pending,Pending
-9708_s25_qp_31_Q17,A2,9.2,B,Pending,Pending
-9708_s25_qp_32_Q18,A2,9.2,B,Pending,Pending
-9708_s25_qp_33_Q17,A2,9.2,B,Pending,Pending
-9708_w25_qp_31_Q20,A2,9.2,C,Pending,Pending
-9708_w25_qp_32_Q17,A2,9.2,D,Pending,Pending
-9708_w25_qp_33_Q13,A2,9.2,B,Pending,Pending
-9708_w25_qp_33_Q16,A2,9.2,D,Pending,Pending
-9708_w25_qp_34_Q16,A2,9.2,B,Pending,Pending
-9708_w25_qp_34_Q18,A2,9.2,C,Pending,Pending
-9708_s21_qp_32_Q21,A2,9.3,B,Pending,Pending
-9708_s21_qp_32_Q22,A2,9.3,B,Pending,Pending
-9708_s21_qp_32_Q28,A2,9.3,D,Pending,Pending
-9708_w21_qp_31_Q22,A2,9.3,B,Pending,Pending
-9708_w21_qp_32_Q21,A2,9.3,B,Pending,Pending
-9708_w21_qp_32_Q22,A2,9.3,D,Pending,Pending
-9708_w21_qp_33_Q21,A2,9.3,A,Pending,Pending
-9708_w21_qp_33_Q22,A2,9.3,D,Pending,Pending
-9708_s22_qp_31_Q21,A2,9.3,A,Pending,Pending
-9708_s22_qp_31_Q22,A2,9.3,C,Pending,Pending
-9708_s22_qp_32_Q22,A2,9.3,D,Pending,Pending
-9708_s22_qp_32_Q23,A2,9.3,B,Pending,Pending
-9708_s22_qp_33_Q21,A2,9.3,A,Pending,Pending
-9708_s22_qp_33_Q22,A2,9.3,C,Pending,Pending
-9708_w22_qp_31_Q21,A2,9.3,B,Pending,Pending
-9708_w22_qp_31_Q22,A2,9.3,B,Pending,Pending
-9708_w22_qp_32_Q21,A2,9.3,C,Pending,Pending
-9708_w22_qp_33_Q21,A2,9.3,D,Pending,Pending
-9708_w22_qp_33_Q26,A2,9.3,D,Pending,Pending
-9708_s23_qp_31_Q19,A2,9.3,D,Pending,Pending
-9708_s23_qp_31_Q21,A2,9.3,B,Pending,Pending
-9708_s23_qp_31_Q28,A2,9.3,B,Pending,Pending
-9708_s23_qp_32_Q22,A2,9.3,B,Pending,Pending
-9708_s23_qp_33_Q19,A2,9.3,D,Pending,Pending
-9708_s23_qp_33_Q21,A2,9.3,B,Pending,Pending
-9708_s23_qp_33_Q28,A2,9.3,B,Pending,Pending
-9708_w23_qp_31_Q21,A2,9.3,B,Pending,Pending
-9708_w23_qp_32_Q16,A2,9.3,B,Pending,Pending
-9708_w23_qp_33_Q18,A2,9.3,C,Pending,Pending
-9708_s24_qp_31_Q17,A2,9.3,B,Pending,Pending
-9708_s24_qp_31_Q18,A2,9.3,D,Pending,Pending
-9708_s24_qp_32_Q17,A2,9.3,C,Pending,Pending
-9708_s24_qp_32_Q18,A2,9.3,B,Pending,Pending
-9708_s24_qp_32_Q25,A2,9.3,A,Pending,Pending
-9708_s24_qp_33_Q17,A2,9.3,B,Pending,Pending
-9708_s24_qp_33_Q18,A2,9.3,D,Pending,Pending
-9708_w24_qp_31_Q17,A2,9.3,D,Pending,Pending
-9708_w24_qp_31_Q18,A2,9.3,D,Pending,Pending
-9708_w24_qp_31_Q20,A2,9.3,A,Pending,Pending
-9708_w24_qp_32_Q17,A2,9.3,C,Pending,Pending
-9708_w24_qp_32_Q18,A2,9.3,A,Pending,Pending
-9708_w24_qp_32_Q20,A2,9.3,A,Pending,Pending
-9708_w24_qp_33_Q17,A2,9.3,D,Pending,Pending
-9708_w24_qp_33_Q20,A2,9.3,A,Pending,Pending
-9708_s25_qp_31_Q16,A2,9.3,C,Pending,Pending
-9708_s25_qp_31_Q18,A2,9.3,A,Pending,Pending
-9708_s25_qp_32_Q20,A2,9.3,C,Pending,Pending
-9708_s25_qp_33_Q16,A2,9.3,C,Pending,Pending
-9708_s25_qp_33_Q18,A2,9.3,A,Pending,Pending
-9708_s25_qp_34_Q11,A2,9.3,B,Pending,Pending
-9708_s25_qp_34_Q17,A2,9.3,B,Pending,Pending
-9708_w25_qp_31_Q16,A2,9.3,D,Pending,Pending
-9708_w25_qp_31_Q18,A2,9.3,B,Pending,Pending
-9708_w25_qp_32_Q14,A2,9.3,B,Pending,Pending
-9708_w25_qp_33_Q15,A2,9.3,B,Pending,Pending
-9708_w25_qp_33_Q18,A2,9.3,B,Pending,Pending
-9708_w25_qp_34_Q11,A2,9.3,D,Pending,Pending
-9708_w25_qp_34_Q19,A2,9.3,A,Pending,Pending
-9708_s21_qp_31_Q26,A2,9.4,A,Pending,Pending
-9708_s21_qp_32_Q25,A2,9.4,A,Pending,Pending
-9708_s21_qp_32_Q26,A2,9.4,D,Pending,Pending
-9708_s21_qp_33_Q26,A2,9.4,A,Pending,Pending
-9708_w21_qp_31_Q25,A2,9.4,C,Pending,Pending
-9708_w21_qp_32_Q26,A2,9.4,A,Pending,Pending
-9708_w21_qp_32_Q27,A2,9.4,C,Pending,Pending
-9708_w21_qp_33_Q27,A2,9.4,C,Pending,Pending
-9708_s22_qp_31_Q25,A2,9.4,D,Pending,Pending
-9708_s22_qp_32_Q24,A2,9.4,C,Pending,Pending
-9708_s22_qp_33_Q25,A2,9.4,D,Pending,Pending
-9708_w22_qp_31_Q23,A2,9.4,C,Pending,Pending
-9708_w22_qp_32_Q23,A2,9.4,A,Pending,Pending
-9708_w22_qp_33_Q23,A2,9.4,C,Pending,Pending
-9708_w23_qp_33_Q17,A2,9.4,C,Pending,Pending
-9708_s24_qp_31_Q16,A2,9.4,C,Pending,Pending
-9708_s24_qp_32_Q16,A2,9.4,A,Pending,Pending
-9708_s24_qp_32_Q21,A2,9.4,C,Pending,Pending
-9708_s24_qp_33_Q16,A2,9.4,C,Pending,Pending
-9708_w24_qp_31_Q16,A2,9.4,B,Pending,Pending
-9708_w24_qp_32_Q16,A2,9.4,C,Pending,Pending
-9708_w24_qp_33_Q16,A2,9.4,D,Pending,Pending
-9708_s25_qp_31_Q20,A2,9.4,C,Pending,Pending
-9708_s25_qp_33_Q20,A2,9.4,C,Pending,Pending
-9708_s25_qp_34_Q18,A2,9.4,D,Pending,Pending
-9708_s25_qp_34_Q19,A2,9.4,A,Pending,Pending
-9708_w25_qp_31_Q14,A2,9.4,B,Pending,Pending
-9708_w25_qp_31_Q17,A2,9.4,D,Pending,Pending
-9708_w25_qp_32_Q13,A2,9.4,B,Pending,Pending
-9708_w25_qp_32_Q16,A2,9.4,A,Pending,Pending
-9708_w25_qp_32_Q19,A2,9.4,A,Pending,Pending
-9708_w25_qp_33_Q17,A2,9.4,A,Pending,Pending
-9708_w25_qp_33_Q22,A2,9.4,D,Pending,Pending
-9708_w25_qp_34_Q20,A2,9.4,B,Pending,Pending
+9708_s21_qp_31_Q01,A2,7.4,C,Yes,Pending
+9708_s21_qp_31_Q03,A2,7.4,D,Yes,Pending
+9708_s21_qp_31_Q14,A2,7.4,C,Yes,Pending
+9708_s21_qp_32_Q03,A2,7.4,C,Yes,Pending
+9708_s21_qp_33_Q01,A2,7.4,C,Yes,Pending
+9708_s21_qp_33_Q03,A2,7.4,D,Yes,Pending
+9708_s21_qp_33_Q14,A2,7.4,C,Yes,Pending
+9708_w21_qp_32_Q03,A2,7.4,D,Yes,Pending
+9708_w21_qp_33_Q01,A2,7.4,A,Yes,Pending
+9708_w21_qp_33_Q03,A2,7.4,C,Yes,Pending
+9708_s22_qp_31_Q03,A2,7.4,C,Yes,Pending
+9708_s22_qp_32_Q01,A2,7.4,D,Yes,Pending
+9708_s22_qp_33_Q03,A2,7.4,C,Yes,Pending
+9708_w22_qp_31_Q02,A2,7.4,B,Yes,Pending
+9708_w22_qp_31_Q03,A2,7.4,A,Yes,Pending
+9708_w22_qp_32_Q02,A2,7.4,A,Yes,Pending
+9708_w22_qp_32_Q03,A2,7.4,C,Yes,Pending
+9708_w22_qp_33_Q01,A2,7.4,A,Yes,Pending
+9708_w22_qp_33_Q02,A2,7.4,B,Yes,Pending
+9708_w22_qp_33_Q03,A2,7.4,C,Yes,Pending
+9708_s23_qp_31_Q09,A2,7.4,D,Yes,Pending
+9708_s23_qp_31_Q10,A2,7.4,B,Yes,Pending
+9708_s23_qp_32_Q01,A2,7.4,A,Yes,Pending
+9708_s23_qp_32_Q06,A2,7.4,C,Yes,Pending
+9708_s23_qp_32_Q07,A2,7.4,B,Yes,Pending
+9708_s23_qp_32_Q08,A2,7.4,C,Yes,Pending
+9708_s23_qp_32_Q12,A2,7.4,D,Yes,Pending
+9708_s23_qp_33_Q09,A2,7.4,D,Yes,Pending
+9708_s23_qp_33_Q10,A2,7.4,B,Yes,Pending
+9708_w23_qp_31_Q09,A2,7.4,D,Yes,Pending
+9708_w23_qp_32_Q08,A2,7.4,A,Yes,Pending
+9708_w23_qp_32_Q09,A2,7.4,A,Yes,Pending
+9708_w23_qp_33_Q08,A2,7.4,B,Yes,Pending
+9708_w23_qp_33_Q09,A2,7.4,A,Yes,Pending
+9708_w23_qp_33_Q10,A2,7.4,C,Yes,Pending
+9708_s24_qp_31_Q03,A2,7.4,A,Yes,Pending
+9708_s24_qp_31_Q06,A2,7.4,C,Yes,Pending
+9708_s24_qp_32_Q03,A2,7.4,A,Yes,Pending
+9708_s24_qp_32_Q07,A2,7.4,A,Yes,Pending
+9708_s24_qp_33_Q03,A2,7.4,A,Yes,Pending
+9708_s24_qp_33_Q06,A2,7.4,C,Yes,Pending
+9708_w24_qp_31_Q03,A2,7.4,C,Yes,Pending
+9708_w24_qp_32_Q04,A2,7.4,A,Yes,Pending
+9708_w24_qp_32_Q08,A2,7.4,A,Yes,Pending
+9708_s25_qp_31_Q04,A2,7.4,C,Yes,Pending
+9708_s25_qp_32_Q04,A2,7.4,C,Yes,Pending
+9708_s25_qp_33_Q04,A2,7.4,C,Yes,Pending
+9708_s25_qp_34_Q02,A2,7.4,B,Yes,Pending
+9708_s25_qp_34_Q04,A2,7.4,B,Yes,Pending
+9708_s25_qp_34_Q07,A2,7.4,B,Yes,Pending
+9708_w25_qp_31_Q06,A2,7.4,A,Yes,Pending
+9708_w25_qp_32_Q01,A2,7.4,A,Yes,Pending
+9708_w25_qp_32_Q03,A2,7.4,C,Yes,Pending
+9708_w25_qp_32_Q06,A2,7.4,A,Yes,Pending
+9708_w25_qp_33_Q03,A2,7.4,B,Yes,Pending
+9708_w25_qp_34_Q04,A2,7.4,B,Yes,Pending
+9708_s21_qp_31_Q02,A2,7.5,B,Yes,Pending
+9708_s21_qp_31_Q10,A2,7.5,D,Yes,Pending
+9708_s21_qp_31_Q11,A2,7.5,C,Yes,Pending
+9708_s21_qp_32_Q08,A2,7.5,B,Yes,Pending
+9708_s21_qp_33_Q02,A2,7.5,B,Yes,Pending
+9708_s21_qp_33_Q10,A2,7.5,D,Yes,Pending
+9708_s21_qp_33_Q11,A2,7.5,C,Yes,Pending
+9708_w21_qp_31_Q08,A2,7.5,C,Yes,Pending
+9708_w21_qp_31_Q11,A2,7.5,B,Yes,Pending
+9708_w21_qp_32_Q06,A2,7.5,C,Yes,Pending
+9708_w21_qp_33_Q02,A2,7.5,C,Yes,Pending
+9708_w21_qp_33_Q16,A2,7.5,C,Yes,Pending
+9708_w22_qp_31_Q11,A2,7.5,B,Yes,Pending
+9708_w22_qp_32_Q08,A2,7.5,B,Yes,Pending
+9708_w22_qp_32_Q10,A2,7.5,B,Yes,Pending
+9708_w22_qp_32_Q22,A2,7.5,A,Yes,Pending
+9708_w22_qp_33_Q09,A2,7.5,B,Yes,Pending
+9708_w22_qp_33_Q10,A2,7.5,D,Yes,Pending
+9708_w22_qp_33_Q11,A2,7.5,C,Yes,Pending
+9708_s23_qp_31_Q04,A2,7.5,B,Yes,Pending
+9708_s23_qp_31_Q07,A2,7.5,B,Yes,Pending
+9708_s23_qp_32_Q11,A2,7.5,A,Yes,Pending
+9708_s23_qp_32_Q14,A2,7.5,D,Yes,Pending
+9708_s23_qp_33_Q04,A2,7.5,B,Yes,Pending
+9708_s23_qp_33_Q07,A2,7.5,B,Yes,Pending
+9708_w23_qp_31_Q04,A2,7.5,D,Yes,Pending
+9708_w23_qp_31_Q08,A2,7.5,B,Yes,Pending
+9708_w23_qp_33_Q04,A2,7.5,A,Yes,Pending
+9708_w23_qp_33_Q05,A2,7.5,A,Yes,Pending
+9708_s24_qp_32_Q04,A2,7.5,A,Yes,Pending
+9708_w24_qp_31_Q04,A2,7.5,B,Yes,Pending
+9708_w24_qp_31_Q07,A2,7.5,B,Yes,Pending
+9708_w24_qp_31_Q14,A2,7.5,B,Yes,Pending
+9708_w24_qp_32_Q03,A2,7.5,D,Yes,Pending
+9708_w24_qp_33_Q03,A2,7.5,A,Yes,Pending
+9708_w24_qp_33_Q08,A2,7.5,D,Yes,Pending
+9708_s25_qp_31_Q05,A2,7.5,C,Yes,Pending
+9708_s25_qp_32_Q05,A2,7.5,C,Yes,Pending
+9708_s25_qp_33_Q05,A2,7.5,C,Yes,Pending
+9708_w25_qp_31_Q02,A2,7.5,A,Yes,Pending
+9708_w25_qp_31_Q03,A2,7.5,C,Yes,Pending
+9708_w25_qp_33_Q04,A2,7.5,D,Yes,Pending
+9708_w25_qp_33_Q06,A2,7.5,C,Yes,Pending
+9708_w25_qp_33_Q07,A2,7.5,C,Yes,Pending
+9708_w25_qp_34_Q05,A2,7.5,C,Yes,Pending
+9708_s21_qp_32_Q01,A2,7.6,C,Yes,Pending
+9708_s21_qp_32_Q09,A2,7.6,B,Yes,Pending
+9708_s21_qp_32_Q11,A2,7.6,C,Yes,Pending
+9708_w21_qp_31_Q07,A2,7.6,B,Yes,Pending
+9708_w21_qp_32_Q07,A2,7.6,A,Yes,Pending
+9708_w21_qp_32_Q09,A2,7.6,A,Yes,Pending
+9708_w21_qp_33_Q08,A2,7.6,D,Yes,Pending
+9708_w21_qp_33_Q10,A2,7.6,B,Yes,Pending
+9708_s22_qp_31_Q07,A2,7.6,D,Yes,Pending
+9708_s22_qp_32_Q07,A2,7.6,C,Yes,Pending
+9708_s22_qp_33_Q07,A2,7.6,D,Yes,Pending
+9708_w22_qp_31_Q07,A2,7.6,C,Yes,Pending
+9708_w22_qp_31_Q08,A2,7.6,D,Yes,Pending
+9708_w22_qp_33_Q07,A2,7.6,D,Yes,Pending
+9708_s23_qp_31_Q06,A2,7.6,B,Yes,Pending
+9708_s23_qp_32_Q04,A2,7.6,C,Yes,Pending
+9708_s23_qp_32_Q10,A2,7.6,B,Yes,Pending
+9708_s23_qp_33_Q06,A2,7.6,B,Yes,Pending
+9708_w23_qp_31_Q03,A2,7.6,D,Yes,Pending
+9708_w23_qp_31_Q05,A2,7.6,C,Yes,Pending
+9708_w23_qp_31_Q07,A2,7.6,A,Yes,Pending
+9708_s24_qp_31_Q07,A2,7.6,B,Yes,Pending
+9708_s24_qp_31_Q10,A2,7.6,B,Yes,Pending
+9708_s24_qp_32_Q05,A2,7.6,D,Yes,Pending
+9708_s24_qp_32_Q09,A2,7.6,A,Yes,Pending
+9708_s24_qp_33_Q07,A2,7.6,B,Yes,Pending
+9708_s24_qp_33_Q10,A2,7.6,B,Yes,Pending
+9708_w24_qp_31_Q08,A2,7.6,A,Yes,Pending
+9708_w24_qp_32_Q05,A2,7.6,D,Yes,Pending
+9708_w24_qp_33_Q05,A2,7.6,D,Yes,Pending
+9708_w24_qp_33_Q10,A2,7.6,A,Yes,Pending
+9708_s25_qp_31_Q02,A2,7.6,C,Yes,Pending
+9708_s25_qp_31_Q06,A2,7.6,D,Yes,Pending
+9708_s25_qp_32_Q02,A2,7.6,A,Yes,Pending
+9708_s25_qp_32_Q06,A2,7.6,D,Yes,Pending
+9708_s25_qp_33_Q02,A2,7.6,C,Yes,Pending
+9708_s25_qp_33_Q06,A2,7.6,D,Yes,Pending
+9708_s25_qp_34_Q05,A2,7.6,B,Yes,Pending
+9708_s25_qp_34_Q06,A2,7.6,B,Yes,Pending
+9708_w25_qp_34_Q01,A2,7.6,D,Yes,Pending
+9708_s21_qp_31_Q07,A2,7.7,C,Yes,Pending
+9708_s21_qp_32_Q07,A2,7.7,B,Yes,Pending
+9708_s21_qp_33_Q07,A2,7.7,C,Yes,Pending
+9708_w21_qp_31_Q06,A2,7.7,D,Yes,Pending
+9708_w21_qp_32_Q10,A2,7.7,D,Yes,Pending
+9708_w21_qp_33_Q09,A2,7.7,B,Yes,Pending
+9708_s22_qp_31_Q08,A2,7.7,C,Yes,Pending
+9708_s22_qp_32_Q09,A2,7.7,B,Yes,Pending
+9708_s22_qp_32_Q10,A2,7.7,D,Yes,Pending
+9708_s22_qp_32_Q11,A2,7.7,D,Yes,Pending
+9708_s22_qp_33_Q08,A2,7.7,C,Yes,Pending
+9708_w22_qp_31_Q12,A2,7.7,D,Yes,Pending
+9708_w22_qp_32_Q11,A2,7.7,B,Yes,Pending
+9708_w22_qp_33_Q08,A2,7.7,D,Yes,Pending
+9708_s23_qp_31_Q08,A2,7.7,A,Yes,Pending
+9708_s23_qp_32_Q05,A2,7.7,C,Yes,Pending
+9708_s23_qp_33_Q08,A2,7.7,A,Yes,Pending
+9708_w23_qp_32_Q04,A2,7.7,B,Yes,Pending
+9708_w23_qp_33_Q03,A2,7.7,C,Yes,Pending
+9708_w23_qp_33_Q06,A2,7.7,C,Yes,Pending
+9708_s24_qp_31_Q09,A2,7.7,C,Yes,Pending
+9708_s24_qp_32_Q08,A2,7.7,C,Yes,Pending
+9708_s24_qp_32_Q10,A2,7.7,A,Yes,Pending
+9708_s24_qp_33_Q09,A2,7.7,C,Yes,Pending
+9708_w24_qp_31_Q05,A2,7.7,B,Yes,Pending
+9708_w24_qp_31_Q09,A2,7.7,C,Yes,Pending
+9708_w24_qp_31_Q10,A2,7.7,D,Yes,Pending
+9708_w24_qp_32_Q10,A2,7.7,C,Yes,Pending
+9708_w24_qp_33_Q09,A2,7.7,A,Yes,Pending
+9708_s25_qp_31_Q07,A2,7.7,C,Yes,Pending
+9708_s25_qp_32_Q07,A2,7.7,D,Yes,Pending
+9708_s25_qp_33_Q07,A2,7.7,C,Yes,Pending
+9708_w25_qp_31_Q01,A2,7.7,A,Yes,Pending
+9708_w25_qp_34_Q03,A2,7.7,C,Yes,Pending
+9708_s21_qp_31_Q06,A2,7.8,D,Yes,Pending
+9708_s21_qp_31_Q09,A2,7.8,D,Yes,Pending
+9708_s21_qp_31_Q12,A2,7.8,D,Yes,Pending
+9708_s21_qp_32_Q06,A2,7.8,C,Yes,Pending
+9708_s21_qp_32_Q10,A2,7.8,B,Yes,Pending
+9708_s21_qp_32_Q12,A2,7.8,D,Yes,Pending
+9708_s21_qp_33_Q06,A2,7.8,D,Yes,Pending
+9708_s21_qp_33_Q09,A2,7.8,D,Yes,Pending
+9708_s21_qp_33_Q12,A2,7.8,D,Yes,Pending
+9708_w21_qp_31_Q10,A2,7.8,B,Yes,Pending
+9708_w21_qp_31_Q12,A2,7.8,D,Yes,Pending
+9708_w21_qp_32_Q08,A2,7.8,C,Yes,Pending
+9708_w21_qp_32_Q12,A2,7.8,C,Yes,Pending
+9708_w21_qp_33_Q11,A2,7.8,A,Yes,Pending
+9708_w21_qp_33_Q12,A2,7.8,C,Yes,Pending
+9708_s22_qp_31_Q09,A2,7.8,C,Yes,Pending
+9708_s22_qp_31_Q11,A2,7.8,C,Yes,Pending
+9708_s22_qp_32_Q02,A2,7.8,A,Yes,Pending
+9708_s22_qp_32_Q08,A2,7.8,C,Yes,Pending
+9708_s22_qp_32_Q12,A2,7.8,C,Yes,Pending
+9708_s22_qp_33_Q09,A2,7.8,C,Yes,Pending
+9708_s22_qp_33_Q11,A2,7.8,C,Yes,Pending
+9708_w22_qp_31_Q09,A2,7.8,B,Yes,Pending
+9708_w22_qp_31_Q10,A2,7.8,A,Yes,Pending
+9708_w22_qp_32_Q07,A2,7.8,B,Yes,Pending
+9708_w22_qp_32_Q09,A2,7.8,C,Yes,Pending
+9708_w22_qp_32_Q12,A2,7.8,D,Yes,Pending
+9708_w22_qp_33_Q12,A2,7.8,D,Yes,Pending
+9708_s23_qp_31_Q05,A2,7.8,D,Yes,Pending
+9708_s23_qp_31_Q11,A2,7.8,B,Yes,Pending
+9708_s23_qp_32_Q03,A2,7.8,D,Yes,Pending
+9708_s23_qp_33_Q05,A2,7.8,D,Yes,Pending
+9708_s23_qp_33_Q11,A2,7.8,B,Yes,Pending
+9708_w23_qp_31_Q06,A2,7.8,A,Yes,Pending
+9708_w23_qp_32_Q05,A2,7.8,D,Yes,Pending
+9708_w23_qp_32_Q06,A2,7.8,D,Yes,Pending
+9708_w23_qp_32_Q07,A2,7.8,D,Yes,Pending
+9708_w23_qp_33_Q07,A2,7.8,B,Yes,Pending
+9708_s24_qp_31_Q04,A2,7.8,B,Yes,Pending
+9708_s24_qp_31_Q05,A2,7.8,C,Yes,Pending
+9708_s24_qp_31_Q08,A2,7.8,A,Yes,Pending
+9708_s24_qp_32_Q06,A2,7.8,C,Yes,Pending
+9708_s24_qp_33_Q04,A2,7.8,B,Yes,Pending
+9708_s24_qp_33_Q05,A2,7.8,C,Yes,Pending
+9708_s24_qp_33_Q08,A2,7.8,A,Yes,Pending
+9708_w24_qp_31_Q06,A2,7.8,B,Yes,Pending
+9708_w24_qp_32_Q06,A2,7.8,D,Yes,Pending
+9708_w24_qp_32_Q07,A2,7.8,C,Yes,Pending
+9708_w24_qp_33_Q04,A2,7.8,C,Yes,Pending
+9708_w24_qp_33_Q07,A2,7.8,B,Yes,Pending
+9708_w25_qp_31_Q07,A2,7.8,D,Yes,Pending
+9708_w25_qp_32_Q07,A2,7.8,D,Yes,Pending
+9708_w25_qp_33_Q02,A2,7.8,A,Yes,Pending
+9708_w25_qp_33_Q05,A2,7.8,D,Yes,Pending
+9708_w25_qp_34_Q07,A2,7.8,D,Yes,Pending
+9708_s21_qp_32_Q02,A2,8.1,C,Yes,Pending
+9708_s21_qp_32_Q13,A2,8.1,D,Yes,Pending
+9708_s21_qp_32_Q14,A2,8.1,D,Yes,Pending
+9708_w21_qp_31_Q03,A2,8.1,B,Yes,Pending
+9708_w21_qp_32_Q02,A2,8.1,C,Yes,Pending
+9708_w21_qp_32_Q15,A2,8.1,D,Yes,Pending
+9708_w21_qp_33_Q13,A2,8.1,A,Yes,Pending
+9708_s22_qp_31_Q10,A2,8.1,B,Yes,Pending
+9708_s22_qp_31_Q14,A2,8.1,B,Yes,Pending
+9708_s22_qp_31_Q15,A2,8.1,D,Yes,Pending
+9708_s22_qp_32_Q04,A2,8.1,C,Yes,Pending
+9708_s22_qp_32_Q13,A2,8.1,D,Yes,Pending
+9708_s22_qp_32_Q14,A2,8.1,B,Yes,Pending
+9708_s22_qp_33_Q10,A2,8.1,B,Yes,Pending
+9708_s22_qp_33_Q14,A2,8.1,B,Yes,Pending
+9708_s22_qp_33_Q15,A2,8.1,D,Yes,Pending
+9708_w22_qp_31_Q14,A2,8.1,B,Yes,Pending
+9708_w22_qp_31_Q15,A2,8.1,C,Yes,Pending
+9708_w22_qp_32_Q13,A2,8.1,D,Yes,Pending
+9708_w22_qp_33_Q13,A2,8.1,B,Yes,Pending
+9708_w22_qp_33_Q14,A2,8.1,B,Yes,Pending
+9708_s23_qp_31_Q12,A2,8.1,A,Yes,Pending
+9708_s23_qp_31_Q13,A2,8.1,D,Yes,Pending
+9708_s23_qp_31_Q17,A2,8.1,B,Yes,Pending
+9708_s23_qp_32_Q17,A2,8.1,C,Yes,Pending
+9708_s23_qp_33_Q12,A2,8.1,A,Yes,Pending
+9708_s23_qp_33_Q13,A2,8.1,D,Yes,Pending
+9708_s23_qp_33_Q17,A2,8.1,B,Yes,Pending
+9708_w23_qp_31_Q11,A2,8.1,C,Yes,Pending
+9708_w23_qp_31_Q16,A2,8.1,D,Yes,Pending
+9708_w23_qp_32_Q03,A2,8.1,D,Yes,Pending
+9708_w23_qp_32_Q14,A2,8.1,B,Yes,Pending
+9708_w23_qp_33_Q14,A2,8.1,D,Yes,Pending
+9708_w23_qp_33_Q15,A2,8.1,D,Yes,Pending
+9708_s24_qp_31_Q11,A2,8.1,B,Yes,Pending
+9708_s24_qp_31_Q12,A2,8.1,A,Yes,Pending
+9708_s24_qp_31_Q24,A2,8.1,A,Yes,Pending
+9708_s24_qp_32_Q11,A2,8.1,B,Yes,Pending
+9708_s24_qp_32_Q12,A2,8.1,D,Yes,Pending
+9708_s24_qp_33_Q11,A2,8.1,B,Yes,Pending
+9708_s24_qp_33_Q12,A2,8.1,A,Yes,Pending
+9708_s24_qp_33_Q24,A2,8.1,A,Yes,Pending
+9708_w24_qp_31_Q11,A2,8.1,D,Yes,Pending
+9708_w24_qp_31_Q12,A2,8.1,B,Yes,Pending
+9708_w24_qp_32_Q11,A2,8.1,B,Yes,Pending
+9708_w24_qp_33_Q11,A2,8.1,C,Yes,Pending
+9708_s25_qp_31_Q08,A2,8.1,C,Yes,Pending
+9708_s25_qp_31_Q09,A2,8.1,B,Yes,Pending
+9708_s25_qp_31_Q10,A2,8.1,C,Yes,Pending
+9708_s25_qp_31_Q13,A2,8.1,C,Yes,Pending
+9708_s25_qp_32_Q08,A2,8.1,D,Yes,Pending
+9708_s25_qp_32_Q09,A2,8.1,C,Yes,Pending
+9708_s25_qp_32_Q11,A2,8.1,D,Yes,Pending
+9708_s25_qp_33_Q08,A2,8.1,C,Yes,Pending
+9708_s25_qp_33_Q09,A2,8.1,B,Yes,Pending
+9708_s25_qp_33_Q10,A2,8.1,C,Yes,Pending
+9708_s25_qp_33_Q13,A2,8.1,C,Yes,Pending
+9708_s25_qp_34_Q03,A2,8.1,B,Yes,Pending
+9708_s25_qp_34_Q08,A2,8.1,C,Yes,Pending
+9708_s25_qp_34_Q10,A2,8.1,C,Yes,Pending
+9708_w25_qp_31_Q08,A2,8.1,D,Yes,Pending
+9708_w25_qp_31_Q09,A2,8.1,B,Yes,Pending
+9708_w25_qp_31_Q11,A2,8.1,C,Yes,Pending
+9708_w25_qp_31_Q13,A2,8.1,D,Yes,Pending
+9708_w25_qp_32_Q09,A2,8.1,D,Yes,Pending
+9708_w25_qp_32_Q11,A2,8.1,B,Yes,Pending
+9708_w25_qp_33_Q10,A2,8.1,D,Yes,Pending
+9708_w25_qp_33_Q11,A2,8.1,A,Yes,Pending
+9708_w25_qp_33_Q12,A2,8.1,D,Yes,Pending
+9708_w25_qp_34_Q08,A2,8.1,A,Yes,Pending
+9708_w21_qp_31_Q13,A2,8.2,C,Yes,Pending
+9708_w21_qp_31_Q14,A2,8.2,D,Yes,Pending
+9708_w21_qp_32_Q13,A2,8.2,C,Yes,Pending
+9708_w21_qp_32_Q14,A2,8.2,B,Yes,Pending
+9708_w21_qp_33_Q14,A2,8.2,C,Yes,Pending
+9708_s22_qp_32_Q15,A2,8.2,B,Yes,Pending
+9708_w22_qp_32_Q14,A2,8.2,A,Yes,Pending
+9708_w22_qp_32_Q15,A2,8.2,A,Yes,Pending
+9708_w22_qp_33_Q15,A2,8.2,D,Yes,Pending
+9708_s23_qp_32_Q15,A2,8.2,B,Yes,Pending
+9708_w23_qp_31_Q14,A2,8.2,D,Yes,Pending
+9708_w23_qp_31_Q25,A2,8.2,A,Yes,Pending
+9708_w23_qp_32_Q12,A2,8.2,D,Yes,Pending
+9708_s24_qp_31_Q13,A2,8.2,D,Yes,Pending
+9708_s24_qp_33_Q13,A2,8.2,D,Yes,Pending
+9708_w24_qp_32_Q15,A2,8.2,B,Yes,Pending
+9708_w24_qp_33_Q15,A2,8.2,A,Yes,Pending
+9708_s25_qp_31_Q11,A2,8.2,B,Yes,Pending
+9708_s25_qp_32_Q17,A2,8.2,A,Yes,Pending
+9708_s25_qp_33_Q11,A2,8.2,B,Yes,Pending
+9708_w25_qp_31_Q10,A2,8.2,B,Yes,Pending
+9708_w25_qp_32_Q10,A2,8.2,B,Yes,Pending
+9708_w25_qp_33_Q23,A2,8.2,D,Yes,Pending
+9708_w25_qp_34_Q09,A2,8.2,B,Yes,Pending
+9708_w25_qp_34_Q13,A2,8.2,C,Yes,Pending
+9708_s21_qp_31_Q16,A2,8.3,A,Yes,Pending
+9708_s21_qp_31_Q17,A2,8.3,D,Yes,Pending
+9708_s21_qp_32_Q16,A2,8.3,C,Yes,Pending
+9708_s21_qp_32_Q17,A2,8.3,B,Yes,Pending
+9708_s21_qp_33_Q16,A2,8.3,A,Yes,Pending
+9708_s21_qp_33_Q17,A2,8.3,D,Yes,Pending
+9708_w21_qp_31_Q16,A2,8.3,D,Yes,Pending
+9708_w21_qp_31_Q17,A2,8.3,B,Yes,Pending
+9708_w21_qp_32_Q16,A2,8.3,C,Yes,Pending
+9708_w21_qp_32_Q17,A2,8.3,B,Yes,Pending
+9708_w21_qp_32_Q20,A2,8.3,B,Yes,Pending
+9708_w21_qp_33_Q15,A2,8.3,A,Yes,Pending
+9708_w21_qp_33_Q17,A2,8.3,C,Yes,Pending
+9708_s22_qp_31_Q16,A2,8.3,B,Yes,Pending
+9708_s22_qp_31_Q17,A2,8.3,D,Yes,Pending
+9708_s22_qp_32_Q16,A2,8.3,B,Yes,Pending
+9708_s22_qp_32_Q17,A2,8.3,D,Yes,Pending
+9708_s22_qp_33_Q16,A2,8.3,B,Yes,Pending
+9708_s22_qp_33_Q17,A2,8.3,D,Yes,Pending
+9708_w22_qp_31_Q16,A2,8.3,B,Yes,Pending
+9708_w22_qp_31_Q17,A2,8.3,D,Yes,Pending
+9708_w22_qp_32_Q16,A2,8.3,D,Yes,Pending
+9708_w22_qp_32_Q17,A2,8.3,B,Yes,Pending
+9708_w22_qp_33_Q16,A2,8.3,B,Yes,Pending
+9708_w22_qp_33_Q17,A2,8.3,B,Yes,Pending
+9708_s23_qp_31_Q14,A2,8.3,B,Yes,Pending
+9708_s23_qp_31_Q15,A2,8.3,D,Yes,Pending
+9708_s23_qp_32_Q13,A2,8.3,C,Yes,Pending
+9708_s23_qp_33_Q14,A2,8.3,B,Yes,Pending
+9708_s23_qp_33_Q15,A2,8.3,D,Yes,Pending
+9708_w23_qp_31_Q12,A2,8.3,A,Yes,Pending
+9708_w23_qp_31_Q13,A2,8.3,D,Yes,Pending
+9708_w23_qp_32_Q10,A2,8.3,B,Yes,Pending
+9708_w23_qp_32_Q11,A2,8.3,C,Yes,Pending
+9708_w23_qp_33_Q11,A2,8.3,C,Yes,Pending
+9708_w23_qp_33_Q12,A2,8.3,D,Yes,Pending
+9708_w23_qp_33_Q13,A2,8.3,D,Yes,Pending
+9708_s24_qp_31_Q14,A2,8.3,B,Yes,Pending
+9708_s24_qp_31_Q15,A2,8.3,C,Yes,Pending
+9708_s24_qp_32_Q13,A2,8.3,C,Yes,Pending
+9708_s24_qp_32_Q14,A2,8.3,C,Yes,Pending
+9708_s24_qp_32_Q15,A2,8.3,D,Yes,Pending
+9708_s24_qp_33_Q14,A2,8.3,B,Yes,Pending
+9708_s24_qp_33_Q15,A2,8.3,C,Yes,Pending
+9708_w24_qp_31_Q13,A2,8.3,D,Yes,Pending
+9708_w24_qp_31_Q15,A2,8.3,B,Yes,Pending
+9708_w24_qp_32_Q12,A2,8.3,D,Yes,Pending
+9708_w24_qp_32_Q13,A2,8.3,B,Yes,Pending
+9708_w24_qp_32_Q14,A2,8.3,C,Yes,Pending
+9708_w24_qp_33_Q12,A2,8.3,A,Yes,Pending
+9708_w24_qp_33_Q13,A2,8.3,B,Yes,Pending
+9708_w24_qp_33_Q14,A2,8.3,D,Yes,Pending
+9708_s25_qp_31_Q12,A2,8.3,B,Yes,Pending
+9708_s25_qp_31_Q14,A2,8.3,B,Yes,Pending
+9708_s25_qp_32_Q12,A2,8.3,C,Yes,Pending
+9708_s25_qp_32_Q13,A2,8.3,C,Yes,Pending
+9708_s25_qp_32_Q14,A2,8.3,C,Yes,Pending
+9708_s25_qp_32_Q25,A2,8.3,B,Yes,Pending
+9708_s25_qp_33_Q12,A2,8.3,B,Yes,Pending
+9708_s25_qp_33_Q14,A2,8.3,B,Yes,Pending
+9708_s25_qp_34_Q12,A2,8.3,B,Yes,Pending
+9708_w25_qp_31_Q12,A2,8.3,A,Yes,Pending
+9708_w25_qp_32_Q12,A2,8.3,D,Yes,Pending
+9708_w25_qp_33_Q09,A2,8.3,D,Yes,Pending
+9708_w25_qp_34_Q10,A2,8.3,D,Yes,Pending
+9708_w25_qp_34_Q12,A2,8.3,A,Yes,Pending
+9708_w25_qp_34_Q14,A2,8.3,D,Yes,Pending
+9708_s21_qp_31_Q24,A2,9.1,D,Yes,Pending
+9708_s21_qp_31_Q25,A2,9.1,B,Yes,Pending
+9708_s21_qp_31_Q27,A2,9.1,B,Yes,Pending
+9708_s21_qp_32_Q24,A2,9.1,B,Yes,Pending
+9708_s21_qp_33_Q24,A2,9.1,D,Yes,Pending
+9708_s21_qp_33_Q25,A2,9.1,B,Yes,Pending
+9708_s21_qp_33_Q27,A2,9.1,B,Yes,Pending
+9708_w21_qp_31_Q18,A2,9.1,D,Yes,Pending
+9708_w21_qp_31_Q24,A2,9.1,B,Yes,Pending
+9708_w21_qp_31_Q26,A2,9.1,D,Yes,Pending
+9708_w21_qp_31_Q30,A2,9.1,B,Yes,Pending
+9708_w21_qp_32_Q25,A2,9.1,D,Yes,Pending
+9708_w21_qp_33_Q23,A2,9.1,D,Yes,Pending
+9708_w21_qp_33_Q25,A2,9.1,A,Yes,Pending
+9708_w21_qp_33_Q26,A2,9.1,C,Yes,Pending
+9708_w21_qp_33_Q28,A2,9.1,A,Yes,Pending
+9708_s22_qp_31_Q23,A2,9.1,D,Yes,Pending
+9708_s22_qp_31_Q26,A2,9.1,B,Yes,Pending
+9708_s22_qp_31_Q28,A2,9.1,C,Yes,Pending
+9708_s22_qp_32_Q25,A2,9.1,D,Yes,Pending
+9708_s22_qp_32_Q27,A2,9.1,D,Yes,Pending
+9708_s22_qp_33_Q23,A2,9.1,D,Yes,Pending
+9708_s22_qp_33_Q26,A2,9.1,B,Yes,Pending
+9708_s22_qp_33_Q28,A2,9.1,C,Yes,Pending
+9708_w22_qp_31_Q26,A2,9.1,D,Yes,Pending
+9708_w22_qp_33_Q24,A2,9.1,B,Yes,Pending
+9708_s23_qp_31_Q20,A2,9.1,D,Yes,Pending
+9708_s23_qp_31_Q22,A2,9.1,C,Yes,Pending
+9708_s23_qp_32_Q18,A2,9.1,A,Yes,Pending
+9708_s23_qp_32_Q20,A2,9.1,C,Yes,Pending
+9708_s23_qp_32_Q21,A2,9.1,D,Yes,Pending
+9708_s23_qp_33_Q20,A2,9.1,D,Yes,Pending
+9708_s23_qp_33_Q22,A2,9.1,C,Yes,Pending
+9708_w23_qp_31_Q17,A2,9.1,D,Yes,Pending
+9708_w23_qp_31_Q18,A2,9.1,A,Yes,Pending
+9708_w23_qp_31_Q22,A2,9.1,C,Yes,Pending
+9708_w23_qp_32_Q15,A2,9.1,A,Yes,Pending
+9708_w23_qp_32_Q17,A2,9.1,B,Yes,Pending
+9708_w23_qp_32_Q19,A2,9.1,B,Yes,Pending
+9708_w23_qp_33_Q16,A2,9.1,C,Yes,Pending
+9708_w23_qp_33_Q20,A2,9.1,D,Yes,Pending
+9708_w23_qp_33_Q21,A2,9.1,B,Yes,Pending
+9708_s24_qp_31_Q19,A2,9.1,A,Yes,Pending
+9708_s24_qp_32_Q19,A2,9.1,A,Yes,Pending
+9708_s24_qp_33_Q19,A2,9.1,A,Yes,Pending
+9708_w24_qp_31_Q19,A2,9.1,C,Yes,Pending
+9708_w24_qp_31_Q24,A2,9.1,B,Yes,Pending
+9708_w24_qp_32_Q19,A2,9.1,A,Yes,Pending
+9708_w24_qp_33_Q19,A2,9.1,C,Yes,Pending
+9708_s25_qp_31_Q15,A2,9.1,B,Yes,Pending
+9708_s25_qp_32_Q15,A2,9.1,D,Yes,Pending
+9708_s25_qp_32_Q16,A2,9.1,A,Yes,Pending
+9708_s25_qp_33_Q15,A2,9.1,B,Yes,Pending
+9708_s25_qp_34_Q13,A2,9.1,D,Yes,Pending
+9708_s25_qp_34_Q14,A2,9.1,A,Yes,Pending
+9708_s25_qp_34_Q15,A2,9.1,D,Yes,Pending
+9708_w25_qp_34_Q15,A2,9.1,A,Yes,Pending
+9708_w25_qp_34_Q17,A2,9.1,D,Yes,Pending
+9708_s21_qp_32_Q18,A2,9.2,A,Yes,Pending
+9708_s21_qp_32_Q23,A2,9.2,A,Yes,Pending
+9708_w21_qp_32_Q18,A2,9.2,B,Yes,Pending
+9708_w21_qp_32_Q23,A2,9.2,C,Yes,Pending
+9708_w21_qp_33_Q18,A2,9.2,A,Yes,Pending
+9708_s22_qp_31_Q18,A2,9.2,A,Yes,Pending
+9708_s22_qp_31_Q24,A2,9.2,C,Yes,Pending
+9708_s22_qp_32_Q18,A2,9.2,C,Yes,Pending
+9708_s22_qp_33_Q18,A2,9.2,A,Yes,Pending
+9708_s22_qp_33_Q24,A2,9.2,C,Yes,Pending
+9708_w22_qp_31_Q18,A2,9.2,D,Yes,Pending
+9708_w22_qp_31_Q24,A2,9.2,C,Yes,Pending
+9708_w22_qp_32_Q18,A2,9.2,C,Yes,Pending
+9708_w22_qp_33_Q18,A2,9.2,A,Yes,Pending
+9708_w22_qp_33_Q22,A2,9.2,B,Yes,Pending
+9708_s23_qp_31_Q18,A2,9.2,D,Yes,Pending
+9708_s23_qp_33_Q18,A2,9.2,D,Yes,Pending
+9708_w23_qp_31_Q19,A2,9.2,D,Yes,Pending
+9708_w23_qp_31_Q20,A2,9.2,B,Yes,Pending
+9708_w23_qp_32_Q18,A2,9.2,C,Yes,Pending
+9708_w23_qp_32_Q26,A2,9.2,B,Yes,Pending
+9708_s24_qp_32_Q20,A2,9.2,C,Yes,Pending
+9708_s25_qp_31_Q17,A2,9.2,B,Yes,Pending
+9708_s25_qp_32_Q18,A2,9.2,B,Yes,Pending
+9708_s25_qp_33_Q17,A2,9.2,B,Yes,Pending
+9708_w25_qp_31_Q20,A2,9.2,C,Yes,Pending
+9708_w25_qp_32_Q17,A2,9.2,D,Yes,Pending
+9708_w25_qp_33_Q13,A2,9.2,B,Yes,Pending
+9708_w25_qp_33_Q16,A2,9.2,D,Yes,Pending
+9708_w25_qp_34_Q16,A2,9.2,B,Yes,Pending
+9708_w25_qp_34_Q18,A2,9.2,C,Yes,Pending
+9708_s21_qp_32_Q21,A2,9.3,B,Yes,Pending
+9708_s21_qp_32_Q22,A2,9.3,B,Yes,Pending
+9708_s21_qp_32_Q28,A2,9.3,D,Yes,Pending
+9708_w21_qp_31_Q22,A2,9.3,B,Yes,Pending
+9708_w21_qp_32_Q21,A2,9.3,B,Yes,Pending
+9708_w21_qp_32_Q22,A2,9.3,D,Yes,Pending
+9708_w21_qp_33_Q21,A2,9.3,A,Yes,Pending
+9708_w21_qp_33_Q22,A2,9.3,D,Yes,Pending
+9708_s22_qp_31_Q21,A2,9.3,A,Yes,Pending
+9708_s22_qp_31_Q22,A2,9.3,C,Yes,Pending
+9708_s22_qp_32_Q22,A2,9.3,D,Yes,Pending
+9708_s22_qp_32_Q23,A2,9.3,B,Yes,Pending
+9708_s22_qp_33_Q21,A2,9.3,A,Yes,Pending
+9708_s22_qp_33_Q22,A2,9.3,C,Yes,Pending
+9708_w22_qp_31_Q21,A2,9.3,B,Yes,Pending
+9708_w22_qp_31_Q22,A2,9.3,B,Yes,Pending
+9708_w22_qp_32_Q21,A2,9.3,C,Yes,Pending
+9708_w22_qp_33_Q21,A2,9.3,D,Yes,Pending
+9708_w22_qp_33_Q26,A2,9.3,D,Yes,Pending
+9708_s23_qp_31_Q19,A2,9.3,D,Yes,Pending
+9708_s23_qp_31_Q21,A2,9.3,B,Yes,Pending
+9708_s23_qp_31_Q28,A2,9.3,B,Yes,Pending
+9708_s23_qp_32_Q22,A2,9.3,B,Yes,Pending
+9708_s23_qp_33_Q19,A2,9.3,D,Yes,Pending
+9708_s23_qp_33_Q21,A2,9.3,B,Yes,Pending
+9708_s23_qp_33_Q28,A2,9.3,B,Yes,Pending
+9708_w23_qp_31_Q21,A2,9.3,B,Yes,Pending
+9708_w23_qp_32_Q16,A2,9.3,B,Yes,Pending
+9708_w23_qp_33_Q18,A2,9.3,C,Yes,Pending
+9708_s24_qp_31_Q17,A2,9.3,B,Yes,Pending
+9708_s24_qp_31_Q18,A2,9.3,D,Yes,Pending
+9708_s24_qp_32_Q17,A2,9.3,C,Yes,Pending
+9708_s24_qp_32_Q18,A2,9.3,B,Yes,Pending
+9708_s24_qp_32_Q25,A2,9.3,A,Yes,Pending
+9708_s24_qp_33_Q17,A2,9.3,B,Yes,Pending
+9708_s24_qp_33_Q18,A2,9.3,D,Yes,Pending
+9708_w24_qp_31_Q17,A2,9.3,D,Yes,Pending
+9708_w24_qp_31_Q18,A2,9.3,D,Yes,Pending
+9708_w24_qp_31_Q20,A2,9.3,A,Yes,Pending
+9708_w24_qp_32_Q17,A2,9.3,C,Yes,Pending
+9708_w24_qp_32_Q18,A2,9.3,A,Yes,Pending
+9708_w24_qp_32_Q20,A2,9.3,A,Yes,Pending
+9708_w24_qp_33_Q17,A2,9.3,D,Yes,Pending
+9708_w24_qp_33_Q20,A2,9.3,A,Yes,Pending
+9708_s25_qp_31_Q16,A2,9.3,C,Yes,Pending
+9708_s25_qp_31_Q18,A2,9.3,A,Yes,Pending
+9708_s25_qp_32_Q20,A2,9.3,C,Yes,Pending
+9708_s25_qp_33_Q16,A2,9.3,C,Yes,Pending
+9708_s25_qp_33_Q18,A2,9.3,A,Yes,Pending
+9708_s25_qp_34_Q11,A2,9.3,B,Yes,Pending
+9708_s25_qp_34_Q17,A2,9.3,B,Yes,Pending
+9708_w25_qp_31_Q16,A2,9.3,D,Yes,Pending
+9708_w25_qp_31_Q18,A2,9.3,B,Yes,Pending
+9708_w25_qp_32_Q14,A2,9.3,B,Yes,Pending
+9708_w25_qp_33_Q15,A2,9.3,B,Yes,Pending
+9708_w25_qp_33_Q18,A2,9.3,B,Yes,Pending
+9708_w25_qp_34_Q11,A2,9.3,D,Yes,Pending
+9708_w25_qp_34_Q19,A2,9.3,A,Yes,Pending
+9708_s21_qp_31_Q26,A2,9.4,A,Yes,Pending
+9708_s21_qp_32_Q25,A2,9.4,A,Yes,Pending
+9708_s21_qp_32_Q26,A2,9.4,D,Yes,Pending
+9708_s21_qp_33_Q26,A2,9.4,A,Yes,Pending
+9708_w21_qp_31_Q25,A2,9.4,C,Yes,Pending
+9708_w21_qp_32_Q26,A2,9.4,A,Yes,Pending
+9708_w21_qp_32_Q27,A2,9.4,C,Yes,Pending
+9708_w21_qp_33_Q27,A2,9.4,C,Yes,Pending
+9708_s22_qp_31_Q25,A2,9.4,D,Yes,Pending
+9708_s22_qp_32_Q24,A2,9.4,C,Yes,Pending
+9708_s22_qp_33_Q25,A2,9.4,D,Yes,Pending
+9708_w22_qp_31_Q23,A2,9.4,C,Yes,Pending
+9708_w22_qp_32_Q23,A2,9.4,A,Yes,Pending
+9708_w22_qp_33_Q23,A2,9.4,C,Yes,Pending
+9708_w23_qp_33_Q17,A2,9.4,C,Yes,Pending
+9708_s24_qp_31_Q16,A2,9.4,C,Yes,Pending
+9708_s24_qp_32_Q16,A2,9.4,A,Yes,Pending
+9708_s24_qp_32_Q21,A2,9.4,C,Yes,Pending
+9708_s24_qp_33_Q16,A2,9.4,C,Yes,Pending
+9708_w24_qp_31_Q16,A2,9.4,B,Yes,Pending
+9708_w24_qp_32_Q16,A2,9.4,C,Yes,Pending
+9708_w24_qp_33_Q16,A2,9.4,D,Yes,Pending
+9708_s25_qp_31_Q20,A2,9.4,C,Yes,Pending
+9708_s25_qp_33_Q20,A2,9.4,C,Yes,Pending
+9708_s25_qp_34_Q18,A2,9.4,D,Yes,Pending
+9708_s25_qp_34_Q19,A2,9.4,A,Yes,Pending
+9708_w25_qp_31_Q14,A2,9.4,B,Yes,Pending
+9708_w25_qp_31_Q17,A2,9.4,D,Yes,Pending
+9708_w25_qp_32_Q13,A2,9.4,B,Yes,Pending
+9708_w25_qp_32_Q16,A2,9.4,A,Yes,Pending
+9708_w25_qp_32_Q19,A2,9.4,A,Yes,Pending
+9708_w25_qp_33_Q17,A2,9.4,A,Yes,Pending
+9708_w25_qp_33_Q22,A2,9.4,D,Yes,Pending
+9708_w25_qp_34_Q20,A2,9.4,B,Yes,Pending
 9708_s23_qp_32_Q24,A2,10.1,A,Yes,Pending
 9708_s23_qp_32_Q25,A2,10.1,A,Yes,Pending
 9708_w23_qp_33_Q26,A2,10.1,A,Yes,Pending
@@ -1589,97 +1589,97 @@ Reference,Level,Unit,Answer,Worked solution,All options
 9708_s25_qp_33_Q21,A2,10.1,D,Yes,Pending
 9708_s25_qp_33_Q22,A2,10.1,A,Yes,Pending
 9708_w25_qp_33_Q21,A2,10.1,B,Yes,Pending
-9708_w21_qp_33_Q29,A2,10.2,B,Pending,Pending
-9708_s22_qp_31_Q30,A2,10.2,D,Pending,Pending
-9708_s22_qp_33_Q30,A2,10.2,D,Pending,Pending
-9708_w22_qp_32_Q24,A2,10.2,B,Pending,Pending
-9708_w22_qp_32_Q30,A2,10.2,B,Pending,Pending
-9708_s23_qp_31_Q24,A2,10.2,C,Pending,Pending
-9708_s23_qp_33_Q24,A2,10.2,C,Pending,Pending
-9708_w23_qp_31_Q26,A2,10.2,A,Pending,Pending
-9708_w23_qp_32_Q21,A2,10.2,C,Pending,Pending
-9708_w23_qp_33_Q22,A2,10.2,C,Pending,Pending
-9708_s24_qp_31_Q20,A2,10.2,A,Pending,Pending
-9708_s24_qp_32_Q23,A2,10.2,D,Pending,Pending
-9708_s24_qp_33_Q20,A2,10.2,A,Pending,Pending
-9708_w24_qp_31_Q22,A2,10.2,D,Pending,Pending
-9708_w24_qp_32_Q21,A2,10.2,B,Pending,Pending
-9708_w24_qp_32_Q23,A2,10.2,A,Pending,Pending
-9708_w24_qp_33_Q21,A2,10.2,C,Pending,Pending
-9708_s25_qp_31_Q23,A2,10.2,A,Pending,Pending
-9708_s25_qp_31_Q24,A2,10.2,D,Pending,Pending
-9708_s25_qp_33_Q23,A2,10.2,A,Pending,Pending
-9708_s25_qp_33_Q24,A2,10.2,D,Pending,Pending
-9708_s25_qp_34_Q21,A2,10.2,A,Pending,Pending
-9708_s25_qp_34_Q22,A2,10.2,B,Pending,Pending
-9708_s25_qp_34_Q23,A2,10.2,B,Pending,Pending
-9708_w25_qp_31_Q21,A2,10.2,C,Pending,Pending
-9708_w25_qp_32_Q22,A2,10.2,C,Pending,Pending
-9708_w25_qp_32_Q23,A2,10.2,D,Pending,Pending
-9708_w25_qp_33_Q19,A2,10.2,D,Pending,Pending
-9708_w25_qp_34_Q21,A2,10.2,C,Pending,Pending
-9708_s21_qp_31_Q13,A2,10.3,A,Pending,Pending
-9708_s21_qp_31_Q18,A2,10.3,D,Pending,Pending
-9708_s21_qp_31_Q23,A2,10.3,A,Pending,Pending
-9708_s21_qp_31_Q28,A2,10.3,A,Pending,Pending
-9708_s21_qp_31_Q30,A2,10.3,D,Pending,Pending
-9708_s21_qp_32_Q30,A2,10.3,B,Pending,Pending
-9708_s21_qp_33_Q13,A2,10.3,A,Pending,Pending
-9708_s21_qp_33_Q18,A2,10.3,D,Pending,Pending
-9708_s21_qp_33_Q23,A2,10.3,A,Pending,Pending
-9708_s21_qp_33_Q28,A2,10.3,A,Pending,Pending
-9708_s21_qp_33_Q30,A2,10.3,D,Pending,Pending
-9708_w21_qp_32_Q29,A2,10.3,A,Pending,Pending
-9708_w21_qp_33_Q30,A2,10.3,D,Pending,Pending
-9708_s22_qp_32_Q26,A2,10.3,C,Pending,Pending
-9708_s22_qp_32_Q30,A2,10.3,B,Pending,Pending
-9708_w22_qp_31_Q25,A2,10.3,C,Pending,Pending
-9708_w22_qp_31_Q29,A2,10.3,D,Pending,Pending
-9708_w22_qp_31_Q30,A2,10.3,C,Pending,Pending
-9708_w22_qp_32_Q25,A2,10.3,B,Pending,Pending
-9708_w22_qp_32_Q27,A2,10.3,C,Pending,Pending
-9708_w22_qp_32_Q29,A2,10.3,D,Pending,Pending
-9708_w22_qp_33_Q25,A2,10.3,B,Pending,Pending
-9708_w22_qp_33_Q28,A2,10.3,D,Pending,Pending
-9708_w22_qp_33_Q29,A2,10.3,C,Pending,Pending
-9708_w22_qp_33_Q30,A2,10.3,A,Pending,Pending
-9708_s23_qp_31_Q23,A2,10.3,C,Pending,Pending
-9708_s23_qp_31_Q25,A2,10.3,A,Pending,Pending
-9708_s23_qp_32_Q23,A2,10.3,B,Pending,Pending
-9708_s23_qp_33_Q23,A2,10.3,C,Pending,Pending
-9708_s23_qp_33_Q25,A2,10.3,A,Pending,Pending
-9708_w23_qp_31_Q23,A2,10.3,A,Pending,Pending
-9708_w23_qp_31_Q24,A2,10.3,D,Pending,Pending
-9708_w23_qp_32_Q13,A2,10.3,B,Pending,Pending
-9708_w23_qp_32_Q20,A2,10.3,A,Pending,Pending
-9708_w23_qp_32_Q23,A2,10.3,A,Pending,Pending
-9708_w23_qp_33_Q25,A2,10.3,D,Pending,Pending
-9708_s24_qp_31_Q21,A2,10.3,D,Pending,Pending
-9708_s24_qp_31_Q22,A2,10.3,C,Pending,Pending
-9708_s24_qp_32_Q22,A2,10.3,A,Pending,Pending
-9708_s24_qp_32_Q24,A2,10.3,D,Pending,Pending
-9708_s24_qp_33_Q21,A2,10.3,D,Pending,Pending
-9708_s24_qp_33_Q22,A2,10.3,C,Pending,Pending
-9708_w24_qp_31_Q23,A2,10.3,A,Pending,Pending
-9708_w24_qp_32_Q22,A2,10.3,D,Pending,Pending
-9708_w24_qp_33_Q18,A2,10.3,A,Pending,Pending
-9708_w24_qp_33_Q23,A2,10.3,B,Pending,Pending
-9708_w24_qp_33_Q24,A2,10.3,C,Pending,Pending
-9708_s25_qp_31_Q19,A2,10.3,A,Pending,Pending
-9708_s25_qp_32_Q19,A2,10.3,A,Pending,Pending
-9708_s25_qp_32_Q23,A2,10.3,A,Pending,Pending
-9708_s25_qp_32_Q24,A2,10.3,D,Pending,Pending
-9708_s25_qp_33_Q19,A2,10.3,A,Pending,Pending
-9708_w25_qp_31_Q22,A2,10.3,A,Pending,Pending
-9708_w25_qp_32_Q15,A2,10.3,B,Pending,Pending
-9708_w25_qp_32_Q20,A2,10.3,C,Pending,Pending
-9708_w25_qp_32_Q21,A2,10.3,C,Pending,Pending
-9708_w25_qp_33_Q14,A2,10.3,A,Pending,Pending
-9708_w25_qp_33_Q20,A2,10.3,C,Pending,Pending
-9708_w25_qp_34_Q22,A2,10.3,A,Pending,Pending
-9708_w25_qp_34_Q23,A2,10.3,D,Pending,Pending
-9708_w25_qp_34_Q24,A2,10.3,C,Pending,Pending
-9708_w25_qp_34_Q25,A2,10.3,A,Pending,Pending
+9708_w21_qp_33_Q29,A2,10.2,B,Yes,Pending
+9708_s22_qp_31_Q30,A2,10.2,D,Yes,Pending
+9708_s22_qp_33_Q30,A2,10.2,D,Yes,Pending
+9708_w22_qp_32_Q24,A2,10.2,B,Yes,Pending
+9708_w22_qp_32_Q30,A2,10.2,B,Yes,Pending
+9708_s23_qp_31_Q24,A2,10.2,C,Yes,Pending
+9708_s23_qp_33_Q24,A2,10.2,C,Yes,Pending
+9708_w23_qp_31_Q26,A2,10.2,A,Yes,Pending
+9708_w23_qp_32_Q21,A2,10.2,C,Yes,Pending
+9708_w23_qp_33_Q22,A2,10.2,C,Yes,Pending
+9708_s24_qp_31_Q20,A2,10.2,A,Yes,Pending
+9708_s24_qp_32_Q23,A2,10.2,D,Yes,Pending
+9708_s24_qp_33_Q20,A2,10.2,A,Yes,Pending
+9708_w24_qp_31_Q22,A2,10.2,D,Yes,Pending
+9708_w24_qp_32_Q21,A2,10.2,B,Yes,Pending
+9708_w24_qp_32_Q23,A2,10.2,A,Yes,Pending
+9708_w24_qp_33_Q21,A2,10.2,C,Yes,Pending
+9708_s25_qp_31_Q23,A2,10.2,A,Yes,Pending
+9708_s25_qp_31_Q24,A2,10.2,D,Yes,Pending
+9708_s25_qp_33_Q23,A2,10.2,A,Yes,Pending
+9708_s25_qp_33_Q24,A2,10.2,D,Yes,Pending
+9708_s25_qp_34_Q21,A2,10.2,A,Yes,Pending
+9708_s25_qp_34_Q22,A2,10.2,B,Yes,Pending
+9708_s25_qp_34_Q23,A2,10.2,B,Yes,Pending
+9708_w25_qp_31_Q21,A2,10.2,C,Yes,Pending
+9708_w25_qp_32_Q22,A2,10.2,C,Yes,Pending
+9708_w25_qp_32_Q23,A2,10.2,D,Yes,Pending
+9708_w25_qp_33_Q19,A2,10.2,D,Yes,Pending
+9708_w25_qp_34_Q21,A2,10.2,C,Yes,Pending
+9708_s21_qp_31_Q13,A2,10.3,A,Yes,Pending
+9708_s21_qp_31_Q18,A2,10.3,D,Yes,Pending
+9708_s21_qp_31_Q23,A2,10.3,A,Yes,Pending
+9708_s21_qp_31_Q28,A2,10.3,A,Yes,Pending
+9708_s21_qp_31_Q30,A2,10.3,D,Yes,Pending
+9708_s21_qp_32_Q30,A2,10.3,B,Yes,Pending
+9708_s21_qp_33_Q13,A2,10.3,A,Yes,Pending
+9708_s21_qp_33_Q18,A2,10.3,D,Yes,Pending
+9708_s21_qp_33_Q23,A2,10.3,A,Yes,Pending
+9708_s21_qp_33_Q28,A2,10.3,A,Yes,Pending
+9708_s21_qp_33_Q30,A2,10.3,D,Yes,Pending
+9708_w21_qp_32_Q29,A2,10.3,A,Yes,Pending
+9708_w21_qp_33_Q30,A2,10.3,D,Yes,Pending
+9708_s22_qp_32_Q26,A2,10.3,C,Yes,Pending
+9708_s22_qp_32_Q30,A2,10.3,B,Yes,Pending
+9708_w22_qp_31_Q25,A2,10.3,C,Yes,Pending
+9708_w22_qp_31_Q29,A2,10.3,D,Yes,Pending
+9708_w22_qp_31_Q30,A2,10.3,C,Yes,Pending
+9708_w22_qp_32_Q25,A2,10.3,B,Yes,Pending
+9708_w22_qp_32_Q27,A2,10.3,C,Yes,Pending
+9708_w22_qp_32_Q29,A2,10.3,D,Yes,Pending
+9708_w22_qp_33_Q25,A2,10.3,B,Yes,Pending
+9708_w22_qp_33_Q28,A2,10.3,D,Yes,Pending
+9708_w22_qp_33_Q29,A2,10.3,C,Yes,Pending
+9708_w22_qp_33_Q30,A2,10.3,A,Yes,Pending
+9708_s23_qp_31_Q23,A2,10.3,C,Yes,Pending
+9708_s23_qp_31_Q25,A2,10.3,A,Yes,Pending
+9708_s23_qp_32_Q23,A2,10.3,B,Yes,Pending
+9708_s23_qp_33_Q23,A2,10.3,C,Yes,Pending
+9708_s23_qp_33_Q25,A2,10.3,A,Yes,Pending
+9708_w23_qp_31_Q23,A2,10.3,A,Yes,Pending
+9708_w23_qp_31_Q24,A2,10.3,D,Yes,Pending
+9708_w23_qp_32_Q13,A2,10.3,B,Yes,Pending
+9708_w23_qp_32_Q20,A2,10.3,A,Yes,Pending
+9708_w23_qp_32_Q23,A2,10.3,A,Yes,Pending
+9708_w23_qp_33_Q25,A2,10.3,D,Yes,Pending
+9708_s24_qp_31_Q21,A2,10.3,D,Yes,Pending
+9708_s24_qp_31_Q22,A2,10.3,C,Yes,Pending
+9708_s24_qp_32_Q22,A2,10.3,A,Yes,Pending
+9708_s24_qp_32_Q24,A2,10.3,D,Yes,Pending
+9708_s24_qp_33_Q21,A2,10.3,D,Yes,Pending
+9708_s24_qp_33_Q22,A2,10.3,C,Yes,Pending
+9708_w24_qp_31_Q23,A2,10.3,A,Yes,Pending
+9708_w24_qp_32_Q22,A2,10.3,D,Yes,Pending
+9708_w24_qp_33_Q18,A2,10.3,A,Yes,Pending
+9708_w24_qp_33_Q23,A2,10.3,B,Yes,Pending
+9708_w24_qp_33_Q24,A2,10.3,C,Yes,Pending
+9708_s25_qp_31_Q19,A2,10.3,A,Yes,Pending
+9708_s25_qp_32_Q19,A2,10.3,A,Yes,Pending
+9708_s25_qp_32_Q23,A2,10.3,A,Yes,Pending
+9708_s25_qp_32_Q24,A2,10.3,D,Yes,Pending
+9708_s25_qp_33_Q19,A2,10.3,A,Yes,Pending
+9708_w25_qp_31_Q22,A2,10.3,A,Yes,Pending
+9708_w25_qp_32_Q15,A2,10.3,B,Yes,Pending
+9708_w25_qp_32_Q20,A2,10.3,C,Yes,Pending
+9708_w25_qp_32_Q21,A2,10.3,C,Yes,Pending
+9708_w25_qp_33_Q14,A2,10.3,A,Yes,Pending
+9708_w25_qp_33_Q20,A2,10.3,C,Yes,Pending
+9708_w25_qp_34_Q22,A2,10.3,A,Yes,Pending
+9708_w25_qp_34_Q23,A2,10.3,D,Yes,Pending
+9708_w25_qp_34_Q24,A2,10.3,C,Yes,Pending
+9708_w25_qp_34_Q25,A2,10.3,A,Yes,Pending
 9708_s21_qp_32_Q29,A2,11.1,D,Yes,Pending
 9708_s24_qp_31_Q25,A2,11.1,B,Yes,Pending
 9708_s24_qp_33_Q25,A2,11.1,B,Yes,Pending
@@ -1689,203 +1689,203 @@ Reference,Level,Unit,Answer,Worked solution,All options
 9708_s25_qp_32_Q27,A2,11.1,B,Yes,Pending
 9708_s25_qp_34_Q26,A2,11.1,B,Yes,Pending
 9708_w25_qp_31_Q25,A2,11.1,A,Yes,Pending
-9708_s23_qp_32_Q26,A2,11.2,D,Pending,Pending
-9708_s23_qp_32_Q28,A2,11.2,A,Pending,Pending
-9708_s24_qp_31_Q26,A2,11.2,B,Pending,Pending
-9708_s24_qp_32_Q26,A2,11.2,B,Pending,Pending
-9708_s24_qp_32_Q27,A2,11.2,A,Pending,Pending
-9708_s24_qp_33_Q26,A2,11.2,B,Pending,Pending
-9708_w24_qp_32_Q27,A2,11.2,B,Pending,Pending
-9708_w24_qp_33_Q26,A2,11.2,D,Pending,Pending
-9708_s25_qp_31_Q27,A2,11.2,B,Pending,Pending
-9708_s25_qp_33_Q27,A2,11.2,B,Pending,Pending
-9708_s25_qp_34_Q25,A2,11.2,B,Pending,Pending
-9708_s25_qp_34_Q27,A2,11.2,A,Pending,Pending
-9708_s25_qp_34_Q29,A2,11.2,B,Pending,Pending
-9708_w25_qp_31_Q23,A2,11.2,D,Pending,Pending
-9708_w25_qp_31_Q29,A2,11.2,A,Pending,Pending
-9708_w25_qp_31_Q30,A2,11.2,C,Pending,Pending
-9708_w25_qp_32_Q18,A2,11.2,C,Pending,Pending
-9708_w25_qp_32_Q25,A2,11.2,A,Pending,Pending
-9708_w25_qp_32_Q27,A2,11.2,D,Pending,Pending
-9708_w25_qp_32_Q29,A2,11.2,C,Pending,Pending
-9708_w25_qp_33_Q25,A2,11.2,C,Pending,Pending
-9708_w25_qp_34_Q29,A2,11.2,D,Pending,Pending
-9708_s21_qp_31_Q19,A2,11.3,C,Pending,Pending
-9708_s21_qp_31_Q20,A2,11.3,C,Pending,Pending
-9708_s21_qp_31_Q21,A2,11.3,D,Pending,Pending
-9708_s21_qp_32_Q19,A2,11.3,C,Pending,Pending
-9708_s21_qp_33_Q19,A2,11.3,C,Pending,Pending
-9708_s21_qp_33_Q20,A2,11.3,C,Pending,Pending
-9708_s21_qp_33_Q21,A2,11.3,D,Pending,Pending
-9708_w21_qp_31_Q20,A2,11.3,A,Pending,Pending
-9708_w21_qp_31_Q21,A2,11.3,A,Pending,Pending
-9708_w21_qp_31_Q29,A2,11.3,C,Pending,Pending
-9708_w21_qp_32_Q19,A2,11.3,C,Pending,Pending
-9708_w21_qp_32_Q24,A2,11.3,C,Pending,Pending
-9708_w21_qp_32_Q28,A2,11.3,C,Pending,Pending
-9708_w21_qp_33_Q19,A2,11.3,C,Pending,Pending
-9708_w21_qp_33_Q20,A2,11.3,D,Pending,Pending
-9708_w21_qp_33_Q24,A2,11.3,A,Pending,Pending
-9708_s22_qp_31_Q19,A2,11.3,D,Pending,Pending
-9708_s22_qp_31_Q20,A2,11.3,C,Pending,Pending
-9708_s22_qp_32_Q19,A2,11.3,D,Pending,Pending
-9708_s22_qp_32_Q20,A2,11.3,B,Pending,Pending
-9708_s22_qp_33_Q19,A2,11.3,D,Pending,Pending
-9708_s22_qp_33_Q20,A2,11.3,C,Pending,Pending
-9708_w22_qp_31_Q19,A2,11.3,B,Pending,Pending
-9708_w22_qp_31_Q20,A2,11.3,C,Pending,Pending
-9708_w22_qp_32_Q19,A2,11.3,A,Pending,Pending
-9708_w22_qp_33_Q19,A2,11.3,A,Pending,Pending
-9708_w22_qp_33_Q20,A2,11.3,D,Pending,Pending
-9708_w22_qp_33_Q27,A2,11.3,A,Pending,Pending
-9708_s23_qp_31_Q27,A2,11.3,B,Pending,Pending
-9708_s23_qp_32_Q27,A2,11.3,D,Pending,Pending
-9708_s23_qp_32_Q30,A2,11.3,B,Pending,Pending
-9708_s23_qp_33_Q27,A2,11.3,B,Pending,Pending
-9708_w23_qp_31_Q27,A2,11.3,D,Pending,Pending
-9708_w23_qp_31_Q28,A2,11.3,B,Pending,Pending
-9708_w23_qp_31_Q30,A2,11.3,D,Pending,Pending
-9708_w23_qp_32_Q22,A2,11.3,C,Pending,Pending
-9708_w23_qp_32_Q29,A2,11.3,C,Pending,Pending
-9708_w23_qp_32_Q30,A2,11.3,C,Pending,Pending
-9708_w23_qp_33_Q24,A2,11.3,B,Pending,Pending
-9708_s24_qp_31_Q28,A2,11.3,A,Pending,Pending
-9708_s24_qp_32_Q30,A2,11.3,D,Pending,Pending
-9708_s24_qp_33_Q28,A2,11.3,A,Pending,Pending
-9708_w24_qp_31_Q27,A2,11.3,D,Pending,Pending
-9708_w24_qp_31_Q29,A2,11.3,A,Pending,Pending
-9708_w24_qp_33_Q27,A2,11.3,A,Pending,Pending
-9708_s25_qp_31_Q26,A2,11.3,C,Pending,Pending
-9708_s25_qp_31_Q30,A2,11.3,B,Pending,Pending
-9708_s25_qp_32_Q28,A2,11.3,A,Pending,Pending
-9708_s25_qp_33_Q26,A2,11.3,C,Pending,Pending
-9708_s25_qp_33_Q30,A2,11.3,B,Pending,Pending
-9708_w25_qp_32_Q24,A2,11.3,C,Pending,Pending
-9708_w25_qp_33_Q26,A2,11.3,A,Pending,Pending
-9708_w25_qp_33_Q28,A2,11.3,D,Pending,Pending
-9708_s21_qp_31_Q15,A2,11.4,A,Pending,Pending
-9708_s21_qp_31_Q22,A2,11.4,A,Pending,Pending
-9708_s21_qp_32_Q15,A2,11.4,B,Pending,Pending
-9708_s21_qp_32_Q20,A2,11.4,A,Pending,Pending
-9708_s21_qp_33_Q15,A2,11.4,A,Pending,Pending
-9708_s21_qp_33_Q22,A2,11.4,A,Pending,Pending
-9708_w21_qp_31_Q15,A2,11.4,B,Pending,Pending
-9708_w21_qp_31_Q27,A2,11.4,B,Pending,Pending
-9708_s22_qp_32_Q28,A2,11.4,D,Pending,Pending
-9708_s23_qp_31_Q16,A2,11.4,C,Pending,Pending
-9708_s23_qp_31_Q29,A2,11.4,B,Pending,Pending
-9708_s23_qp_31_Q30,A2,11.4,A,Pending,Pending
-9708_s23_qp_32_Q16,A2,11.4,C,Pending,Pending
-9708_s23_qp_32_Q29,A2,11.4,C,Pending,Pending
-9708_s23_qp_33_Q16,A2,11.4,C,Pending,Pending
-9708_s23_qp_33_Q29,A2,11.4,B,Pending,Pending
-9708_s23_qp_33_Q30,A2,11.4,A,Pending,Pending
-9708_w23_qp_31_Q29,A2,11.4,B,Pending,Pending
-9708_w23_qp_32_Q25,A2,11.4,A,Pending,Pending
-9708_w23_qp_32_Q27,A2,11.4,B,Pending,Pending
-9708_w23_qp_33_Q19,A2,11.4,A,Pending,Pending
-9708_w23_qp_33_Q27,A2,11.4,B,Pending,Pending
-9708_s24_qp_31_Q29,A2,11.4,C,Pending,Pending
-9708_s24_qp_31_Q30,A2,11.4,A,Pending,Pending
-9708_s24_qp_32_Q29,A2,11.4,A,Pending,Pending
-9708_s24_qp_33_Q29,A2,11.4,C,Pending,Pending
-9708_s24_qp_33_Q30,A2,11.4,A,Pending,Pending
-9708_w24_qp_32_Q24,A2,11.4,C,Pending,Pending
-9708_w24_qp_32_Q29,A2,11.4,B,Pending,Pending
-9708_w24_qp_33_Q25,A2,11.4,A,Pending,Pending
-9708_w24_qp_33_Q29,A2,11.4,A,Pending,Pending
-9708_w24_qp_33_Q30,A2,11.4,A,Pending,Pending
-9708_s25_qp_34_Q09,A2,11.4,C,Pending,Pending
-9708_s25_qp_34_Q28,A2,11.4,A,Pending,Pending
-9708_w25_qp_32_Q28,A2,11.4,D,Pending,Pending
-9708_w25_qp_32_Q30,A2,11.4,A,Pending,Pending
-9708_w25_qp_33_Q30,A2,11.4,C,Pending,Pending
-9708_w25_qp_34_Q27,A2,11.4,A,Pending,Pending
-9708_s21_qp_32_Q27,A2,11.5,B,Pending,Pending
-9708_w21_qp_31_Q23,A2,11.5,A,Pending,Pending
-9708_w21_qp_31_Q28,A2,11.5,D,Pending,Pending
-9708_s22_qp_31_Q27,A2,11.5,B,Pending,Pending
-9708_s22_qp_33_Q27,A2,11.5,B,Pending,Pending
-9708_w22_qp_31_Q27,A2,11.5,D,Pending,Pending
-9708_w22_qp_32_Q20,A2,11.5,C,Pending,Pending
-9708_w22_qp_32_Q28,A2,11.5,A,Pending,Pending
-9708_s23_qp_31_Q26,A2,11.5,D,Pending,Pending
-9708_s23_qp_32_Q19,A2,11.5,D,Pending,Pending
-9708_s23_qp_33_Q26,A2,11.5,D,Pending,Pending
-9708_w23_qp_33_Q23,A2,11.5,A,Pending,Pending
-9708_w23_qp_33_Q28,A2,11.5,C,Pending,Pending
-9708_w23_qp_33_Q30,A2,11.5,C,Pending,Pending
-9708_s24_qp_31_Q27,A2,11.5,C,Pending,Pending
-9708_s24_qp_32_Q28,A2,11.5,C,Pending,Pending
-9708_s24_qp_33_Q27,A2,11.5,C,Pending,Pending
-9708_w24_qp_31_Q28,A2,11.5,B,Pending,Pending
-9708_w24_qp_32_Q28,A2,11.5,D,Pending,Pending
-9708_w24_qp_33_Q28,A2,11.5,A,Pending,Pending
-9708_s25_qp_31_Q28,A2,11.5,C,Pending,Pending
-9708_s25_qp_32_Q29,A2,11.5,A,Pending,Pending
-9708_s25_qp_33_Q28,A2,11.5,C,Pending,Pending
-9708_s25_qp_34_Q30,A2,11.5,B,Pending,Pending
-9708_w25_qp_31_Q26,A2,11.5,B,Pending,Pending
-9708_w25_qp_31_Q28,A2,11.5,D,Pending,Pending
-9708_w25_qp_32_Q26,A2,11.5,C,Pending,Pending
-9708_w25_qp_33_Q27,A2,11.5,A,Pending,Pending
-9708_w25_qp_34_Q28,A2,11.5,D,Pending,Pending
-9708_w25_qp_34_Q30,A2,11.5,A,Pending,Pending
-9708_w23_qp_32_Q28,A2,11.6,C,Pending,Pending
-9708_w23_qp_33_Q29,A2,11.6,B,Pending,Pending
-9708_s24_qp_31_Q23,A2,11.6,D,Pending,Pending
-9708_s24_qp_33_Q23,A2,11.6,D,Pending,Pending
-9708_w24_qp_31_Q30,A2,11.6,D,Pending,Pending
-9708_w24_qp_32_Q30,A2,11.6,D,Pending,Pending
-9708_s25_qp_31_Q25,A2,11.6,B,Pending,Pending
-9708_s25_qp_31_Q29,A2,11.6,D,Pending,Pending
-9708_s25_qp_32_Q30,A2,11.6,D,Pending,Pending
-9708_s25_qp_33_Q25,A2,11.6,B,Pending,Pending
-9708_s25_qp_33_Q29,A2,11.6,D,Pending,Pending
-9708_s25_qp_34_Q24,A2,11.6,D,Pending,Pending
-9708_w25_qp_31_Q27,A2,11.6,A,Pending,Pending
-9708_w25_qp_33_Q24,A2,11.6,D,Pending,Pending
-9708_s25_qp_32_Q22,A2,Mixed revision,A,Pending,Pending
-9708_s21_qp_31_Q29,A2,Mixed revision,B,Pending,Pending
-9708_s21_qp_33_Q29,A2,Mixed revision,B,Pending,Pending
-9708_w23_qp_32_Q24,A2,Mixed revision,B,Pending,Pending
-9708_w25_qp_31_Q19,A2,Mixed revision,C,Pending,Pending
-9708_w21_qp_32_Q30,A2,Mixed revision,D,Pending,Pending
-9708_s22_qp_31_Q29,A2,Mixed revision,D,Pending,Pending
-9708_s22_qp_32_Q29,A2,Mixed revision,B,Pending,Pending
-9708_s22_qp_33_Q29,A2,Mixed revision,D,Pending,Pending
-9708_w22_qp_31_Q28,A2,Mixed revision,D,Pending,Pending
-9708_s25_qp_34_Q20,A2,Mixed revision,B,Pending,Pending
-9708_w24_qp_31_Q26,A2,Mixed revision,A,Pending,Pending
-9708_s25_qp_32_Q26,A2,Mixed revision,A,Pending,Pending
-9708_w21_qp_31_Q19,A2,Mixed revision,D,Pending,Pending
-9708_w22_qp_32_Q26,A2,Mixed revision,A,Pending,Pending
-9708_w25_qp_31_Q24,A2,Mixed revision,B,Pending,Pending
-9708_w25_qp_33_Q29,A2,Mixed revision,B,Pending,Pending
-9708_w25_qp_34_Q26,A2,Mixed revision,B,Pending,Pending
-9708_w23_qp_33_Q02,A2,Mixed revision,B,Pending,Pending
-9708_s22_qp_31_Q13,A2,Mixed revision,B,Pending,Pending
-9708_s22_qp_33_Q13,A2,Mixed revision,B,Pending,Pending
-9708_w22_qp_32_Q01,A2,Mixed revision,C,Pending,Pending
-9708_s23_qp_32_Q09,A2,Mixed revision,B,Pending,Pending
-9708_w25_qp_32_Q08,A2,Mixed revision,B,Pending,Pending
-9708_w25_qp_33_Q08,A2,Mixed revision,B,Pending,Pending
-9708_w21_qp_31_Q02,A2,Mixed revision,D,Pending,Pending
-9708_w23_qp_31_Q10,A2,Mixed revision,B,Pending,Pending
-9708_w24_qp_32_Q09,A2,Mixed revision,C,Pending,Pending
-9708_w24_qp_33_Q06,A2,Mixed revision,A,Pending,Pending
-9708_w25_qp_32_Q04,A2,Mixed revision,C,Pending,Pending
-9708_s21_qp_31_Q08,A2,Mixed revision,B,Pending,Pending
-9708_s21_qp_33_Q08,A2,Mixed revision,B,Pending,Pending
-9708_w21_qp_32_Q11,A2,Mixed revision,D,Pending,Pending
-9708_s22_qp_31_Q12,A2,Mixed revision,C,Pending,Pending
-9708_s22_qp_33_Q12,A2,Mixed revision,C,Pending,Pending
-9708_w21_qp_31_Q09,A2,Mixed revision,C,Pending,Pending
-9708_w22_qp_31_Q13,A2,Mixed revision,C,Pending,Pending
-9708_w23_qp_31_Q15,A2,Mixed revision,A,Pending,Pending
-9708_s25_qp_32_Q10,A2,Mixed revision,C,Pending,Pending
-9708_w25_qp_31_Q15,A2,Mixed revision,A,Pending,Pending
-9708_s22_qp_32_Q21,A2,Mixed revision,D,Pending,Pending
-9708_w24_qp_33_Q22,A2,Mixed revision,D,Pending,Pending
-9708_s25_qp_34_Q16,A2,Mixed revision,B,Pending,Pending
+9708_s23_qp_32_Q26,A2,11.2,D,Yes,Pending
+9708_s23_qp_32_Q28,A2,11.2,A,Yes,Pending
+9708_s24_qp_31_Q26,A2,11.2,B,Yes,Pending
+9708_s24_qp_32_Q26,A2,11.2,B,Yes,Pending
+9708_s24_qp_32_Q27,A2,11.2,A,Yes,Pending
+9708_s24_qp_33_Q26,A2,11.2,B,Yes,Pending
+9708_w24_qp_32_Q27,A2,11.2,B,Yes,Pending
+9708_w24_qp_33_Q26,A2,11.2,D,Yes,Pending
+9708_s25_qp_31_Q27,A2,11.2,B,Yes,Pending
+9708_s25_qp_33_Q27,A2,11.2,B,Yes,Pending
+9708_s25_qp_34_Q25,A2,11.2,B,Yes,Pending
+9708_s25_qp_34_Q27,A2,11.2,A,Yes,Pending
+9708_s25_qp_34_Q29,A2,11.2,B,Yes,Pending
+9708_w25_qp_31_Q23,A2,11.2,D,Yes,Pending
+9708_w25_qp_31_Q29,A2,11.2,A,Yes,Pending
+9708_w25_qp_31_Q30,A2,11.2,C,Yes,Pending
+9708_w25_qp_32_Q18,A2,11.2,C,Yes,Pending
+9708_w25_qp_32_Q25,A2,11.2,A,Yes,Pending
+9708_w25_qp_32_Q27,A2,11.2,D,Yes,Pending
+9708_w25_qp_32_Q29,A2,11.2,C,Yes,Pending
+9708_w25_qp_33_Q25,A2,11.2,C,Yes,Pending
+9708_w25_qp_34_Q29,A2,11.2,D,Yes,Pending
+9708_s21_qp_31_Q19,A2,11.3,C,Yes,Pending
+9708_s21_qp_31_Q20,A2,11.3,C,Yes,Pending
+9708_s21_qp_31_Q21,A2,11.3,D,Yes,Pending
+9708_s21_qp_32_Q19,A2,11.3,C,Yes,Pending
+9708_s21_qp_33_Q19,A2,11.3,C,Yes,Pending
+9708_s21_qp_33_Q20,A2,11.3,C,Yes,Pending
+9708_s21_qp_33_Q21,A2,11.3,D,Yes,Pending
+9708_w21_qp_31_Q20,A2,11.3,A,Yes,Pending
+9708_w21_qp_31_Q21,A2,11.3,A,Yes,Pending
+9708_w21_qp_31_Q29,A2,11.3,C,Yes,Pending
+9708_w21_qp_32_Q19,A2,11.3,C,Yes,Pending
+9708_w21_qp_32_Q24,A2,11.3,C,Yes,Pending
+9708_w21_qp_32_Q28,A2,11.3,C,Yes,Pending
+9708_w21_qp_33_Q19,A2,11.3,C,Yes,Pending
+9708_w21_qp_33_Q20,A2,11.3,D,Yes,Pending
+9708_w21_qp_33_Q24,A2,11.3,A,Yes,Pending
+9708_s22_qp_31_Q19,A2,11.3,D,Yes,Pending
+9708_s22_qp_31_Q20,A2,11.3,C,Yes,Pending
+9708_s22_qp_32_Q19,A2,11.3,D,Yes,Pending
+9708_s22_qp_32_Q20,A2,11.3,B,Yes,Pending
+9708_s22_qp_33_Q19,A2,11.3,D,Yes,Pending
+9708_s22_qp_33_Q20,A2,11.3,C,Yes,Pending
+9708_w22_qp_31_Q19,A2,11.3,B,Yes,Pending
+9708_w22_qp_31_Q20,A2,11.3,C,Yes,Pending
+9708_w22_qp_32_Q19,A2,11.3,A,Yes,Pending
+9708_w22_qp_33_Q19,A2,11.3,A,Yes,Pending
+9708_w22_qp_33_Q20,A2,11.3,D,Yes,Pending
+9708_w22_qp_33_Q27,A2,11.3,A,Yes,Pending
+9708_s23_qp_31_Q27,A2,11.3,B,Yes,Pending
+9708_s23_qp_32_Q27,A2,11.3,D,Yes,Pending
+9708_s23_qp_32_Q30,A2,11.3,B,Yes,Pending
+9708_s23_qp_33_Q27,A2,11.3,B,Yes,Pending
+9708_w23_qp_31_Q27,A2,11.3,D,Yes,Pending
+9708_w23_qp_31_Q28,A2,11.3,B,Yes,Pending
+9708_w23_qp_31_Q30,A2,11.3,D,Yes,Pending
+9708_w23_qp_32_Q22,A2,11.3,C,Yes,Pending
+9708_w23_qp_32_Q29,A2,11.3,C,Yes,Pending
+9708_w23_qp_32_Q30,A2,11.3,C,Yes,Pending
+9708_w23_qp_33_Q24,A2,11.3,B,Yes,Pending
+9708_s24_qp_31_Q28,A2,11.3,A,Yes,Pending
+9708_s24_qp_32_Q30,A2,11.3,D,Yes,Pending
+9708_s24_qp_33_Q28,A2,11.3,A,Yes,Pending
+9708_w24_qp_31_Q27,A2,11.3,D,Yes,Pending
+9708_w24_qp_31_Q29,A2,11.3,A,Yes,Pending
+9708_w24_qp_33_Q27,A2,11.3,A,Yes,Pending
+9708_s25_qp_31_Q26,A2,11.3,C,Yes,Pending
+9708_s25_qp_31_Q30,A2,11.3,B,Yes,Pending
+9708_s25_qp_32_Q28,A2,11.3,A,Yes,Pending
+9708_s25_qp_33_Q26,A2,11.3,C,Yes,Pending
+9708_s25_qp_33_Q30,A2,11.3,B,Yes,Pending
+9708_w25_qp_32_Q24,A2,11.3,C,Yes,Pending
+9708_w25_qp_33_Q26,A2,11.3,A,Yes,Pending
+9708_w25_qp_33_Q28,A2,11.3,D,Yes,Pending
+9708_s21_qp_31_Q15,A2,11.4,A,Yes,Pending
+9708_s21_qp_31_Q22,A2,11.4,A,Yes,Pending
+9708_s21_qp_32_Q15,A2,11.4,B,Yes,Pending
+9708_s21_qp_32_Q20,A2,11.4,A,Yes,Pending
+9708_s21_qp_33_Q15,A2,11.4,A,Yes,Pending
+9708_s21_qp_33_Q22,A2,11.4,A,Yes,Pending
+9708_w21_qp_31_Q15,A2,11.4,B,Yes,Pending
+9708_w21_qp_31_Q27,A2,11.4,B,Yes,Pending
+9708_s22_qp_32_Q28,A2,11.4,D,Yes,Pending
+9708_s23_qp_31_Q16,A2,11.4,C,Yes,Pending
+9708_s23_qp_31_Q29,A2,11.4,B,Yes,Pending
+9708_s23_qp_31_Q30,A2,11.4,A,Yes,Pending
+9708_s23_qp_32_Q16,A2,11.4,C,Yes,Pending
+9708_s23_qp_32_Q29,A2,11.4,C,Yes,Pending
+9708_s23_qp_33_Q16,A2,11.4,C,Yes,Pending
+9708_s23_qp_33_Q29,A2,11.4,B,Yes,Pending
+9708_s23_qp_33_Q30,A2,11.4,A,Yes,Pending
+9708_w23_qp_31_Q29,A2,11.4,B,Yes,Pending
+9708_w23_qp_32_Q25,A2,11.4,A,Yes,Pending
+9708_w23_qp_32_Q27,A2,11.4,B,Yes,Pending
+9708_w23_qp_33_Q19,A2,11.4,A,Yes,Pending
+9708_w23_qp_33_Q27,A2,11.4,B,Yes,Pending
+9708_s24_qp_31_Q29,A2,11.4,C,Yes,Pending
+9708_s24_qp_31_Q30,A2,11.4,A,Yes,Pending
+9708_s24_qp_32_Q29,A2,11.4,A,Yes,Pending
+9708_s24_qp_33_Q29,A2,11.4,C,Yes,Pending
+9708_s24_qp_33_Q30,A2,11.4,A,Yes,Pending
+9708_w24_qp_32_Q24,A2,11.4,C,Yes,Pending
+9708_w24_qp_32_Q29,A2,11.4,B,Yes,Pending
+9708_w24_qp_33_Q25,A2,11.4,A,Yes,Pending
+9708_w24_qp_33_Q29,A2,11.4,A,Yes,Pending
+9708_w24_qp_33_Q30,A2,11.4,A,Yes,Pending
+9708_s25_qp_34_Q09,A2,11.4,C,Yes,Pending
+9708_s25_qp_34_Q28,A2,11.4,A,Yes,Pending
+9708_w25_qp_32_Q28,A2,11.4,D,Yes,Pending
+9708_w25_qp_32_Q30,A2,11.4,A,Yes,Pending
+9708_w25_qp_33_Q30,A2,11.4,C,Yes,Pending
+9708_w25_qp_34_Q27,A2,11.4,A,Yes,Pending
+9708_s21_qp_32_Q27,A2,11.5,B,Yes,Pending
+9708_w21_qp_31_Q23,A2,11.5,A,Yes,Pending
+9708_w21_qp_31_Q28,A2,11.5,D,Yes,Pending
+9708_s22_qp_31_Q27,A2,11.5,B,Yes,Pending
+9708_s22_qp_33_Q27,A2,11.5,B,Yes,Pending
+9708_w22_qp_31_Q27,A2,11.5,D,Yes,Pending
+9708_w22_qp_32_Q20,A2,11.5,C,Yes,Pending
+9708_w22_qp_32_Q28,A2,11.5,A,Yes,Pending
+9708_s23_qp_31_Q26,A2,11.5,D,Yes,Pending
+9708_s23_qp_32_Q19,A2,11.5,D,Yes,Pending
+9708_s23_qp_33_Q26,A2,11.5,D,Yes,Pending
+9708_w23_qp_33_Q23,A2,11.5,A,Yes,Pending
+9708_w23_qp_33_Q28,A2,11.5,C,Yes,Pending
+9708_w23_qp_33_Q30,A2,11.5,C,Yes,Pending
+9708_s24_qp_31_Q27,A2,11.5,C,Yes,Pending
+9708_s24_qp_32_Q28,A2,11.5,C,Yes,Pending
+9708_s24_qp_33_Q27,A2,11.5,C,Yes,Pending
+9708_w24_qp_31_Q28,A2,11.5,B,Yes,Pending
+9708_w24_qp_32_Q28,A2,11.5,D,Yes,Pending
+9708_w24_qp_33_Q28,A2,11.5,A,Yes,Pending
+9708_s25_qp_31_Q28,A2,11.5,C,Yes,Pending
+9708_s25_qp_32_Q29,A2,11.5,A,Yes,Pending
+9708_s25_qp_33_Q28,A2,11.5,C,Yes,Pending
+9708_s25_qp_34_Q30,A2,11.5,B,Yes,Pending
+9708_w25_qp_31_Q26,A2,11.5,B,Yes,Pending
+9708_w25_qp_31_Q28,A2,11.5,D,Yes,Pending
+9708_w25_qp_32_Q26,A2,11.5,C,Yes,Pending
+9708_w25_qp_33_Q27,A2,11.5,A,Yes,Pending
+9708_w25_qp_34_Q28,A2,11.5,D,Yes,Pending
+9708_w25_qp_34_Q30,A2,11.5,A,Yes,Pending
+9708_w23_qp_32_Q28,A2,11.6,C,Yes,Pending
+9708_w23_qp_33_Q29,A2,11.6,B,Yes,Pending
+9708_s24_qp_31_Q23,A2,11.6,D,Yes,Pending
+9708_s24_qp_33_Q23,A2,11.6,D,Yes,Pending
+9708_w24_qp_31_Q30,A2,11.6,D,Yes,Pending
+9708_w24_qp_32_Q30,A2,11.6,D,Yes,Pending
+9708_s25_qp_31_Q25,A2,11.6,B,Yes,Pending
+9708_s25_qp_31_Q29,A2,11.6,D,Yes,Pending
+9708_s25_qp_32_Q30,A2,11.6,D,Yes,Pending
+9708_s25_qp_33_Q25,A2,11.6,B,Yes,Pending
+9708_s25_qp_33_Q29,A2,11.6,D,Yes,Pending
+9708_s25_qp_34_Q24,A2,11.6,D,Yes,Pending
+9708_w25_qp_31_Q27,A2,11.6,A,Yes,Pending
+9708_w25_qp_33_Q24,A2,11.6,D,Yes,Pending
+9708_s25_qp_32_Q22,A2,Mixed revision,A,Yes,Pending
+9708_s21_qp_31_Q29,A2,Mixed revision,B,Yes,Pending
+9708_s21_qp_33_Q29,A2,Mixed revision,B,Yes,Pending
+9708_w23_qp_32_Q24,A2,Mixed revision,B,Yes,Pending
+9708_w25_qp_31_Q19,A2,Mixed revision,C,Yes,Pending
+9708_w21_qp_32_Q30,A2,Mixed revision,D,Yes,Pending
+9708_s22_qp_31_Q29,A2,Mixed revision,D,Yes,Pending
+9708_s22_qp_32_Q29,A2,Mixed revision,B,Yes,Pending
+9708_s22_qp_33_Q29,A2,Mixed revision,D,Yes,Pending
+9708_w22_qp_31_Q28,A2,Mixed revision,D,Yes,Pending
+9708_s25_qp_34_Q20,A2,Mixed revision,B,Yes,Pending
+9708_w24_qp_31_Q26,A2,Mixed revision,A,Yes,Pending
+9708_s25_qp_32_Q26,A2,Mixed revision,A,Yes,Pending
+9708_w21_qp_31_Q19,A2,Mixed revision,D,Yes,Pending
+9708_w22_qp_32_Q26,A2,Mixed revision,A,Yes,Pending
+9708_w25_qp_31_Q24,A2,Mixed revision,B,Yes,Pending
+9708_w25_qp_33_Q29,A2,Mixed revision,B,Yes,Pending
+9708_w25_qp_34_Q26,A2,Mixed revision,B,Yes,Pending
+9708_w23_qp_33_Q02,A2,Mixed revision,B,Yes,Pending
+9708_s22_qp_31_Q13,A2,Mixed revision,B,Yes,Pending
+9708_s22_qp_33_Q13,A2,Mixed revision,B,Yes,Pending
+9708_w22_qp_32_Q01,A2,Mixed revision,C,Yes,Pending
+9708_s23_qp_32_Q09,A2,Mixed revision,B,Yes,Pending
+9708_w25_qp_32_Q08,A2,Mixed revision,B,Yes,Pending
+9708_w25_qp_33_Q08,A2,Mixed revision,B,Yes,Pending
+9708_w21_qp_31_Q02,A2,Mixed revision,D,Yes,Pending
+9708_w23_qp_31_Q10,A2,Mixed revision,B,Yes,Pending
+9708_w24_qp_32_Q09,A2,Mixed revision,C,Yes,Pending
+9708_w24_qp_33_Q06,A2,Mixed revision,A,Yes,Pending
+9708_w25_qp_32_Q04,A2,Mixed revision,C,Yes,Pending
+9708_s21_qp_31_Q08,A2,Mixed revision,B,Yes,Pending
+9708_s21_qp_33_Q08,A2,Mixed revision,B,Yes,Pending
+9708_w21_qp_32_Q11,A2,Mixed revision,D,Yes,Pending
+9708_s22_qp_31_Q12,A2,Mixed revision,C,Yes,Pending
+9708_s22_qp_33_Q12,A2,Mixed revision,C,Yes,Pending
+9708_w21_qp_31_Q09,A2,Mixed revision,C,Yes,Pending
+9708_w22_qp_31_Q13,A2,Mixed revision,C,Yes,Pending
+9708_w23_qp_31_Q15,A2,Mixed revision,A,Yes,Pending
+9708_s25_qp_32_Q10,A2,Mixed revision,C,Yes,Pending
+9708_w25_qp_31_Q15,A2,Mixed revision,A,Yes,Pending
+9708_s22_qp_32_Q21,A2,Mixed revision,D,Yes,Pending
+9708_w24_qp_33_Q22,A2,Mixed revision,D,Yes,Pending
+9708_s25_qp_34_Q16,A2,Mixed revision,B,Yes,Pending
