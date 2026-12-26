@@ -1,0 +1,66 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Constant opportunity costs | Bounomics</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(94%,1040px);color:#19232b;font:clamp(16px,2vw,21px)/1.38 Arial,sans-serif;--red:#bd1022;accent-color:var(--red)}
+header,footer,label{display:flex;justify-content:space-between;align-items:center;gap:10px}header,footer{padding:14px 0;border-bottom:1px solid #ddd}header{color:var(--red);font:bold 14px Arial;letter-spacing:.08em;text-transform:uppercase}u{text-underline-offset:4px}footer{border-top:1px solid #ddd;border-bottom:none}
+section{display:grid;grid-template-columns:1fr 1.1fr;gap:4%;align-items:center;min-height:min(49vw,485px);padding:18px 0}
+h1{font:900 clamp(30px,4.6vw,53px)/1.03 Arial;letter-spacing:-.04em;margin:0;color:var(--red)}p{margin:.75em 0}aside{border-left:4px solid var(--red);padding-left:14px;font:bold 1.05em/1.35 Georgia}
+svg,input{width:100%;display:block}svg{font:16px Arial;fill:#243440}label{font:bold .8em Arial}input{margin:8px 0;height:26px;cursor:pointer}
+button{background:var(--red);color:white;border:0;border-radius:50px;padding:12px 22px;font:bold 16px Arial;cursor:pointer}button:first-child{background:#eee;color:#222}button:disabled{opacity:.4}i{display:inline-block;width:4vw;max-width:40px;height:5px;background:#ddd;margin:2px;border-radius:5px}i.on{background:var(--red)}
+@media(max-width:660px){section{display:block}article{margin-bottom:12px}svg{max-height:32vh}header{font-size:11px}button{font-size:14px;padding:11px 16px}}
+</style>
+<header><u>Constant opportunity costs</u><span id="count"></span></header>
+<section><article><h1 id="titleText"></h1><p id="copy"></p><aside aria-live="polite" id="result"></aside></article>
+<div><svg viewBox="0 0 460 324" role="img" id="plot"></svg><label for="slider"><span id="promptText"></span><output id="valueText"></output></label><input type="range" id="slider" min="0" max="4" value="0"></div></section>
+<footer><button id="back">← Back</button><div><i></i><i></i><i></i></div><button id="forward">Next →</button></footer>
+<script>
+let stage=0
+function show(s){
+stage=s
+count.textContent='0'+(s+1)+' / 03'
+titleText.textContent=['What does one more car cost?','What if the trade-off changes?','Can scale change the advantage?'][s]
+copy.innerHTML=[
+'The simplest model of comparative advantage assumes a straight-line <b>production possibility curve (PPC)</b>. Each extra car costs the same amount of wheat.<br><br>Move the slider. How much wheat does the country give up each time?',
+'As car production expands, the country shifts resources better suited to farming into factories. The PPC gets steeper.<br><br>Suppose another country gives up <b>6 tonnes of wheat per car</b>. When does our country lose its comparative advantage in cars?',
+'Now look at a firm’s <b>long-run average cost</b>. Specialised machinery can lower cost per car, strengthening a cost advantage. At a larger scale, coordination problems can raise it again.<br><br>Move the slider past the lowest point.'][s]
+slider.max=s===2?8:4
+slider.value=0
+promptText.textContent=s===2?'Annual output':'Car output'
+back.disabled=!s
+forward.textContent=s===2?'Restart ↺':'Next →'
+document.querySelectorAll('i').forEach((e,j)=>e.classList.toggle('on',j===s))
+draw()
+}
+function draw(){
+const a=+slider.value,scale=stage===2,red='#bd1022',teal='#00756e'
+const X=x=>56+x*(scale?46:68),Y=y=>275-9*y
+const f=x=>scale?6+(x-4)**2:25-(stage?x*x:5*x)
+let g=''
+function line(x,y,u,v,c='#dbe2e6',w=1,d=''){g+='<path d="M'+x+' '+y+' L'+u+' '+v+'" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+d+'"/>'}
+function txt(x,y,t,c='#243440',align='middle'){g+='<text x="'+x+'" y="'+y+'" text-anchor="'+align+'" fill="'+c+'">'+t+'</text>'}
+txt(12,21,scale?'Average cost per car ($ thousands)':'Wheat (tonnes)','#243440','start')
+for(let j=0;j<=25;j+=5){line(56,Y(j),426,Y(j));txt(43,Y(j)+5,j,'#243440','end')}
+line(56,38,56,275,'#243440',2);line(56,275,436,275,'#243440',2)
+for(let j=0;j<=(scale?8:5);j++)txt(X(j),295,scale?j+1:j)
+txt(240,319,scale?'Cars per year (thousands)':'Cars')
+let b=scale?a:a+1,cost=f(a)-f(b)
+if(scale){
+txt(137,57,'Economies',teal);txt(338,57,'Diseconomies',red)
+line(X(a),Y(f(a)),X(a),275,'#677887',2,'4 4')
+}else{
+line(X(a),Y(f(a)),X(b),Y(f(a)),teal,3,'5 3')
+line(X(b),Y(f(a)),X(b),Y(f(b)),red,3)
+txt(X(b)+(9),Y(f(a)-cost/2)+5,'−'+cost+' t',red,'start')
+txt(416,36,'PPC',teal)
+}
+for(let j=0;j<(scale?160:100);j++)line(X(j/20),Y(f(j/20)),X((j+1)/20),Y(f((j+1)/20)),scale&&j>=80?red:teal,4.5)
+for(let x of new Set([a,b]))g+='<circle cx="'+X(x)+'" cy="'+Y(f(x))+'" r="7" fill="'+red+'" stroke="white" stroke-width="2"/>'
+plot.innerHTML='<g stroke-linecap="round">'+g+'</g>'
+valueText.textContent=scale?(a+1)+',000 cars':a+' → '+b+' cars'
+result.textContent=scale?'$'+f(a)+',000 per car. '+(a<4?'Economies of scale lower average cost as output grows.':a===4?'Average cost is at its minimum.':'Diseconomies of scale raise average cost as output grows.'):f(a)+' → '+f(b)+' tonnes of wheat. The extra car costs '+cost+' '+(cost===1?'tonne':'tonnes')+'. '+(stage===0?'The slope stays constant.':cost<6?'Our country gives up less wheat.':'The other country now gives up less wheat.')
+plot.setAttribute('aria-label',valueText.textContent+'. '+result.textContent)
+}
+slider.oninput=draw
+forward.onclick=()=>show((stage+1)%3)
+back.onclick=()=>show(stage-1)
+show(0)
+</script></html>
