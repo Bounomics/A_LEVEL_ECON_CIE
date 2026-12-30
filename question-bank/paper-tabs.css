@@ -1,0 +1,9 @@
+/* Shared navigation across the three examination sections. */
+.paper-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:5px;background:#f2f4f9;border-radius:13px;margin:18px 0 12px}
+.paper-tabs a{display:flex;align-items:center;justify-content:center;text-align:center;border:1px solid transparent;min-height:46px;padding:9px 7px;border-radius:9px;text-decoration:none;font-weight:750;font-size:15px;color:#354361;line-height:1.2}
+.paper-tabs a:hover{background:#e7edfa;color:#244ecc}
+.paper-tabs a[aria-current="page"]{background:#244ecc;color:white;box-shadow:0 2px 5px #244ecc29}
+.paper-subtabs{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 17px}
+.paper-subtabs a{padding:7px 14px;border:1px solid #dce1ea;border-radius:8px;font-size:14px;text-decoration:none;font-weight:650;color:#53617b}
+.paper-subtabs a:hover,.paper-subtabs a[aria-current="page"]{color:#244ecc;background:#edf3ff;border-color:#afc0ed}
+@media(max-width:420px){.paper-tabs{gap:3px;padding:4px;margin:12px 0 8px}.paper-tabs a{font-size:13px;padding:9px 4px;min-height:44px}.paper-subtabs a{font-size:13px;padding:7px 10px}}

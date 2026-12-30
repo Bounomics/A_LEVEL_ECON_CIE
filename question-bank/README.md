@@ -54,14 +54,20 @@ Open [competition.html](competition.html) or select **Enter competition** from t
 
 Use unique aliases only. Scores and nicknames can be viewed by anyone with the web app address. The private spreadsheet stores the date, test, alias, marks, total, attempt ID and elapsed seconds. Clear the data rows below the heading to restart all rankings. Public access allows repeat attempts and impersonation. This is for informal revision, since the practice bank also contains the answer key. Google quotas apply. Finish in one sitting. Reloading loses progress and Google can evict cached attempts before six hours.
 
-## Printable question bank and test builder
+## Three paper-group tabs and printable test builders
 
-Open [test-builder.html](test-builder.html) from the practice bank to search, filter, and select questions from all four papers. It reuses the 1,884 scorable MCQs and their original question images; the six unscored archive entries remain in MCQ review. The supplied standalone bank adds 688 unique written prompts (three duplicate mark-scheme notes were excluded). All 1,860 imported MCQ references were matched without changing the existing review or competition classifications, answer keys, or attempt storage. Choose the classification filter to compare the original review topics with the new imported labels.
+The main navigation contains three tabs in order: **Papers 1 & 3**, **Papers 2 & 4**, and **Competition**.
+
+- Papers 1 & 3: [MCQ review](practice.html) and [Build printable test](mcq-builder.html) are two tools within the first tab. The builder uses only the 1,884 scorable MCQs and their original question images; the six unscored archive entries remain in MCQ review. All 1,860 imported MCQ references were matched without changing the existing review or competition classifications, answer keys, or attempt storage. Choose the classification filter to compare the original review topics with the new imported labels.
+- Papers 2 & 4: [Written question builder](test-builder.html) contains only the 688 unique written prompts (three duplicate mark-scheme notes were excluded). It does not load the MCQ bank or MCQ metadata.
+- Competition: [Competition](competition.html) is the third tab. Competition logic and leaderboards are unchanged.
+
+The two printable test baskets are independent and kept in browser session storage where available.
 
 Select questions, reorder them in the basket, then print a student paper or a teacher copy from the preview. The teacher copy includes the existing official MCQ keys and links to the relevant mark schemes. The student paper does not include keys or mark-scheme links. Imported written prompts are extracted from mark schemes; compare them with the original question paper and attach necessary source material (especially for data-response questions) before using the test. No secure online assessment or additional student tracking is introduced.
 
-Embed the new page separately using:
+Embed the written-question page separately using:
 
 ```html
-<iframe title="Economics question bank and test builder" src="https://bounomics.github.io/A_LEVEL_ECON_CIE/question-bank/test-builder.html" width="100%" height="1050" style="display:block;border:0" allowfullscreen></iframe>
+<iframe title="Economics Papers 2 and 4" src="https://bounomics.github.io/A_LEVEL_ECON_CIE/question-bank/test-builder.html" width="100%" height="1050" style="display:block;border:0" allowfullscreen></iframe>
 ```

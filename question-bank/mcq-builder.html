@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bounomics · Papers 1 &amp; 3 · Test builder</title>
+<link rel="stylesheet" href="style.css?v=be94fec02ea1">
+<link rel="stylesheet" href="builder.css?v=eeb59b0292ee">
+<link rel="stylesheet" href="paper-tabs.css?v=e0caed0c1ff1">
+</head><body>
+<main class="wrap builder">
+<nav class="paper-tabs" aria-label="Paper groups"><a href="practice.html" aria-current="page">Papers 1 &amp; 3</a><a href="test-builder.html">Papers 2 &amp; 4</a><a href="competition.html">Competition</a></nav>
+<nav class="paper-subtabs" aria-label="Papers 1 and 3 tools"><a href="practice.html">MCQ review</a><a href="mcq-builder.html" aria-current="page">Build printable test</a></nav>
+<header class="builder-header"><div><h1>Papers 1 &amp; 3</h1><p>MCQ printable test builder</p></div></header>
+<div class="filter-panel">
+<div class="builder-tools">
+<label>Search<input type="search" id="search" placeholder="Keyword, concept or exam reference"></label>
+<label>Level<select id="level"><option value="">AS &amp; A2</option><option>AS</option><option>A2</option></select></label>
+<label>Paper<select id="paper"><option value="">All papers</option><option value="1">Paper 1</option><option value="3">Paper 3</option></select></label>
+<label>Session<select id="session"><option value="">All sessions</option></select></label>
+<label>Topic classification<select id="classification"><option value="review">Use MCQ review topics</option><option value="import">Use imported classifications</option></select></label>
+<label>Main section<select id="main"><option value="">All main sections</option></select></label>
+<label>Sub-section<select id="topic"><option value="">All sub-sections</option></select></label>
+</div>
+<div class="filter-actions"><button id="reset" type="button">Reset filters</button><span id="count" role="status"></span><button id="addPage" type="button">Add all on this page</button></div>
+</div>
+<div class="builder-layout">
+<section class="result-area" aria-label="Filtered questions"><div id="results"></div><div class="pagination"><button id="prevPage">← Previous</button><span id="pagination"></span><button id="nextPage">Next →</button></div></section>
+<aside class="basket">
+<div class="basket-head"><h2>Your test</h2><span id="totals" aria-live="polite">0 questions · 0 marks</span></div>
+<label>Title<input id="title" value="Economics MCQ Test"></label>
+<div class="basket-fields"><label>Class<input id="class" placeholder="Year 12"></label><label>Time<input id="time" placeholder="45 minutes"></label></div>
+<label>Instructions<textarea id="instructions" rows="3">Answer all questions. Choose one answer (A–D) for each question.</textarea></label>
+<label class="check"><input type="checkbox" id="sourceOnStudent"> Show sources on student copy</label>
+<label class="check"><input type="checkbox" id="showMarks" checked> Show marks on student copy</label>
+<ol id="selection" class="selection"></ol>
+<div class="basket-actions"><button id="studentPrint" class="primary" disabled>Print student paper</button><button id="teacherPrint" disabled>Print teacher copy</button><button id="clearAll" disabled>Clear selection</button></div>
+<p class="small-note">Teacher copies include the official MCQ answers and source links.</p>
+</aside>
+</div>
+</main>
+<script src="data.js?v=3e6232842f40"></script><script src="builder-data.js?v=2f4ed490f971"></script><script src="builder.js?v=5c8067d2a6d4"></script>
+</body></html>

@@ -1,5 +1,10 @@
 'use strict';
 const $=id=>document.getElementById(id);
+const val=id=>$(id)?.value||'';
+const mcqMeta=typeof importedMCQ==='undefined'?{}:importedMCQ;
+const writtenImport=typeof importedWritten==='undefined'?[]:importedWritten;
+const mcqBank=typeof bank==='undefined'?[]:bank;
+const builderMode=mcqBank.length?'mcq':'written';
 const root='https://bounomics.github.io/A_LEVEL_ECON_CIE/';
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const sortNat=(a,b)=>String(a).localeCompare(String(b),'en',{numeric:true});
@@ -7,28 +12,30 @@ const sourceURL=(s,v,kind,page)=>root+kind.toUpperCase()+'/'+s.toUpperCase()+'/9
 const sessionName=s=>(s[0]==='s'?'May / June ':'Oct / Nov ')+'20'+s.slice(1);
 const sectionCode=t=>String(t).match(/^\d+/)?.[0]||'Other';
 const sections=new Map();
-for(const m of Object.values(importedMCQ))if(m[1])sections.set(sectionCode(m[1]),m[1]);
-for(const m of importedWritten)if(m[7])sections.set(sectionCode(m[7]),m[7]);
-const reviewRows=bank.filter(q=>q.answer).map(q=>{
- const m=importedMCQ[q.id]||[];
+for(const m of Object.values(mcqMeta))if(m[1])sections.set(sectionCode(m[1]),m[1]);
+for(const m of writtenImport)if(m[7])sections.set(sectionCode(m[7]),m[7]);
+const reviewRows=mcqBank.filter(q=>q.answer).map(q=>{
+ const m=mcqMeta[q.id]||[];
  return {id:q.id,kind:'mcq',session:q.session,variant:q.variant,level:q.level,q:String(q.n),marks:1,prompt:q.text,answer:q.answer,image:'images/'+q.id+'.png',reviewTopic:q.unit+' '+q.topic,reviewMain:sections.get(sectionCode(q.unit))||'Other revision',importTopic:m[2]||'',importMain:m[1]||'',point:m[3]||'',concept:m[0]||'',qp:sourceURL(q.session,q.variant,'qp',m[4]),ms:sourceURL(q.session,q.variant,'ms')};
 });
-const writtenRows=importedWritten.map(([s,v,level,q,marks,prompt,concept,main,topic,point,msPage])=>({
+const writtenRows=writtenImport.map(([s,v,level,q,marks,prompt,concept,main,topic,point,msPage])=>({
  id:'written-'+s+'-'+v+'-'+q,kind:/^1(?:\(|$)/.test(q)?'data':'essay',session:s,variant:v,level,q,marks,prompt,concept,reviewTopic:topic,reviewMain:main,importTopic:topic,importMain:main,point,qp:sourceURL(s,v,'qp'),ms:sourceURL(s,v,'ms',msPage)
 }));
 const all=[...reviewRows,...writtenRows],byId=new Map(all.map(q=>[q.id,q]));
+const basketKey="bounomics-builder-"+builderMode+"-v1";
 const chosen=new Set();
+try{const ids=JSON.parse(sessionStorage.getItem(basketKey)||"[]");if(Array.isArray(ids))ids.filter(id=>byId.has(id)).forEach(id=>chosen.add(id))}catch{}
 let page=1,rows=[];
 const limit=12;
-const fields=['level','type','paper','session','marks','main','topic'];
-const getTopic=q=>$('classification').value==='import'?(q.importTopic||q.reviewTopic):q.reviewTopic;
-const getMain=q=>$('classification').value==='import'?(q.importMain||q.reviewMain):q.reviewMain;
+const fields=['level','type','paper','session','marks','main','topic'].filter(id=>$(id));
+const getTopic=q=>val('classification')==='import'?(q.importTopic||q.reviewTopic):q.reviewTopic;
+const getMain=q=>val('classification')==='import'?(q.importMain||q.reviewMain):q.reviewMain;
 const options=(id,values,defaultText)=>{const prior=$(id).value;$(id).replaceChildren(new Option(defaultText,''));for(const v of values)$(id).add(new Option(v,v));if([...$(id).options].some(o=>o.value===prior))$(id).value=prior;};
 const unique=arr=>[...new Set(arr.filter(Boolean))].sort(sortNat);
 for(const s of unique(all.map(q=>q.session)).sort((a,b)=>b.slice(1).localeCompare(a.slice(1))||b[0].localeCompare(a[0])))$('session').add(new Option(sessionName(s),s));
-for(const m of unique(all.map(q=>String(q.marks))))$('marks').add(new Option(m,m));
+if($('marks'))for(const m of unique(all.map(q=>String(q.marks))))$('marks').add(new Option(m,m));
 function basic(q){
- return (!$('level').value||q.level===$('level').value)&&(!$('type').value||q.kind===$('type').value)&&(!$('paper').value||q.variant[0]===$('paper').value)&&(!$('session').value||q.session===$('session').value)&&(!$('marks').value||String(q.marks)===$('marks').value);
+ return (!$('level').value||q.level===$('level').value)&&(!val('type')||q.kind===val('type'))&&(!$('paper').value||q.variant[0]===$('paper').value)&&(!$('session').value||q.session===$('session').value)&&(!val('marks')||String(q.marks)===val('marks'));
 }
 function refillTopics(){
  const base=all.filter(basic);
@@ -55,7 +62,7 @@ function render(){
   return '<article class="qcard'+(selected?' selected-card':'')+'"><div class="qtop"><span class="qkind">'+kindName(q)+'</span><span class="qref">'+esc(sessionName(q.session)+' · 9708/'+q.variant+' · Q'+q.q+' · '+q.level)+'</span><span class="qmarks">'+q.marks+' mark'+(q.marks===1?'':'s')+'</span></div><h3 class="qtopic">'+esc(topic||'Unclassified')+'</h3><p class="qprompt">'+esc(prompt)+'</p>'+
   (q.image?'<details><summary>View original question image</summary><img class="qimage" loading="lazy" src="'+esc(q.image)+'" alt="'+esc('Original question '+q.q)+'"></details>':'<div class="qmeta">Imported written prompt · verify in the original paper'+(q.kind==='data'?' and use the related source material.':'.')+'</div>')+
   (q.point?'<div class="qmeta">Syllabus point: '+esc(q.point)+'</div>':'')+
-  (different?'<div class="qmeta">Other classification: '+esc($('classification').value==='import'?q.reviewTopic:q.importTopic)+'</div>':'')+
+  (different?'<div class="qmeta">Other classification: '+esc(val('classification')==='import'?q.reviewTopic:q.importTopic)+'</div>':'')+
   '<div class="qactions"><a target="_blank" rel="noopener" href="'+esc(q.qp)+'">Question paper</a><button type="button" data-add="'+esc(q.id)+'" aria-pressed="'+selected+'">'+(selected?'✓ Added':'＋ Add to test')+'</button></div></article>';
  }).join(''):'<div class="none">No matching questions. Try another search or reset the filters.</div>';
  renderBasket();
@@ -65,7 +72,8 @@ function renderBasket(){
  const marks=selected.reduce((sum,q)=>sum+q.marks,0);
  $('totals').textContent=selected.length+' question'+(selected.length===1?'':'s')+' · '+marks+' mark'+(marks===1?'':'s');
  $('selection').innerHTML=selected.map((q,i)=>'<li><div class="sel-title">'+esc(sessionName(q.session)+' · '+q.variant+' · Q'+q.q+' · '+q.marks+'m')+'</div><div>'+esc(getTopic(q))+'</div><div class="sel-buttons"><button type="button" data-move="'+i+':-1" '+(i===0?'disabled':'')+' aria-label="Move question '+(i+1)+' up">↑</button><button type="button" data-move="'+i+':1" '+(i===selected.length-1?'disabled':'')+' aria-label="Move question '+(i+1)+' down">↓</button><button type="button" data-remove="'+esc(q.id)+'">Remove</button></div></li>').join('');
- $('sourceWarn').hidden=!selected.some(q=>q.kind!=='mcq');
+ if($('sourceWarn'))$('sourceWarn').hidden=!selected.some(q=>q.kind!=='mcq');
+ try{sessionStorage.setItem(basketKey,JSON.stringify([...chosen]))}catch{}
  for(const id of ['studentPrint','teacherPrint','clearAll'])$(id).disabled=!selected.length;
 }
 $('results').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const id=b.dataset.add;if(chosen.has(id))chosen.delete(id);else chosen.add(id);render()});
@@ -75,8 +83,8 @@ $('clearAll').onclick=()=>{chosen.clear();render()};
 $('prevPage').onclick=()=>{page--;render();$('results').scrollIntoView({block:'nearest'})};
 $('nextPage').onclick=()=>{page++;render();$('results').scrollIntoView({block:'nearest'})};
 $('search').oninput=refresh;
-for(const id of [...fields,'classification'])$(id).onchange=()=>{if(id==='classification'){$('main').value='';$('topic').value=''}if(id!=='topic')refillTopics();refresh()};
-$('reset').onclick=()=>{for(const id of fields)$(id).value='';$('search').value='';$('classification').value='review';refillTopics();refresh()};
+for(const id of [...fields,'classification'].filter(id=>$(id)))$(id).onchange=()=>{if(id==='classification'){$('main').value='';$('topic').value=''}if(id!=='topic')refillTopics();refresh()};
+$('reset').onclick=()=>{for(const id of fields)$(id).value='';$('search').value='';if($('classification'))$('classification').value='review';refillTopics();refresh()};
 function printHTML(teacher){
  const selected=[...chosen].map(id=>byId.get(id)).filter(Boolean);
  const title=$('title').value.trim()||'Economics Test',klass=$('class').value.trim(),time=$('time').value.trim(),inst=$('instructions').value.trim();
