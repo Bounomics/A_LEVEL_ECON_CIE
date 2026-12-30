@@ -59,7 +59,7 @@ Use unique aliases only. Scores and nicknames can be viewed by anyone with the w
 The main navigation contains three tabs in order: **Papers 1 & 3**, **Papers 2 & 4**, and **Competition**.
 
 - Papers 1 & 3: [MCQ review](practice.html) and [Build printable test](mcq-builder.html) are two tools within the first tab. The builder uses only the 1,884 scorable MCQs and their original question images; the six unscored archive entries remain in MCQ review. All 1,860 imported MCQ references were matched without changing the existing review or competition classifications, answer keys, or attempt storage. Choose the classification filter to compare the original review topics with the new imported labels.
-- Papers 2 & 4: [Written question builder](test-builder.html) contains only the 688 unique written prompts (three duplicate mark-scheme notes were excluded). It does not load the MCQ bank or MCQ metadata.
+- Papers 2 & 4: [Written question builder](test-builder.html) contains only the 688 unique written prompts (three duplicate mark-scheme notes were excluded). It does not load the MCQ bank or MCQ metadata. Each written question prompt links directly to its exact mark-scheme PDF page, including in teacher copies; student prints have plain question text and no mark-scheme links.
 - Competition: [Competition](competition.html) is the third tab. Competition logic and leaderboards are unchanged.
 
 The two printable test baskets are independent and kept in browser session storage where available.

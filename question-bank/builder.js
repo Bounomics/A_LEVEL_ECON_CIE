@@ -59,7 +59,8 @@ function render(){
  $('results').innerHTML=shown.length?shown.map(q=>{
   const selected=chosen.has(q.id), topic=getTopic(q), different=q.kind==='mcq'&&q.importTopic&&q.importTopic!==q.reviewTopic;
   const prompt=q.kind==='mcq'&&q.prompt.length>340?q.prompt.slice(0,340)+'…':q.prompt;
-  return '<article class="qcard'+(selected?' selected-card':'')+'"><div class="qtop"><span class="qkind">'+kindName(q)+'</span><span class="qref">'+esc(sessionName(q.session)+' · 9708/'+q.variant+' · Q'+q.q+' · '+q.level)+'</span><span class="qmarks">'+q.marks+' mark'+(q.marks===1?'':'s')+'</span></div><h3 class="qtopic">'+esc(topic||'Unclassified')+'</h3><p class="qprompt">'+esc(prompt)+'</p>'+
+  const promptHTML=q.kind==='mcq'?esc(prompt):'<a class="ms-question-link" href="'+esc(q.ms)+'" target="_blank" rel="noopener" title="Open the mark scheme PDF at page '+esc(q.ms.split('#page=')[1]||'')+' (new tab)">'+esc(prompt)+'</a>';
+  return '<article class="qcard'+(selected?' selected-card':'')+'"><div class="qtop"><span class="qkind">'+kindName(q)+'</span><span class="qref">'+esc(sessionName(q.session)+' · 9708/'+q.variant+' · Q'+q.q+' · '+q.level)+'</span><span class="qmarks">'+q.marks+' mark'+(q.marks===1?'':'s')+'</span></div><h3 class="qtopic">'+esc(topic||'Unclassified')+'</h3><p class="qprompt">'+promptHTML+'</p>'+
   (q.image?'<details><summary>View original question image</summary><img class="qimage" loading="lazy" src="'+esc(q.image)+'" alt="'+esc('Original question '+q.q)+'"></details>':'<div class="qmeta">Imported written prompt · verify in the original paper'+(q.kind==='data'?' and use the related source material.':'.')+'</div>')+
   (q.point?'<div class="qmeta">Syllabus point: '+esc(q.point)+'</div>':'')+
   (different?'<div class="qmeta">Other classification: '+esc(val('classification')==='import'?q.reviewTopic:q.importTopic)+'</div>':'')+
@@ -95,7 +96,7 @@ function printHTML(teacher){
   const ref=esc(sessionName(q.session)+' · 9708/'+q.variant+' · Q'+q.q);
   const image=q.image?new URL(q.image,location.href).href:'';
   return '<section class="question"><div class="qhead"><b>'+ (i+1)+'.</b>'+ (showMarks?'<b>['+q.marks+']</b>':'')+'</div>'+
-  (image?'<img class="question-image" src="'+esc(image)+'" alt="Question image unavailable — use original paper: '+ref+'"><div class="image-fallback" hidden>Image unavailable. <a href="'+esc(q.qp)+'">Open the original question paper</a> ('+ref+').</div>':'<p class="prompt">'+esc(q.prompt)+'</p>')+
+  (image?'<img class="question-image" src="'+esc(image)+'" alt="Question image unavailable — use original paper: '+ref+'"><div class="image-fallback" hidden>Image unavailable. <a href="'+esc(q.qp)+'">Open the original question paper</a> ('+ref+').</div>':'<p class="prompt">'+(teacher?'<a href="'+esc(q.ms)+'" target="_blank" rel="noopener">'+esc(q.prompt)+'</a>':esc(q.prompt))+'</p>')+
   (q.kind==='data'?'<p class="extract">Use the relevant source material from '+ref+'.</p>':'')+
   (showSource?'<p class="source">'+ref+' · <a href="'+esc(q.qp)+'">Question paper</a></p>':'')+
   (teacher?'<div class="teacher"><b>'+ (q.answer?'Official MCQ answer: '+esc(q.answer):'Written question: use official mark scheme')+'</b><br>'+esc(getTopic(q))+(q.point?' · '+esc(q.point):'')+'<br><a href="'+esc(q.ms)+'">Open mark scheme</a></div>':'')+
