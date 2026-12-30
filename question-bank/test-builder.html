@@ -5,11 +5,13 @@
 <link rel="stylesheet" href="style.css?v=be94fec02ea1">
 <link rel="stylesheet" href="builder.css?v=35a8b7bf83a1">
 <link rel="stylesheet" href="paper-tabs.css?v=e0caed0c1ff1">
+<link rel="stylesheet" href="progress.css?v=92b155b31999">
 </head><body>
 <main class="wrap builder">
 <nav class="paper-tabs" aria-label="Paper groups"><a href="practice.html">Papers 1 &amp; 3</a><a href="test-builder.html" aria-current="page">Papers 2 &amp; 4</a><a href="competition.html">Competition</a></nav>
 <header class="builder-header"><div><h1>Papers 2 &amp; 4</h1><p>Data response &amp; essays · Printable test builder</p></div></header>
 <p class="small-note" style="margin:0 0 12px">Click any question text to open its exact mark-scheme PDF page.</p>
+<details class="progress-panel" id="progressPanel"></details>
 <div class="filter-panel">
 <div class="builder-tools">
 <label>Search<input type="search" id="search" placeholder="Keyword, concept or exam reference"></label>
@@ -18,6 +20,7 @@
 <label>Paper<select id="paper"><option value="">All papers</option><option value="2">Paper 2</option><option value="4">Paper 4</option></select></label>
 <label>Session<select id="session"><option value="">All sessions</option></select></label>
 <label>Marks<select id="marks"><option value="">All marks</option></select></label>
+<label>My progress<select id="progressFilter"><option value="">All statuses</option><option value="not_started">Not attempted</option><option value="attempted">Attempted · To self-mark</option><option value="marked">Self-marked</option></select></label>
 <label>Main section<select id="main"><option value="">All main sections</option></select></label>
 <label>Sub-section<select id="topic"><option value="">All sub-sections</option></select></label>
 </div>
@@ -39,5 +42,5 @@
 </aside>
 </div>
 </main>
-<script src="written-data.js?v=772e09e5c2ed"></script><script src="builder.js?v=fb6e571b5658"></script>
+<script src="written-data.js?v=772e09e5c2ed"></script><script src="progress.js?v=1a816a565bdc"></script><script src="builder.js?v=ad7519ab7fbd"></script>
 </body></html>

@@ -5,6 +5,8 @@ const mcqMeta=typeof importedMCQ==='undefined'?{}:importedMCQ;
 const writtenImport=typeof importedWritten==='undefined'?[]:importedWritten;
 const mcqBank=typeof bank==='undefined'?[]:bank;
 const builderMode=mcqBank.length?'mcq':'written';
+let progressRecords=BounomicsProgress.read(builderMode),progressPanel={render(){}};
+const questionStatus=q=>builderMode==='mcq'?BounomicsProgress.mcqStatus(q,progressRecords):BounomicsProgress.writtenStatus(q,progressRecords);
 const root='https://bounomics.github.io/A_LEVEL_ECON_CIE/';
 const esc=s=>String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const sortNat=(a,b)=>String(a).localeCompare(String(b),'en',{numeric:true});
@@ -27,7 +29,7 @@ const chosen=new Set();
 try{const ids=JSON.parse(sessionStorage.getItem(basketKey)||"[]");if(Array.isArray(ids))ids.filter(id=>byId.has(id)).forEach(id=>chosen.add(id))}catch{}
 let page=1,rows=[];
 const limit=12;
-const fields=['level','type','paper','session','marks','main','topic'].filter(id=>$(id));
+const fields=['level','type','paper','session','marks','main','topic','progressFilter'].filter(id=>$(id));
 const getTopic=q=>val('classification')==='import'?(q.importTopic||q.reviewTopic):q.reviewTopic;
 const getMain=q=>val('classification')==='import'?(q.importMain||q.reviewMain):q.reviewMain;
 const options=(id,values,defaultText)=>{const prior=$(id).value;$(id).replaceChildren(new Option(defaultText,''));for(const v of values)$(id).add(new Option(v,v));if([...$(id).options].some(o=>o.value===prior))$(id).value=prior;};
@@ -42,13 +44,22 @@ function refillTopics(){
  options('main',unique(base.map(getMain)),'All main sections');
  options('topic',unique(base.filter(q=>!$('main').value||getMain(q)===$('main').value).map(getTopic)),'All sub-sections');
 }
-function refresh(){
+function refresh(resetPage=true){
+ progressRecords=BounomicsProgress.read(builderMode);
  const terms=$('search').value.toLowerCase().trim().split(/\s+/).filter(Boolean);
- rows=all.filter(q=>basic(q)&&(!$('main').value||getMain(q)===$('main').value)&&(!$('topic').value||getTopic(q)===$('topic').value)&&terms.every(t=>[q.prompt,q.concept,q.point,q.reviewTopic,q.importTopic,q.session,sessionName(q.session),q.variant,'9708/'+q.variant,'Q'+q.q,q.q,q.id].join(' ').toLowerCase().includes(t)));
+ const progressFilter=val('progressFilter');
+ rows=all.filter(q=>basic(q)&&(!progressFilter||(progressFilter==='any_attempted'?questionStatus(q)!=='not_started':questionStatus(q)===progressFilter))&&(!$('main').value||getMain(q)===$('main').value)&&(!$('topic').value||getTopic(q)===$('topic').value)&&terms.every(t=>[q.prompt,q.concept,q.point,q.reviewTopic,q.importTopic,q.session,sessionName(q.session),q.variant,'9708/'+q.variant,'Q'+q.q,q.q,q.id].join(' ').toLowerCase().includes(t)));
  rows.sort((a,b)=>sortNat(getTopic(a),getTopic(b))||b.session.slice(1).localeCompare(a.session.slice(1))||b.session[0].localeCompare(a.session[0])||sortNat(a.variant,b.variant)||sortNat(a.q,b.q));
- page=1;render();
+ if(resetPage!==false)page=1;render();
 }
 const kindName=q=>q.kind==='mcq'?'MCQ':q.kind==='data'?'Data response':'Essay';
+function statusHTML(q){
+ const status=questionStatus(q),badge='<span class="progress-status progress-'+status+'">'+esc(BounomicsProgress.labels[status])+'</span>';
+ if(q.kind==='mcq')return badge;
+ const opts=[['not_started','Not attempted'],['attempted','Attempted'],['marked','Self-marked']];
+ return '<div class="written-progress-control"><label>My progress <select data-written-status="'+esc(q.id)+'" aria-label="My progress for '+esc(sessionName(q.session)+' Paper '+q.variant+' question '+q.q)+'">'+opts.map(([value,label])=>'<option value="'+value+'"'+(value===status?' selected':'')+'>'+label+'</option>').join('')+'</select></label>'+badge+'</div>';
+}
+
 function render(){
  const max=Math.max(1,Math.ceil(rows.length/limit));
  page=Math.min(max,Math.max(1,page));
@@ -61,12 +72,14 @@ function render(){
   const prompt=q.kind==='mcq'&&q.prompt.length>340?q.prompt.slice(0,340)+'…':q.prompt;
   const promptHTML=q.kind==='mcq'?esc(prompt):'<a class="ms-question-link" href="'+esc(q.ms)+'" target="_blank" rel="noopener" title="Open the mark scheme PDF at page '+esc(q.ms.split('#page=')[1]||'')+' (new tab)">'+esc(prompt)+'</a>';
   return '<article class="qcard'+(selected?' selected-card':'')+'"><div class="qtop"><span class="qkind">'+kindName(q)+'</span><span class="qref">'+esc(sessionName(q.session)+' · 9708/'+q.variant+' · Q'+q.q+' · '+q.level)+'</span><span class="qmarks">'+q.marks+' mark'+(q.marks===1?'':'s')+'</span></div><h3 class="qtopic">'+esc(topic||'Unclassified')+'</h3><p class="qprompt">'+promptHTML+'</p>'+
+  (q.kind==='mcq'?statusHTML(q):'')+
   (q.image?'<details><summary>View original question image</summary><img class="qimage" loading="lazy" src="'+esc(q.image)+'" alt="'+esc('Original question '+q.q)+'"></details>':'<div class="qmeta">Imported written prompt · verify in the original paper'+(q.kind==='data'?' and use the related source material.':'.')+'</div>')+
   (q.point?'<div class="qmeta">Syllabus point: '+esc(q.point)+'</div>':'')+
   (different?'<div class="qmeta">Other classification: '+esc(val('classification')==='import'?q.reviewTopic:q.importTopic)+'</div>':'')+
+  (q.kind!=='mcq'?statusHTML(q):'')+
   '<div class="qactions"><a target="_blank" rel="noopener" href="'+esc(q.qp)+'">Question paper</a><button type="button" data-add="'+esc(q.id)+'" aria-pressed="'+selected+'">'+(selected?'✓ Added':'＋ Add to test')+'</button></div></article>';
  }).join(''):'<div class="none">No matching questions. Try another search or reset the filters.</div>';
- renderBasket();
+ renderBasket();progressPanel.render();
 }
 function renderBasket(){
  const selected=[...chosen].map(id=>byId.get(id)).filter(Boolean);
@@ -78,6 +91,11 @@ function renderBasket(){
  for(const id of ['studentPrint','teacherPrint','clearAll'])$(id).disabled=!selected.length;
 }
 $('results').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const id=b.dataset.add;if(chosen.has(id))chosen.delete(id);else chosen.add(id);render()});
+$('results').addEventListener('change',e=>{
+ const select=e.target.closest('[data-written-status]');if(!select)return;
+ const q=byId.get(select.dataset.writtenStatus);if(!q||q.kind==='mcq')return;
+ progressRecords=BounomicsProgress.setWritten(q.id,select.value);refresh(false);
+});
 $('selection').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.remove){chosen.delete(b.dataset.remove)}else if(b.dataset.move){const [i,d]=b.dataset.move.split(':').map(Number),arr=[...chosen],j=i+d;if(j>=0&&j<arr.length){[arr[i],arr[j]]=[arr[j],arr[i]];chosen.clear();arr.forEach(x=>chosen.add(x))}}render()});
 $('addPage').onclick=()=>{rows.slice((page-1)*limit,page*limit).forEach(q=>chosen.add(q.id));render()};
 $('clearAll').onclick=()=>{chosen.clear();render()};
@@ -117,4 +135,6 @@ function openPrint(teacher){
 }
 $('studentPrint').onclick=()=>openPrint(false);
 $('teacherPrint').onclick=()=>openPrint(true);
+progressPanel=BounomicsProgress.mount({element:$('progressPanel'),type:builderMode,questions:all,getLevel:()=>val('level'),topic:q=>getTopic(q),onImport:()=>refresh(false)});
+window.addEventListener('storage',e=>{if(e.key===BounomicsProgress.keys[builderMode]||e.key===null)refresh(false)});
 refillTopics();refresh();

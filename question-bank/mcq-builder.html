@@ -5,11 +5,13 @@
 <link rel="stylesheet" href="style.css?v=be94fec02ea1">
 <link rel="stylesheet" href="builder.css?v=35a8b7bf83a1">
 <link rel="stylesheet" href="paper-tabs.css?v=e0caed0c1ff1">
+<link rel="stylesheet" href="progress.css?v=92b155b31999">
 </head><body>
 <main class="wrap builder">
 <nav class="paper-tabs" aria-label="Paper groups"><a href="practice.html" aria-current="page">Papers 1 &amp; 3</a><a href="test-builder.html">Papers 2 &amp; 4</a><a href="competition.html">Competition</a></nav>
 <nav class="paper-subtabs" aria-label="Papers 1 and 3 tools"><a href="practice.html">MCQ review</a><a href="mcq-builder.html" aria-current="page">Build printable test</a></nav>
 <header class="builder-header"><div><h1>Papers 1 &amp; 3</h1><p>MCQ printable test builder</p></div></header>
+<details class="progress-panel" id="progressPanel"></details>
 <div class="filter-panel">
 <div class="builder-tools">
 <label>Search<input type="search" id="search" placeholder="Keyword, concept or exam reference"></label>
@@ -17,6 +19,7 @@
 <label>Paper<select id="paper"><option value="">All papers</option><option value="1">Paper 1</option><option value="3">Paper 3</option></select></label>
 <label>Session<select id="session"><option value="">All sessions</option></select></label>
 <label>Topic classification<select id="classification"><option value="review">Use MCQ review topics</option><option value="import">Use imported classifications</option></select></label>
+<label>My progress<select id="progressFilter"><option value="">All statuses</option><option value="not_started">Not attempted</option><option value="any_attempted">Any attempted</option><option value="correct">Correct</option><option value="wrong">Incorrect</option></select></label>
 <label>Main section<select id="main"><option value="">All main sections</option></select></label>
 <label>Sub-section<select id="topic"><option value="">All sub-sections</option></select></label>
 </div>
@@ -37,5 +40,5 @@
 </aside>
 </div>
 </main>
-<script src="data.js?v=3e6232842f40"></script><script src="builder-data.js?v=2f4ed490f971"></script><script src="builder.js?v=fb6e571b5658"></script>
+<script src="data.js?v=3e6232842f40"></script><script src="builder-data.js?v=2f4ed490f971"></script><script src="progress.js?v=1a816a565bdc"></script><script src="builder.js?v=ad7519ab7fbd"></script>
 </body></html>

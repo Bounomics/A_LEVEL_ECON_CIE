@@ -267,6 +267,7 @@ el('submit').onclick=async()=>{
   el('timer').textContent=formatTime(seconds);
   if(!Number.isInteger(score)||score<0||score>test.length)throw Error();
   if(!endpoint&&!unranked)saveLocal(score,seconds);
+  BounomicsProgress.setMCQBatch(test.map((q,i)=>[q.id,picks[i]]));
   finished=true;
   el('summary').textContent=(unranked?'Unranked':nickname)+' · '+score+' / '+test.length+' correct · '+Math.round(100*score/test.length)+'% · '+formatTime(seconds);
   el('summary').hidden=false;el('leave').textContent='View leaderboard';

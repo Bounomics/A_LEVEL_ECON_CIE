@@ -71,3 +71,12 @@ Embed the written-question page separately using:
 ```html
 <iframe title="Economics Papers 2 and 4" src="https://bounomics.github.io/A_LEVEL_ECON_CIE/question-bank/test-builder.html" width="100%" height="1050" style="display:block;border:0" allowfullscreen></iframe>
 ```
+
+
+## My progress — private browser checklist
+
+The review bank and both test builders show an expandable progress dashboard with counts and completion per syllabus topic for the selected level. MCQs update automatically when an answer is checked; revealing an answer without choosing does not count. Successful competition submissions also record those MCQ attempts locally. The latest checked answer determines Correct or Incorrect. The six unscored archive questions do not count towards progress. The existing saved-question and attempt records under `bounomics-v1` are retained.
+
+For Papers 2 & 4, use the **My progress** dropdown on each question (Not attempted, Attempted, Self-marked). Opening the mark scheme does not mark a question as attempted. Use the progress filter to find questions still needing practice or self-marking.
+
+Progress uses browser local storage, and is not sent to a teacher dashboard or new service. Shared computers share the same browser profile; use separate profiles or separate devices where appropriate. Clearing browser data or browsing in a private/restricted session may lose progress. Export a JSON backup from either dashboard; it includes both paper groups and saved MCQs. Import merges records, preferring the newer timestamp where available (existing local records win when the age is unknown). No account or server is required for this checklist. The existing competition leaderboard is unchanged.
