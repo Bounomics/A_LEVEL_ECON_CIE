@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bounomics · 9708 test builder</title>
+<link rel="stylesheet" href="style.css?v=be94fec02ea1">
+<link rel="stylesheet" href="builder.css?v=1">
+</head><body>
+<main class="wrap builder">
+<nav class="section-nav" aria-label="Question bank sections">
+<a href="practice.html">MCQ review</a><a href="competition.html">Competition</a><a href="test-builder.html" aria-current="page">Question bank &amp; test builder</a>
+</nav>
+<header class="builder-header"><div><h1>Question bank &amp; test builder</h1><p>Cambridge 9708 · AS &amp; A Level · 2026–2028 syllabus</p></div></header>
+<div class="filter-panel">
+<div class="builder-tools">
+<label>Search<input type="search" id="search" placeholder="Keyword, concept or exam reference"></label>
+<label>Level<select id="level"><option value="">AS &amp; A2</option><option>AS</option><option>A2</option></select></label>
+<label>Question type<select id="type"><option value="">All question types</option><option value="mcq">MCQ · Papers 1 &amp; 3</option><option value="data">Data response · Papers 2 &amp; 4</option><option value="essay">Essay · Papers 2 &amp; 4</option></select></label>
+<label>Paper<select id="paper"><option value="">All papers</option><option value="1">Paper 1</option><option value="2">Paper 2</option><option value="3">Paper 3</option><option value="4">Paper 4</option></select></label>
+<label>Session<select id="session"><option value="">All sessions</option></select></label>
+<label>Marks<select id="marks"><option value="">All marks</option></select></label>
+<label>Topic classification<select id="classification"><option value="review">Use MCQ review topics</option><option value="import">Use imported classifications</option></select></label>
+<label>Main section<select id="main"><option value="">All main sections</option></select></label>
+<label>Sub-section<select id="topic"><option value="">All sub-sections</option></select></label>
+</div>
+<div class="filter-actions"><button id="reset" type="button">Reset filters</button><span id="count" role="status"></span><button id="addPage" type="button">Add all on this page</button></div>
+</div>
+<div class="builder-layout">
+<section class="result-area" aria-label="Filtered questions"><div id="results"></div><div class="pagination"><button id="prevPage">← Previous</button><span id="pagination"></span><button id="nextPage">Next →</button></div></section>
+<aside class="basket">
+<div class="basket-head"><h2>Your test</h2><span id="totals" aria-live="polite">0 questions · 0 marks</span></div>
+<label>Title<input id="title" value="Economics Test"></label>
+<div class="basket-fields"><label>Class<input id="class" placeholder="Year 12"></label><label>Time<input id="time" placeholder="45 minutes"></label></div>
+<label>Instructions<textarea id="instructions" rows="3">Answer all questions. Show all working where appropriate.</textarea></label>
+<label class="check"><input type="checkbox" id="sourceOnStudent"> Show sources on student copy</label>
+<label class="check"><input type="checkbox" id="showMarks" checked> Show marks on student copy</label>
+<ol id="selection" class="selection"></ol>
+<div id="sourceWarn" class="warning" hidden>Written questions are imported extracts. Verify against the original paper and attach the relevant extract, table or diagram if required before distributing the test.</div>
+<div class="basket-actions"><button id="studentPrint" class="primary" disabled>Print student paper</button><button id="teacherPrint" disabled>Print teacher copy</button><button id="clearAll" disabled>Clear selection</button></div>
+<p class="small-note">Teacher copies include existing official MCQ answers and source links. For written questions, use the linked mark scheme.</p>
+</aside>
+</div>
+</main>
+<script src="data.js?v=3e6232842f40"></script><script src="builder-data.js?v=1"></script><script src="builder.js?v=1"></script>
+</body></html>
